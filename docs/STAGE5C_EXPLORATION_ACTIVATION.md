@@ -1405,3 +1405,16 @@ Gemini 原句、兩層 SHA 對照及待補傳輸紀錄見 EXP-0232–0233。
 制定 $\chi$、構造模型或求值；舊契約和 #126 歷史不回寫。
 formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
 隔離不變；本追加不是 ACT 或 formal AMEND。
+
+## 雙 AI 公開探索修約草稿交付界線（2026-12-06；只追加）
+
+先行三帳 commit `3faf652d` 後才新增
+[公開探索修約草稿](foundations/kq_quantum_process_open_exploration_amendment_v0_1.md)、
+更新 README／STATUS 目前狀態並追加本帳；作者接觸 EXP-0234。
+草稿明列對 #125 §3.1、§3／§4 程序的替換範圍，保留
+六類輸入、具名圖、(D.1) 和各項可失敗義務，改成公開
+commit 順序與探索證據標記。仍待 Gemini 複核、沒有契約 GO；
+本輪不登記數值資料、不寫 $\chi$ 或求值具名網絡。
+在新修約合併前，#125 舊門檻仍生效。formal／E0 等
+既有隔離不變；E0 的 `ACTIVE-PAPER-ONLY` 不因修約草稿
+開放新模型程式試算；本追加不是 ACT 或 formal AMEND。
