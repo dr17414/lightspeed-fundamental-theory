@@ -1379,3 +1379,14 @@ main tree `04f184e72f4ea039cb6d1fc816f600f0919b350c` 與
 digest 或方向條件 $\chi$，不求值具名網絡。
 formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed 隔離不變；
 這不是 ACT、AMEND、資料 GO、規格 GO 或科學執行授權。
+
+## 資料門檻公開準備稿交付界線（2026-12-06；只追加）
+
+先行三帳 commit `ab444779` 後才新增公開準備稿、更新
+README／STATUS 目前狀態並追加本帳；作者接觸見 EXP-0231。
+此稿只列契約已有的欄位、角色與停止點，待 Gemini 審閱。
+沒有正式公開或保留實例、密碼學 nonce／digest、資料 GO、
+$\chi$ 規格或具名求值。操作者保管將來資料，獨立資料
+審查者及資料提出者未定，後兩門檻不開啟。
+formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
+隔離維持；本追加不是 ACT 或 AMEND。
