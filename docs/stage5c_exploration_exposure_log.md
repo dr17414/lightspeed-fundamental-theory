@@ -3207,3 +3207,35 @@ $\chi$、模型或結果；沒有具名網絡求值、科學數值／符號
 計算、RNG、撒點、producer、raw／sealed 資料讀取或
 新文獻檢索。只作文字編輯及 Git／完整性檢查。
 下一 EXP-ID 0235。
+
+## 109. #127 文本複核與合併、公開輸入先行接觸（2026-12-06；只追加）
+
+**EXP-0235：操作者轉交的 Gemini 本人申報原句；#127 公開探索修約文本複核**
+
+> Gemini（#127 公開探索修約文本複核）：審閱操作者上傳的 `kq_qproc_open_exploration_amendment_review.patch`，並對照 #125 現行契約全文（blob `293fac7e…`）與 #126 合併後約定補記項目。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0232 已標明「操作者轉交」且內文與本人原句逐字一致；EXP-0233 與開發日誌已補記 #126 兩步三層 SHA 對照、r4 推送三個異常 blob 攔截經過及 CI #368 run `45406374565`。核對新增的修約草稿（`kq_quantum_process_open_exploration_amendment_v0_1.md`）明示替換範圍僅及生效後新探索版本、不回寫歷史，完整保留 #125 §§1–3 之數學／物理可失敗義務與具名輸入／負控制，證據標記如實限定為雙 AI 內部交叉檢查且區分 Git 公開順序與先前曝光，並維持 `ACT-X-0001／E0` 的 `ACTIVE-PAPER-ONLY` 與既有隔離。另列兩點不阻擋合併之備註：帳本所記先行三帳 `3faf652d` 與 PR 公開第一步 `90aabd71` 建議合併後補記三層對照，且遠端分支 `codex/qproc-data-preparation` 狀態未更新。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #372。沒有起草文件或契約，沒有接觸或產生任何資料、nonce、digest 或 $\chi$，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0236：GPT 本人；#127 技術合併與新版公開輸入構想**
+
+讀操作者轉交的 Gemini 文本 GO 與 EXP-0235 原句；Gemini
+未核 Git／CI，不擴稱外部獨立複核。GPT 再核 `main`
+`55f7be1e`、PR head `4b42edb9`、CI #372 run
+`47622567197` success，將 draft 轉 ready 並用 rebase 合併；
+新 main `ad685d86eaf91d1b4e5cba466c80b1e325585e73`、
+tree `776f155d551b62b48a4bd81aa3d8c0f7832d8709`。
+先行三帳本地 `3faf652d`／PR `90aabd71`／main
+`75eedce6` 同 tree `d905a141`；修約本地 `627c95d1`／
+PR `4b42edb9`／main `ad685d86` 同 tree `776f155d`。
+`git range-diff` 兩步均標 `=`；committer 台北
+2026-12-06 15:36:19。讀 #125 §§1–4、#126 公開準備稿、
+#127 修約及既有 S6／S7 盤點；未重新讀文獻原文。
+在先行三帳前已於腦中構想每條線用純 Bell 接線態、
+各圖選一條無向邊以兩端的二 outcome 正算子作 A／B
+參數變體，並預見總算子為單位時 Δ=1、兩端 outcome
+相關可由 S6 (26) 區分。此是資料選擇前的探索想法，
+不是盲選，也未提交算子實例或完成證明；沒有提出或
+求值任何 χ、方向或網絡的 $S_{\mathcal D}$。
+在先行登記時用 `git ls-remote` 見遠端
+`codex/qproc-open-exploration`、`codex/qproc-data-preparation`
+仍存在，未刪。未執行科學數值／符號程式、RNG、撒點、
+producer，未讀 raw／sealed／seed 資料；Git／文件查核
+僅為程序驗證。下一 EXP-ID 0237。
