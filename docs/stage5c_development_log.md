@@ -1616,3 +1616,17 @@ EXP-0235–0236。遠端 `codex/qproc-open-exploration` 與
 相關機率的形式；故此步不稱盲選，也不假稱 Gemini 已
 複核任何算子。只做紙上資料構造及文件驗證，未選 χ、
 未求任何方向類；E0 保持 `ACTIVE-PAPER-ONLY`。
+
+## 公開輸入 v0.1 的紙上指定（2026-12-06；只追加）
+
+先行三帳本地 commit `66050482` 後交
+[九筆公開輸入](foundations/kq_quantum_process_public_inputs_v0_1.md)：
+W2 一筆及 P3／Y3／C3／B2 各 A、B；每邊相同純 Bell
+接線態，圖內一條無向標記邊兩端使用相同二 outcome
+正算子，A／B 分別取 $t=1/2$ 與 $3/4$。紙上列全
+$O_v,M_{v,i},\omega_e$、trace、正性、$\Delta=1$
+與無方向 outcome 相關之不等價證據，並原樣列 Z2／X2
+負控制。選定 $t$ 和標記邊是外加資料，不是方向湧現；
+公開後可能讓日後 χ 配合目錄，有限 PASS 不可外推。
+本稿仍待 Gemini 複核；作者接觸 EXP-0237。
+沒有固定 χ、算任何具名方向類或執行科學程式。
