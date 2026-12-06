@@ -1390,3 +1390,18 @@ $\chi$ 規格或具名求值。操作者保管將來資料，獨立資料
 審查者及資料提出者未定，後兩門檻不開啟。
 formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
 隔離維持；本追加不是 ACT 或 AMEND。
+
+## #126 合併後的雙 AI 公開探索修約起草界線（2026-12-06；只追加）
+
+PR #126 經 Gemini 文本複核 GO、CI #370（run `47619046956`）
+同 head 成功後 rebase 合併 main `55f7be1e6e9b9b0b45cd2e7a743b647e74a957bb`，
+tree `ab357e55a24a8507162a5115e363f70fb90474cc` 同送審版；
+Gemini 原句、兩層 SHA 對照及待補傳輸紀錄見 EXP-0232–0233。
+操作者決定由 GPT 與 Gemini 進行全公開、可複查的快速可行性探索；
+操作者不擔任資料提出者或數學審查者。此決定須先另立修約，
+明文替換 #125 的私密九筆保留集、獨立資料審查與三道門檻的
+相關程序，不能把它們視為已自動解除。先行三帳只追加；
+後一 commit 才交修約草稿。修約 GO／合併前，不登記新資料、
+制定 $\chi$、構造模型或求值；舊契約和 #126 歷史不回寫。
+formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
+隔離不變；本追加不是 ACT 或 formal AMEND。
