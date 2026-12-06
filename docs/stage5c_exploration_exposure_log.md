@@ -3119,3 +3119,28 @@ raw／sealed／producer／seed 隔離不變。沒有提出或
 沒有讀 raw／sealed 資料或外部文獻原文。
 本地修訂仍待新公開 head exact-head 複核，沒有 GO 或推送。
 下一 EXP-ID 0229。
+
+## 107. #125 r4 複核、合併與公開資料準備（2026-12-06；只追加）
+
+**EXP-0229：操作者轉交的 Claude 本人申報原句；#125 r4 exact-head 複核**
+
+> Claude（#125 r4 exact-head 複核）：核對 r4 增量 patch 的 SHA-256（`60ba7dfc…`），無 TAB 或 CR。確認公開 head 仍為 `d4f844ca`／tree `82196b7c`，套用後 tree 為 `04f184e7…`，與 GPT 本地 r4 tree 相同。三本帳皆為前綴追加。跑了 integrity、`git diff --check` 與 pytest（Python 3.12，依 CI 固定版本，556 passed、5 warnings）。判定四處修訂已落實，對 r4 文字給契約 GO。沒有起草契約內容，沒有提出或評估任何方向選擇條件，沒有登記或產生任何保留資料、nonce 或 digest，沒有執行科學數值或符號程式，沒有使用 RNG（pytest 套件除外，見下一句），沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0230：GPT 本人；#125 合併與分工接觸**
+
+讀操作者轉交的 Claude r4 複核及 EXP-0229 原句、Gemini 的交接
+摘要，並唯讀核對公開 PR #125 head `de83abb9`、CI #368
+成功及本地 r4 tree `04f184e7`。以 GitHub 介面將 draft 改為
+ready 後依 exact head 以 rebase 合併；公開 main 為
+`12d027ab30672c79f68cf4e7bdd919235dc3a7ee`，tree
+`04f184e72f4ea039cb6d1fc816f600f0919b350c`，原基線
+`2e253d2d`，五個 commit parent 鏈連續。讀已合併契約
+§1–4、三帳末段與 README／STATUS 目前狀態，以便只作
+公開資料門檻準備。操作者指定自己保管未來保留資料；
+獨立資料審查者及資料提出者未定，資料 GO 不能取得。
+未取得或產生保留明文、nonce、digest、公開算子或 $\chi$；
+未做具名網絡求值、科學數值或符號計算、科學 RNG、撒點、
+producer、raw／sealed／formal 資料讀取或文獻檢索。
+本輪僅作 Git 身分核對、合併、文件閱讀和文字準備；
+沒有聲稱資料 GO、規格 GO 或科學 PASS。
+下一 EXP-ID 0231。

@@ -1365,3 +1365,17 @@ PR 保持 draft，待 r4 公開 head exact-head 複核；
 契約 GO 前不登記資料、起草條件規格或開始研究。
 formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
 隔離不變；本追加不是 ACT 或 AMEND。
+
+## PR #125 合併後的資料門檻準備界線（2026-12-06；只追加）
+
+Claude 對 r4 文字給契約 GO；PR #125 的公開 exact head
+`de83abb93d102f8c7ee2d55a04f240b34033570b` 經同 head
+CI #368 成功後 rebase 合併到 main `12d027ab30672c79f68cf4e7bdd919235dc3a7ee`；
+main tree `04f184e72f4ea039cb6d1fc816f600f0919b350c` 與
+核准的 r4 tree 相同。Claude 的 r4 原句由操作者轉交，見 EXP-0229。
+本輪只可準備公開資料入口與待辦欄位；操作者保管未來的保留資料，
+獨立資料審查者尚未指定，因此**資料 GO 尚不可取得**。
+保留資料提出者亦未指定；本次不產生九筆保留資料、nonce、
+digest 或方向條件 $\chi$，不求值具名網絡。
+formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed 隔離不變；
+這不是 ACT、AMEND、資料 GO、規格 GO 或科學執行授權。
