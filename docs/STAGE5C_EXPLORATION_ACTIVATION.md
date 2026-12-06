@@ -1436,3 +1436,14 @@ exact head 與 CI 均核對且無阻擋時直接合併。遠端
 與兩端口正算子參數族，見 EXP-0236，故不宣稱輸入盲選。
 這是 E0 紙上工作；不開啟新科學程式、RNG、撒點或 formal
 raw／sealed／producer／seed，尚未產生任何方向 PASS。
+
+## 公開輸入 v0.1 草稿交付界線（2026-12-06；只追加）
+
+先行三帳本地 commit `66050482` 之後，另 commit 交
+[公開輸入草稿](foundations/kq_quantum_process_public_inputs_v0_1.md)
+及 README／STATUS 目前狀態，作者紙上接觸見 EXP-0237。
+九筆資料和兩個負控制全部公開，僅計資料入口與無方向
+機率，沒有 χ 或 $S_{\mathcal D}$ 求值。後續 Gemini
+核對若有錯須另版追加修正，不能改稱本版先已 PASS。
+formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
+隔離不變；本追加不授權新的科學程式或正式評測。
