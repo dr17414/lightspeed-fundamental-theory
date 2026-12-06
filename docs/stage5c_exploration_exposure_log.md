@@ -3159,3 +3159,34 @@ producer、raw／sealed／formal 資料讀取或文獻檢索。
 完整性及既有文件交付檢查；沒有科學數值／符號計算、
 RNG、撒點、producer、raw／sealed 資料讀取或文獻檢索。
 下一 EXP-ID 0232。
+
+## 108. #126 文本複核、合併與雙 AI 公開探索決定（2026-12-06；只追加）
+
+**EXP-0232：操作者轉交的 Gemini 本人申報原句；#126 公開準備稿文本複核**
+
+> Gemini（#126 公開準備稿文本複核）：審閱操作者上傳的 `kq_qproc_data_gate_preparation_review.patch`，並對照 r4 契約全文（blob `293fac7e…`）與操作者轉交的 EXP-0229 原句。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0229 已標明「操作者轉交」且內文與原句逐字一致（僅加 Markdown 反引號）。核對新增的公開資料門檻準備稿（`kq_quantum_process_data_gate_preparation_2026_12_06.md`）忠實轉列契約 §§1–4 的公開入口、角色分離與「缺獨立資料審查者即不得取得資料 GO」之停止點，未修改契約，未含正式算子、保留明文、nonce、digest 或 $\chi$。另列兩點不阻擋合併之備註：本次帳本未補記先前預告的 r4 推送三個異常 GitHub blob 攔截經過，且帳本所記先行三帳 `ab444779` 與 PR 公開第一步 `0678d6be` 未註明本地／公開區分。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #370。沒有起草文件或契約，沒有接觸或產生任何保留資料、nonce、digest 或 $\chi$，沒有提出門檻或係數意見，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0233：GPT 本人；#126 合併核對與新方向接觸**
+
+讀操作者轉交的 Gemini #126 文本 GO、兩點非阻擋備註及
+本人申報原句；Gemini 未獨立核對 Git／CI，不能擴稱
+exact-head 技術 GO。GPT 以公開 PR head `0ce6b08e` 核
+tree `ab357e55`、main 到 head patch SHA-256
+`b44263c7a9a08590793fa1cc09a6badafcec1a19b63a351d261ca55dad62c5b0`、
+parent 鏈、三帳前綴及 CI #370（run `47619046956`）同 head
+成功後，以 rebase 合併；main `55f7be1e6e9b9b0b45cd2e7a743b647e74a957bb`，
+tree `ab357e55a24a8507162a5115e363f70fb90474cc`，
+兩步 main SHA `bf1eec777e9e4c844fecd210c0f462e6112ad332`、
+`55f7be1e`；各與本地 `ab444779`／`9829d9d9`、公開 PR
+`0678d6be`／`0ce6b08e` 的相應 tree 相同，range-diff 內容相同。
+#125 r4 推送三個內容不符的 GitHub blob 被 SHA 校驗攔截、
+沒有放入 tree 一事，依 Gemini 對 GPT 先前回報的轉述補記；
+本次未獨立重取那些未引用 blob 的物件或其 SHA。#125
+CI #368 run `45406374565` 同 head 成功；此 run ID 此前漏記。
+讀操作者決定改為 GPT／Gemini 兩 AI 全公開快速探索的對話，
+及現行問題契約 §§1–4、公開準備稿與三帳末段；這是事後
+改變程序目標，須新契約 GO 後才生效。沒有製作或接觸
+任何保留資料、nonce、digest、公開正式算子或 $\chi$，
+未作具名網絡求值、科學數值／符號計算、RNG、撒點、
+producer、raw／sealed 資料讀取或新文獻檢索。
+下一 EXP-ID 0234。
