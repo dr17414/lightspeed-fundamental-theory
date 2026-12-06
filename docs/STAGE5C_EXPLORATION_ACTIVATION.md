@@ -1418,3 +1418,21 @@ commit 順序與探索證據標記。仍待 Gemini 複核、沒有契約 GO；
 在新修約合併前，#125 舊門檻仍生效。formal／E0 等
 既有隔離不變；E0 的 `ACTIVE-PAPER-ONLY` 不因修約草稿
 開放新模型程式試算；本追加不是 ACT 或 formal AMEND。
+
+## #127 合併後的公開輸入固定界線（2026-12-06；只追加）
+
+Gemini 對 #127 公開探索修約給文本 GO，GPT 核同一 head 的
+CI #372、patch 與 tree 後，以 rebase 合併 main `ad685d86`，
+tree `776f155d` 與送審 head 相同。三層 SHA 與 Gemini 原句
+見 EXP-0235–0236。修約僅對新探索版本生效；#125、#126 的
+歷史狀態不回寫。操作者授權此後同類 PR 在 Gemini 文本 GO、
+exact head 與 CI 均核對且無阻擋時直接合併。遠端
+`codex/qproc-open-exploration`、`codex/qproc-data-preparation`
+於先行登記時仍存在，不宣稱已刪除。
+
+下一 commit 只可交全公開的九筆正式輸入及 Z2／X2 負控制，
+列算子、無向來歷、型別、正性、trace、Δ 與 A／B 非等價證據，
+不寫 χ 或求方向結果。作者已在先行 commit 前想到 Bell 接線
+與兩端口正算子參數族，見 EXP-0236，故不宣稱輸入盲選。
+這是 E0 紙上工作；不開啟新科學程式、RNG、撒點或 formal
+raw／sealed／producer／seed，尚未產生任何方向 PASS。

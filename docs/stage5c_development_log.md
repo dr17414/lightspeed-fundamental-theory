@@ -1595,3 +1595,24 @@ main `55f7be1e` 同 tree。Gemini 原句及傳輸補記見接觸帳。
 此前曝光須申報；有限通過不等於物理或外部驗證。
 Gemini 尚未複核，修約不生效，未構造資料或 $\chi$。
 E0 的紙上權限維持；新科學程式執行仍需另案具名授權。
+
+## #127 合併及新版公開輸入先行登記（2026-12-06；只追加）
+
+Gemini 對 #127 修約文本 GO，GPT 對 PR head `4b42edb9`
+核 patch SHA-256 `8ab17fdd…68d63c`、CI #372 run
+`47622567197` 成功，再以 rebase 合併。公開 base `55f7be1e`；
+先行三帳的本地／PR／main SHA 為 `3faf652d`／`90aabd71`／
+`75eedce6`，tree `d905a141`；修約步的本地／PR／main 為
+`627c95d1`／`4b42edb9`／`ad685d86`，tree `776f155d`。
+兩步 main 的 parent 鏈連續，range-diff 內容相同，committer
+時間均為台北 2026-12-06 15:36:19。Gemini 原句及接觸見
+EXP-0235–0236。遠端 `codex/qproc-open-exploration` 與
+`codex/qproc-data-preparation` 在本先行登記時均仍存在。
+
+新修約允許固定公開輸入、再固定 χ、再公開所有結果；本輪
+先行三帳後才新增第一步輸入文件。作者在先行 commit 前
+已閱讀 #125、#126、修約及既有盤點，想到 Bell 接線與
+二 outcome 正算子的簡單參數族，且在腦中推得 Δ 與兩端
+相關機率的形式；故此步不稱盲選，也不假稱 Gemini 已
+複核任何算子。只做紙上資料構造及文件驗證，未選 χ、
+未求任何方向類；E0 保持 `ACTIVE-PAPER-ONLY`。
