@@ -3264,3 +3264,39 @@ S6／S7 文獻原文。以 CI 固定依賴補裝 pytest／mpmath，
 科學數值／符號探索程式，沒有使用研究 RNG、撒點、
 producer、formal seed，沒有讀 raw／sealed 資料；
 Git／完整性與文字查核只作交付驗證。下一 EXP-ID 0238。
+
+## 110. #128 複核與候選固定前的接觸（2026-12-07；只追加）
+
+**EXP-0238：操作者轉交的 Gemini 本人申報原句；#128 公開輸入 v0.1 文本複核**
+
+> Gemini（#128 公開輸入 v0.1 文本複核）：審閱操作者上傳的 `kq_qproc_public_inputs_review.patch`，並對照 #125 契約與 #127 修約。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0235 已標明「操作者轉交」且內文與本人原句逐字一致；EXP-0236 與開發日誌已補記 #127 兩步三層 SHA 對照、CI #372 run `47622567197`、遠端分支狀態及公開輸入的事前構想披露。紙上手算核對新增的公開輸入稿（`kq_quantum_process_public_inputs_v0_1.md`）：九筆正式輸入之 Bell 接線態與對稱二 outcome 算子均屬無向構造、正定且符合局部 trace 規一化，全部 $\Delta=1>0$；驗算 S6 (26) 兩端相關機率 $\Pr_t(s,r)=(1+srt^2)/4$（A 行 $5/8$、B 行 $25/32$）及譜隙 $t$ 不變性，確認四對 A／B 非等價；另紙上核對資料自同構未封死四圖 A／B 分屬不同全局翻轉軌道的可能性；Z2（`INVALID-0`）與 X2（`INVALID-TYPE`）入口分類正確，且文件未固定 $\chi$ 或求值方向。另列一點不阻擋合併之備註：帳本所記先行三帳 `66050482` 與 PR 公開第一步 `9f46b625` 建議合併後補記三層對照。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #374。沒有起草文件、資料或 $\chi$，沒有提出門檻或係數意見，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0239：GPT 本人；#128 技術核對及候選 χ 固定前接觸**
+
+讀 Gemini 對 #128 的文本 GO、#125 契約 §§1–3、#127 修約
+§§1–5、#128 公開輸入全文及三帳末段。核 `origin/main`
+`c3c8c407a8cb156cc743751d70e66df76f16d378`，tree
+`76b0b13fbf80286ca04df60825c0b631456b0d02`，parent
+`b61b6536cd01307413ada93057c941513759f870`；
+#128 兩步本地／PR／main SHA 依序為
+`66050482`／`9f46b625`／`b61b6536`（tree `b060fdd7`）及
+`467d940c`／`59027d5d`／`c3c8c407`（tree `76b0b13f`）。
+CI #374 run `47625225201` 在 PR head 成功，依先前技術
+核對及操作者合併後核對記錄；本次沒有重新呼叫 API。
+`git ls-remote` 見 `codex/qproc-data-preparation`、
+`codex/qproc-open-exploration`、`codex/qproc-public-inputs`
+仍存在，沒有刪除。
+
+在本先行三帳 commit 前、已看過公開資料的 $t=1/2$、$3/4$
+及 Gemini 的兩端相關手算，於腦中構想以 S6 outcome 的
+邊端相關總變差類分數和逐點入出度平方和作單一候選，
+並想到以 $1/2$ 為公開資料間的門檻；這是**看過目錄後
+選的門檻**，不得稱候選盲選。也在腦中預見度數分數
+可能使 Y3-B、C3-A 等例有多個翻轉類，曾想過加
+tie-break，為避免結果導向的增補而不採用。本次只作
+不完整的心算風險預覽，未正式完整枚舉任何具名
+$S_{\mathcal D}$，沒有記正式方向結果；之後研究須照實
+申報先前曝光，不能用公開 Git 次序冒稱心理上的盲測。
+未讀新文獻或 formal raw／sealed 資料；未用研究 RNG、
+撒點、producer，未寫或執行科學數值／符號程式。
+下一 EXP-ID 0240。

@@ -1447,3 +1447,18 @@ raw／sealed／producer／seed，尚未產生任何方向 PASS。
 核對若有錯須另版追加修正，不能改稱本版先已 PASS。
 formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
 隔離不變；本追加不授權新的科學程式或正式評測。
+
+## #128 合併後的候選固定先行界線（2026-12-07；只追加）
+
+#128 經 Gemini 文本 GO、同 head CI #374 成功後以 rebase 合併；
+main `c3c8c407a8cb156cc743751d70e66df76f16d378`，
+tree `76b0b13fbf80286ca04df60825c0b631456b0d02`。
+本地／PR／main 的兩步 SHA 對照及 Gemini 申報見 EXP-0238–0239。
+遠端 `codex/qproc-data-preparation`、`codex/qproc-open-exploration`、
+`codex/qproc-public-inputs` 此時仍存在，未宣稱刪除。
+下一 commit 僅可固定單一紙上候選 $\chi$、全部門檻及逐方向
+報告格式；正式具名方向結果須在候選固定後另 commit 公開。
+作者先前已看到公開 $t$ 值，並在先行登記前心算預見某些
+候選的可能多解；不能稱盲選。E0 `ACTIVE-PAPER-ONLY`、
+formal／raw／sealed／producer／seed 隔離維持；本追加不是
+ACT、AMEND、科學程式或正式測量授權。
