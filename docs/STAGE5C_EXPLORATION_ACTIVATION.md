@@ -1462,3 +1462,15 @@ tree `76b0b13fbf80286ca04df60825c0b631456b0d02`。
 候選的可能多解；不能稱盲選。E0 `ACTIVE-PAPER-ONLY`、
 formal／raw／sealed／producer／seed 隔離維持；本追加不是
 ACT、AMEND、科學程式或正式測量授權。
+
+## CHI-01 紙上候選固定交付界線（2026-12-07；只追加）
+
+先行三帳本地 commit `48a7a28` 後，另 commit 交
+[候選固定稿](foundations/kq_quantum_process_chi01_candidate_spec_v0_1.md)
+與 README／STATUS 目前狀態。候選僅用無向事件機率相關
+及候選方向的頂點入出度平方和，固定單一門檻與全目錄
+枚舉格式；作者看過資料後的門檻與可能多解預覽已先記
+EXP-0239。待 Gemini 文本複核；此步**沒有**正式具名
+方向結果，後一獨立 commit 才可全部列出（含 FAIL）。
+formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
+隔離不變；本追加不授權新科學程式或量測。
