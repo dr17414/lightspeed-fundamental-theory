@@ -1487,3 +1487,15 @@ patch hash 與 CI #376 success 後 rebase 合併 #129；main
 固定的 (C.1)–(C.5) 及公開資料不更動。作者在先行
 commit 前已依固定規則心算各圖 Q 類型，見 EXP-0242。
 E0 保持 `ACTIVE-PAPER-ONLY`，本追加不授權科學程式。
+
+## CHI-01 全部結果交付界線（2026-12-08；只追加）
+
+先行三帳本地 commit `e18a436` 後，另 commit 交
+[全部紙上結果](foundations/kq_quantum_process_chi01_full_results_v0_1.md)、
+更新 README／STATUS 目前狀態並追加帳本；作者接觸 EXP-0243。
+九筆正式輸入與 Z2／X2 完整列出，Y3-B、C3-A
+均有三對定向，依固定 (D.1) 判 CHI-01 v0.1
+`E-RULE-FAIL`。候選、門檻和資料不回寫；此結果待
+Gemini 逐式複核，不是外部重現或整條路線 no-go。
+E0 紙上界線、formal／raw／sealed／producer／seed
+隔離維持；不授權新的科學程式或測量。
