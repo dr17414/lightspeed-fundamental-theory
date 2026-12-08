@@ -3319,3 +3319,36 @@ integrity／既有 regression 檢查；沒有新文獻檢索，
 沒有寫或執行科學數值／符號程式、研究 RNG、撒點、
 producer，也沒有讀 formal raw／sealed／seed 資料。
 下一 EXP-ID 0241。
+
+## 111. #129 複核及 CHI-01 結果前接觸（2026-12-08；只追加）
+
+**EXP-0241：操作者轉交的 Gemini 本人申報原句；#129 CHI-01 v0.1 候選固定稿文本複核**
+
+> Gemini（#129 CHI-01 v0.1 候選固定稿文本複核）：審閱操作者上傳的 `kq_qproc_chi01_candidate_review.patch`，並對照 #125 契約、#127 修約與 #128 公開輸入。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0238 已標明「操作者轉交」且內文與本人原句逐字一致；EXP-0239 與開發日誌已補記 #128 兩步三層 SHA 對照、CI #374 run `47625225201`、三條遠端分支狀態，以及看過公開 $t$ 值後選定門檻 $1/2$ 與多解風險預覽的事前接觸披露。核對新增的候選固定稿（`kq_quantum_process_chi01_candidate_spec_v0_1.md`）：(C.1)–(C.5) 為單一有限、精確算術且無圖名分案的條件，未在資料中預設時間或進出標記；紙上核對圖同構、局部 unitary、整組正比例重標定、全網絡複共軛同變與全局翻轉閉合論證正確，且明言翻轉閉合不等於 (D.1) 唯一性；§4 完整規定第三步全目錄與 $2^{\vert{}E\vert{}}$ 枚舉報告格式及先報 FAIL 之原則，本稿未報出正式具名方向結果或 PASS，並維持 E0 `ACTIVE-PAPER-ONLY`。另列一點不阻擋合併之備註：帳本所記先行三帳 `48a7a28` 與 PR 公開第一步 `f497a294` 建議合併後補記三層對照。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #376。沒有起草文件、資料或 $\chi$，沒有提出門檻或係數意見，沒有執行具名網絡方向枚舉或科學數值／符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0242：GPT 本人；#129 合併核對及第三步紙上預覽**
+
+Gemini 的文本 GO 實際範圍只及文件、公式，不冒稱它
+跑了 Git 或 CI。GPT 核 PR #129 exact head
+`4bef4b5df88fff14feae265f7b2c7003139ceae6`，tree
+`314dba3a418ea168d7952bb6eb0cef443ac98d7c`，
+patch SHA-256 `8b220a4da4847ceedcd6502b8286cb1e2a647910d835f17e8436d7c58cf644c3`，
+CI #376 run `47849468144` 同 head success，rebase
+合併 main `03780d240f118093cffcf4ebc0c4542d1cc26b21`；
+公開 main parent 鏈 `c3c8c407` → `f2d6d82e` →
+`03780d24`，tree `04df3b97` → `314dba3a`，兩步
+`git range-diff` 與 PR 內容標 `=`。本地／PR／main
+SHA 為 `48a7a28`／`f497a294`／`f2d6d82e` 及
+`1e666c5`／`4bef4b5d`／`03780d24`。四條遠端
+`codex/qproc-chi01`、`codex/qproc-public-inputs`、
+`codex/qproc-open-exploration`、`codex/qproc-data-preparation`
+於先行檢查仍存在，沒有刪除。
+
+作者在本先行 commit 前已讀固定候選與公開輸入，於腦中
+依邊端相關 $c=t^2$、度數不平衡 Q 心算 W2、P3、Y3、
+C3、B2 的定向型別，確知可能多解；此屬**候選已公開
+固定後、結果公開前**的接觸，非盲測也不聲稱先行 commit
+前未推導。正式完整表及逐項判定須在後一 commit 公開。
+未改資料或候選、未寫／執行科學數值或符號程式，
+未用 RNG、撒點、producer，未讀 formal raw／sealed／seed
+資料或新文獻。下一 EXP-ID 0243。

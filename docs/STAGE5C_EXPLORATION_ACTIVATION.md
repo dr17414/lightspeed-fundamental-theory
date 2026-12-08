@@ -1474,3 +1474,16 @@ EXP-0239。待 Gemini 文本複核；此步**沒有**正式具名
 方向結果，後一獨立 commit 才可全部列出（含 FAIL）。
 formal／E0、A／B、UNKNOWN、raw／sealed／producer／seed
 隔離不變；本追加不授權新科學程式或量測。
+
+## #129 合併後的全部結果先行界線（2026-12-08；只追加）
+
+Gemini 對候選固定稿文本 GO，GPT 核 exact head、tree、
+patch hash 與 CI #376 success 後 rebase 合併 #129；main
+`03780d240f118093cffcf4ebc0c4542d1cc26b21`、tree
+`314dba3a418ea168d7952bb6eb0cef443ac98d7c`。
+本地／PR／main SHA 對照及 Gemini 原句見 EXP-0241–0242。
+本先行 commit 只追加三帳；下一 commit 方交 CHI-01 v0.1
+全部紙上結果，九筆有效資料與 Z2／X2 均列，含 FAIL；
+固定的 (C.1)–(C.5) 及公開資料不更動。作者在先行
+commit 前已依固定規則心算各圖 Q 類型，見 EXP-0242。
+E0 保持 `ACTIVE-PAPER-ONLY`，本追加不授權科學程式。
