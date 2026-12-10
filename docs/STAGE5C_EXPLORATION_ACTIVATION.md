@@ -1525,3 +1525,15 @@ v0.1 `E-RULE-FAIL` 保持原樣；作者已接觸 #130 全部
 結果，並在先行前選擇逐邊加權思路，不能稱盲選。
 E0 `ACTIVE-PAPER-ONLY` 及 formal／raw／sealed／
 producer／seed 隔離維持；本追加不是 ACT 或 AMEND。
+
+## CHI-02 v0.1 紙上候選固定交付界線（2026-12-11；只追加）
+
+先行三帳 commit `ae84d453` 後另 commit 新增
+[CHI-02 候選固定稿](foundations/kq_quantum_process_chi02_candidate_spec_v0_1.md)、
+替換 README／STATUS 目前狀態段並追加本帳；作者
+接觸見 EXP-0250。逐邊 `c_e` 作正權重參與待檢
+定向的平方和，保留全平手；公式、門檻、全目錄
+報告方法已固定，但**未**列正式具名方向結果。
+待 Gemini 文本複核，沒有候選 PASS；後一獨立
+commit 才可報全部結果（含 FAIL）。E0 紙上與
+formal／raw／sealed／producer／seed 隔離不變。
