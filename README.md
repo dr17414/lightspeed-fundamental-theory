@@ -31,7 +31,7 @@
 
 - **T2＋T3限定解析已確認**：[T2總量審計](docs/foundations/t2_class_sum_audit_v0_1.md)與[T3 sector能力審計](docs/foundations/t3_sector_capability_audit_v0_1.md)經 #90 exact-head GO、CI #285成功後原樣合併main `a5f584a6`（tree `bc579c93`）。T2確認measure換算與條件式相消／改善式；T3確認§6各自有作用域的no-go及「需外加」判定，不構成全面spinor不可能定理。物理詮釋仍探索，具體class／F_N／分母界、一般intrinsic spinor與動力學仍OPEN；契約不改，C2暫停；該輪未構造K。
 
-- **目前狀態：CHI-01 v0.1 封存、下一版前提理由待複核（2026-12-10）**：[全部紙上結果](docs/foundations/kq_quantum_process_chi01_full_results_v0_1.md)經 Gemini 文本 GO 與 CI #378 同 head 成功，#130 兩步 rebase 合併 main `01288b09`／tree `53696a0d`；Y3-B、C3-A 各有三個翻轉對，`E-RULE-FAIL` 依原作用域封存。[下一版前提理由登記](docs/foundations/kq_quantum_process_next_candidate_premise_note_2026_12_10.md)僅擬保留 #128 輸入並另版研究 χ 的逐邊資料使用，未固定新候選或結果，待 Gemini 文本複核。E0 仍 `ACTIVE-PAPER-ONLY`，formal／raw／sealed／producer／seed 隔離不變。
+- **目前狀態：CHI-02 v0.1 紙上候選待複核（2026-12-11）**：CHI-01 的 [`E-RULE-FAIL`](docs/foundations/kq_quantum_process_chi01_full_results_v0_1.md) 原樣封存；[#131 前提理由登記](docs/foundations/kq_quantum_process_next_candidate_premise_note_2026_12_10.md)經 Gemini 文本 GO 與 CI #380 同 head 第三次成功後合併 main `50f5e90d`／tree `a09dbc84`。[CHI-02 候選固定稿](docs/foundations/kq_quantum_process_chi02_candidate_spec_v0_1.md)沿用 #128 資料，以逐邊無向分數作定向比較權重，尚待 Gemini 複核；**未**發布正式方向結果或 PASS。E0 仍 `ACTIVE-PAPER-ONLY`，formal／raw／sealed／producer／seed 隔離不變。
 
 ### 尚未完成：
 - **Emergent Dirac operator** (湧現自旋/手徵 Dirac 算子)

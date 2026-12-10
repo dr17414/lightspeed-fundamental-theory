@@ -1511,3 +1511,39 @@ SHA 見 EXP-0244–0245。本先行 commit 僅追加三帳，
 CHI-01 v0.1 的 `E-RULE-FAIL` 保留原作用域。
 E0 `ACTIVE-PAPER-ONLY` 及 formal／raw／sealed／
 producer／seed 隔離均維持。
+
+## #131 合併後的 CHI-02 候選固定先行界線（2026-12-11；只追加）
+
+Gemini 對 #131 完整 patch 與兩份拆分增量均給本地文本 GO；
+GPT 核同 head CI #380 第三次成功，rebase 合併 main
+`50f5e90d`／tree `a09dbc84`。前兩次是既有 `/proc` 競態
+失敗；三層 SHA、上傳攔截經過及 Gemini 原句見
+EXP-0246–0249。本先行 commit 只追加三本帳，下一
+commit 方可固定 CHI-02 紙上候選與全目錄報告格式，
+不得先公開正式方向求值或 PASS。#128 資料及 CHI-01
+v0.1 `E-RULE-FAIL` 保持原樣；作者已接觸 #130 全部
+結果，並在先行前選擇逐邊加權思路，不能稱盲選。
+E0 `ACTIVE-PAPER-ONLY` 及 formal／raw／sealed／
+producer／seed 隔離維持；本追加不是 ACT 或 AMEND。
+
+## CHI-02 v0.1 紙上候選固定交付界線（2026-12-11；只追加）
+
+先行三帳 commit `ae84d453` 後另 commit 新增
+[CHI-02 候選固定稿](foundations/kq_quantum_process_chi02_candidate_spec_v0_1.md)、
+替換 README／STATUS 目前狀態段並追加本帳；作者
+接觸見 EXP-0250。逐邊 `c_e` 作正權重參與待檢
+定向的平方和，保留全平手；公式、門檻、全目錄
+報告方法已固定，但**未**列正式具名方向結果。
+待 Gemini 文本複核，沒有候選 PASS；後一獨立
+commit 才可報全部結果（含 FAIL）。E0 紙上與
+formal／raw／sealed／producer／seed 隔離不變。
+
+## #132 r2 原句更正界線（2026-12-11；只追加）
+
+Gemini r1 審查確認候選式與全目錄格式均成立，但
+EXP-0248 誤標其拆分核對原句，故暫緩合併。更正
+追加見 EXP-0251–0253：保留錯誤原帳，明文撤回
+其「Gemini 原句」歸屬，逐字登記操作者轉交的
+真正原句；同一 r2 只修 CHI-02 行內數學顯示。
+候選公式與資料不動，仍待 Gemini 對新 exact head
+給文本 GO 及同 head CI，未列正式方向結果。

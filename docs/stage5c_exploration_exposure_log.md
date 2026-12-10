@@ -3403,3 +3403,132 @@ commit 才寫前提與理由，不固定新 χ、常數或輸出。
 未讀新文獻，未寫或執行科學數值／符號程式，
 未用 RNG、撒點、producer，未讀 formal raw／sealed／
 seed 資料。下一 EXP-ID 0246。
+
+## 113. #131 前提理由更正追加與 CHI-02 候選先行接觸（2026-12-11；只追加）
+
+**EXP-0246：GPT 本人；#131 第二步交付及公開合併更正追加**
+
+先行三帳本地 commit `37cf8102`（tree `1f852618`）後，
+第二步本地 `e0316604`（tree `a09dbc84`）才交
+[前提理由稿](foundations/kq_quantum_process_next_candidate_premise_note_2026_12_10.md)、
+README／STATUS 目前狀態。這一筆是當時第二步
+漏登交付界線的**較晚更正追加**，不倒稱事前留白。
+完整 patch SHA-256 `7dc352f0eb9b0d953c092729d067264d368d561750c251d95571b48a48a71efa`；
+兩份拆分增量 SHA-256 依序為
+`2462881040e28eb0c938b75a882ccfb5cb8fa6b84c788bdc37cd6aedc073571e`、
+`5f0140c478a2534d32cc46dfe11b67f9fadc9ab0c33f754e9dbea6c75618479b`。
+Gemini 在推送前對完整與拆分 patch 各給本地
+文本 GO；其實際申報原句見 EXP-0247–0248。
+
+GitHub 寫入通道對既有公開
+`docs/stage5c_exploration_exposure_log.md` 追加後的
+完整 blob **兩次自動審核攔截**，當時沒有上傳該
+blob、沒有建 PR；操作者其後明確授權，限定原 repo
+`dr17414/lightspeed-fundamental-theory`、上述兩步
+tree，並確認它是既有公開紀錄，不含實際私密資料或
+nonce。依該授權重試上傳成功；公開 PR #131
+兩步為 `f4c5ea49`／`7ab4fdcc`，
+rebase 後 main 為 `9443cdcc`／`50f5e90d`，
+各步 tree 分別 `1f852618`／`a09dbc84`，
+parent 鏈連續、range-diff 內容相同。CI #380
+run `48488670469` 在同一 PR head 前兩次因
+`test_worker_kernel_parent_death_guard` 的既有
+`/proc` 競態失敗（每次 555 passed），第三次
+重跑 success；這些 CI 重跑不是科學結果。
+GPT 核 exact head、tree、diff hash 後依操作者先前
+授權以 rebase 合併 #131，main
+`50f5e90d3236e4586e7ec4fe45c7598ff6843ad3`，
+tree `a09dbc846a830125455a19ea51547b6084543a12`。
+本次尚未固定 CHI-02 或給新方向結果。
+
+**EXP-0247：操作者轉交的 Gemini 本人申報原句；#131 完整 patch 本地文本複核**
+
+> Gemini（下一版前提與理由稿本地 patch 文本複核）：審閱操作者上傳的 `kq_qproc_next_candidate_premise_review.patch`（GPT 回報 SHA-256 `7dc352f0…`、本地兩步 tree `1f852618`／`a09dbc84`，尚未建 PR 或跑 CI），並對照 #125 契約、#127 修約與 #128–#130 已合併文件。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0244 已標明「操作者轉交」且內文與本人原句逐字一致（僅 `$2^{|E|}$` 處採 `\vert{}` 跳脫）；EXP-0245 與開發日誌已補記 #130 兩步三層 SHA 對照及 CI #378 run `48005150282`。核對新增的前提與理由稿（`kq_quantum_process_next_candidate_premise_note_2026_12_10.md`）：準確界定 CHI-01 v0.1 之 `E-RULE-FAIL` 作用域、不外推為路線 no-go；明示保留 #128 公開輸入並擬允許逐邊無向資料分數參與定向比較，如實揭露方向源自已見 FAIL 與 EXP-0245 接觸；未固定新公式、門檻或結果，保留 #125／#127 全部可失敗義務、`EXTERNAL-REPLICATION-PENDING` 與 E0 `ACTIVE-PAPER-ONLY`。另列三點程序備註：尚未建立公開 PR 與同 head CI，故本判決僅為本地 patch 文本複核 GO，須待公開推送與同 head CI 通過後方可合併並補記 GitHub 上傳攔截經過；本 patch 三本帳僅含第一步先行紀錄而未附第二步交付條目與 EXP-0246，建議於推送前補齊或下一輪補記；遠端分支狀態未更新。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check` 或 pytest。沒有起草文件、資料或新候選，沒有提出 CHI-02 公式、門檻或破平手建議，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0248：操作者轉交的 Gemini 本人增補申報原句；#131 拆分增量核對**
+
+> Gemini（下一版前提與理由稿拆分增量 patch 核對）：比對操作者上傳的兩份增量 patch（`kq_qproc_next_candidate_premise_01_ledgers.patch` 與 `kq_qproc_next_candidate_premise_02_note.patch`）與先前已給本地文本複核 GO 的完整 patch（`kq_qproc_next_candidate_premise_review.patch`）。核對第一步僅於檔尾追加三本帳，第二步僅更新 `README.md` 1 行、`docs/STATUS.md` 2 行並新增 `kq_quantum_process_next_candidate_premise_note_2026_12_10.md`，兩份檔案完全互斥且全部 git index 雜湊與增刪內容皆與原完整 patch 逐行一致，未更動已審正文。維持本地 patch 文本複核 GO，須待公開推送、建立 PR 並取得同 head CI 成功後方可合併；EXP-0246、上傳受阻經過與遠端分支狀態同意留待下一份帳本更正追加。本環境無本地執行與 GitHub API 權限，未獨立驗證兩份 patch 的 SHA-256、TAB／CR、tree（`1f852618…`／`a09dbc84…`）、integrity、`git diff --check` 或 pytest。沒有起草文件、資料或新候選，沒有提出 CHI-02 公式、門檻或破平手建議，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0249：GPT 本人；CHI-02 先行接觸及交付界線**
+
+讀 #125、#127、#128、#129、#130、#131 原文及三帳末段。
+知道公開 A／B 的 $t$ 值與 CHI-01 在 Y3-B、C3-A
+的三對 FAIL，先行 commit 前想到沿用舊的事件機率
+邊際分數 $c_e$，改用正權重 $1+c_e$ 形成頂點入出
+差的平方和，並暫定保留舊的全局 $c=1/2$ 分支門檻。
+這一候選選擇發生在看到 FAIL 後；不是由獨立物理
+原則推出，也非盲選。作者只作符號層同變性與
+可能失敗型別的思考，未逐圖正式枚舉、未對九筆
+具名輸入計算新 $S_{\mathcal D}$ 或 PASS。
+本先行 commit 只追加三帳；後一 commit 才交完整
+候選規格及全目錄報告格式。`git ls-remote` 查到
+遠端 `codex/qproc-chi01`、`codex/qproc-chi01-results`、
+`codex/qproc-data-preparation`、
+`codex/qproc-next-candidate-rationale`、
+`codex/qproc-open-exploration`、
+`codex/qproc-public-inputs` 均仍存在；沒有刪除。
+未讀新文獻，未讀 formal raw／sealed／seed；未寫或
+執行科學數值／符號程式，未用 RNG、撒點、producer。
+只用 Git 與文件讀取作程序核對。下一 EXP-ID 0250。
+
+**EXP-0250：GPT 本人；CHI-02 v0.1 紙上候選固定稿交付**
+
+先行三帳 commit `ae84d453e690e94289969b92e49bd80672bbda98`
+之後，依 EXP-0249 已申報的事後構想，新增
+[CHI-02 v0.1 候選固定稿](foundations/kq_quantum_process_chi02_candidate_spec_v0_1.md)。
+讀 #125、#127、#128、#129、#130、#131 原文；
+取無向 outcome 聯合分布的逐邊相關 `c_e`，
+以 `1+c_e` 作待檢定向的每個頂點入出
+差權重，沿用 `c=1/2` 分支，保留全平手。
+紙上核對公式對圖／端口同構、局部 unitary、
+正比例重標定、全網絡複共軛及全局翻轉的
+相容性；**沒有**推導任何具名圖的正式
+`S_{\mathcal D}`、完整枚舉或 PASS／FAIL。
+門檻和權重是接觸既有 FAIL 後的探索選擇，
+不是獨立物理導出、盲選或樣本外檢驗。
+在正式候選 commit 前，作者曾粗略想過加權
+可能改變 Y3-B 與 C3-A 的多解，亦留意 P3、
+B2 的極值類型；沒有逐項完成或發布枚舉，
+也不將這種預覽當作新候選的成功證據。
+本步只改新候選稿、README／STATUS 目前狀態
+及三本帳追加；#128 資料、CHI-01 FAIL 和
+#131 前提理由稿不回寫。未讀新文獻原文，
+未寫或執行科學數值／符號程式，未用 RNG、
+撒點、producer，未讀 formal raw／sealed／seed。
+完整性與 Git 核對只是交付驗證；Gemini
+尚未複核本候選。下一 EXP-ID 0251。
+
+## 114. #132 r1 複核與 EXP-0248 原句更正（2026-12-11；只追加）
+
+**EXP-0251：操作者轉交的 Gemini 本人申報原句；#132 r1 文本複核**
+
+> Gemini（#132 CHI-02 v0.1 候選固定稿 r1 文本複核）：審閱操作者上傳的 `kq_qproc_chi02_candidate_review.patch`（PR #132 head `a35b736e`），並對照 #125 契約、#127 修約、#128 公開輸入、#131 前提理由稿及本人先前申報原句。核對三本帳均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0247 與本人 #131 完整 patch 原句逐字一致，EXP-0246、EXP-0249、EXP-0250 已補齊 #131 第二步更正、三層 SHA、GitHub 通道兩度攔截經過、CI #380 run `48488670469`、六條遠端分支狀態及事後構想披露。核對新增的候選固定稿（`kq_quantum_process_chi02_candidate_spec_v0_1.md`）：(H.1)–(H.5) 逐邊無向加權公式、單一門檻、同變性與全局翻轉閉合論證、§4 全目錄報告格式及 E0 `ACTIVE-PAPER-ONLY` 邊界均符合契約與修約，未報出正式具名方向結果或 PASS。惟發現一項阻擋合併問題：接觸帳 EXP-0248 標為本人增補申報原句，但內文與本人實際出具之 #131 拆分核對原句不符，且夾入原句未申報之「全部 git index 雜湊」核對字句。判需修訂後再給文本複核 GO（暫緩合併），並另建議順手將候選稿內誤以反引號包裹之行內 LaTeX 改回 `$ ... $`，以及合併後補記先行三帳本地／PR／main 三層對照。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #382。沒有起草文件、資料或新候選，沒有提出門檻或係數意見，沒有執行具名網絡方向枚舉或科學數值／符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0252：更正追加；EXP-0248 誤標 Gemini 原句**
+
+EXP-0248 的引文是 GPT 把另一段拆分核對文字
+誤當成 Gemini 本人申報原句而寫入；其中
+「全部 git index 雜湊與增刪內容皆與原完整 patch
+逐行一致」**不能歸於 Gemini 的本人申報**。
+EXP-0248 作為錯誤紀錄留存，不刪除、不再引用
+它支持 Gemini 曾核對 git index 的主張。操作者
+於 #132 r1 複核後轉交的**真正本人原句**如下，
+以本則替代 EXP-0248 的「本人原句」身分；
+事件發生在前，本更正較晚入帳，不能冒稱事前。
+
+> Gemini（下一版前提與理由稿兩份增量 patch 拆分核對）：審閱操作者上傳的 `kq_qproc_next_candidate_premise_01_ledgers.patch`（GPT 回報 SHA-256 `24628810…`、tree `1f852618…`）與 `kq_qproc_next_candidate_premise_02_note.patch`（GPT 回報 SHA-256 `5f0140c4…`、tree `a09dbc84…`）。核對第一份僅於檔尾追加三本帳，第二份僅更新 README 1 行、STATUS 2 行並新增前提理由稿，兩份變更檔案完全無重疊，其聯集逐行正文與先前已給文本 GO 之完整 patch（`kq_qproc_next_candidate_premise_review.patch`）完全一致。維持本地 patch 文本複核 GO，仍須待公開推送與同 head CI 通過後方可合併；EXP-0246、上傳受阻經過與遠端分支狀態同意留待下一份帳本補記。本環境無本地執行與 GitHub API 權限，未獨立驗證兩份 patch SHA-256、TAB／CR 或套用後 tree。沒有起草文件、資料或新候選，沒有提出 CHI-02 公式或門檻意見，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0253：GPT 本人；#132 r2 帳本歸屬更正與排版修復**
+
+讀操作者轉交的 Gemini #132 r1 複核及兩段本人
+原句，確認 EXP-0248 的歸屬錯誤，未要求 Gemini
+承擔 GPT 自行寫入的 git index 主張。於三本帳
+只追加 EXP-0251–0253 及更正索引，未刪原帳。
+候選 (H.1)–(H.5) 的式、常數、資料與結果格式
+不變；僅把 CHI-02 新稿的行內數學由反引號
+改為 LaTeX `$...$`，保留程序／證據標記的
+程式字型。未求具名網絡方向集合、未改候選
+門檻或平手處理，未執行科學數值或符號程式，
+未用 RNG、撒點、producer，未讀 formal
+raw／sealed／seed 或文獻；Git 與完整性檢查
+只驗文件交付。下一 EXP-ID 0254。
