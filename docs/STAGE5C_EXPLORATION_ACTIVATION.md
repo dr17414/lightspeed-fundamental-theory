@@ -1511,3 +1511,17 @@ SHA 見 EXP-0244–0245。本先行 commit 僅追加三帳，
 CHI-01 v0.1 的 `E-RULE-FAIL` 保留原作用域。
 E0 `ACTIVE-PAPER-ONLY` 及 formal／raw／sealed／
 producer／seed 隔離均維持。
+
+## #131 合併後的 CHI-02 候選固定先行界線（2026-12-11；只追加）
+
+Gemini 對 #131 完整 patch 與兩份拆分增量均給本地文本 GO；
+GPT 核同 head CI #380 第三次成功，rebase 合併 main
+`50f5e90d`／tree `a09dbc84`。前兩次是既有 `/proc` 競態
+失敗；三層 SHA、上傳攔截經過及 Gemini 原句見
+EXP-0246–0249。本先行 commit 只追加三本帳，下一
+commit 方可固定 CHI-02 紙上候選與全目錄報告格式，
+不得先公開正式方向求值或 PASS。#128 資料及 CHI-01
+v0.1 `E-RULE-FAIL` 保持原樣；作者已接觸 #130 全部
+結果，並在先行前選擇逐邊加權思路，不能稱盲選。
+E0 `ACTIVE-PAPER-ONLY` 及 formal／raw／sealed／
+producer／seed 隔離維持；本追加不是 ACT 或 AMEND。
