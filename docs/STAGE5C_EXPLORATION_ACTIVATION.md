@@ -1499,3 +1499,15 @@ E0 保持 `ACTIVE-PAPER-ONLY`，本追加不授權科學程式。
 Gemini 逐式複核，不是外部重現或整條路線 no-go。
 E0 紙上界線、formal／raw／sealed／producer／seed
 隔離維持；不授權新的科學程式或測量。
+
+## #130 封存後下一版前提登記界線（2026-12-10；只追加）
+
+Gemini 對 CHI-01 全部結果文本 GO，GPT 核同 head CI #378
+成功後以兩步 rebase 合併 #130；公開 main `01288b09`，
+tree `53696a0d`。Gemini 的原句與本地／PR／main 三層
+SHA 見 EXP-0244–0245。本先行 commit 僅追加三帳，
+下一 commit 只交下一版欲改前提及理由的紙上登記稿；
+不固定新候選 χ，不改公開輸入，不求新方向結果。
+CHI-01 v0.1 的 `E-RULE-FAIL` 保留原作用域。
+E0 `ACTIVE-PAPER-ONLY` 及 formal／raw／sealed／
+producer／seed 隔離均維持。

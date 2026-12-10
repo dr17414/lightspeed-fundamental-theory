@@ -3368,3 +3368,38 @@ C3、B2 的定向型別，確知可能多解；此屬**候選已公開
 producer；僅作文件編輯、Git、完整性與既有 regression
 驗證。Gemini 尚未複核本結果，非外部重現。
 下一 EXP-ID 0244。
+
+## 112. #130 結果複核與下一版前提接觸（2026-12-10；只追加）
+
+**EXP-0244：操作者轉交的 Gemini 本人申報原句；#130 CHI-01 v0.1 全部紙上結果文本複核**
+
+> Gemini（#130 CHI-01 v0.1 全部紙上結果文本複核）：審閱操作者上傳的 `kq_qproc_chi01_full_results_review.patch`，並對照 #125 契約、#127 修約、#128 公開輸入與 #129 候選固定稿。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0241 已標明「操作者轉交」且內文與本人原句逐字一致（僅 `$2^{|E|}$` 處採 `\vert{}` 跳脫）；EXP-0242 與開發日誌已補記 #129 兩步三層 SHA 對照、CI #376 run `47849468144`、四條遠端分支狀態及結果公開前心算預覽。紙上手算逐式驗算新增的結果稿（`kq_quantum_process_chi01_full_results_v0_1.md`）：全部 11 項依 #129 §4 順序表列，九筆正式輸入之 outcome 分布、逐邊 $c_e$、$c$ 與分支判定正確，Z2（`INVALID-0`）與 X2（`INVALID-TYPE`）入口拒絕且未呼叫 $\chi$；逐列核對 W2、P3、Y3、C3、B2 全部 $2^{\vert{}E\vert{}}$ 定向的 $\delta_v$、$Q(o)$、翻轉對與 $\chi$ 值無誤，確認 Y3-B 與 C3-A 各選出三個全局翻轉對而判 (D.1) FAIL；文稿先列全部結果再寫 `CHI-01 v0.1 = E-RULE-FAIL` 結論，未修改固定資料或候選、未加 tie-break，正確限定否證範圍並保留 `EXTERNAL-REPLICATION-PENDING` 與 E0 `ACTIVE-PAPER-ONLY`。另列一點不阻擋合併之備註：帳本所記先行三帳 `e18a436` 與 PR 公開第一步 `1b8a8044` 建議合併後補記三層對照。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #378。沒有起草文件、資料或 $\chi$，沒有提出新候選或門檻意見，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0245：GPT 本人；#130 合併核對與下一版前提理由先行申報**
+
+Gemini 的文本 GO 只表示它逐式手算和審閱的範圍，
+不冒稱獨立 Git／CI 核對。GPT 在合併前確認 PR #130
+exact head `02d518a72d990aa3d2b084d95315581db52d5164`，
+CI #378 run `48005150282` 同 head success，main
+基線 `03780d24`。以 rebase 合併，公開 main
+`01288b0973edef1659e5eb96a08e2e51f6c73616`，
+tree `53696a0d3fad50f69310aaf37738a9db150e24e0`。
+本地／PR／main SHA：先行帳 `e18a436`／
+`1b8a8044`／`9d679faa`（tree `bd5d0caba0a28cbf5aab16fe59383418008cada8`）；
+全部結果 `0f7538e`／`02d518a7`／`01288b09`
+（tree `53696a0d3fad50f69310aaf37738a9db150e24e0`）。
+兩步 main parent 鏈 `03780d24` → `9d679faa` →
+`01288b09`，`git range-diff` 兩步內容均標 `=`，
+PR head 與 main tree 相同。
+
+作者已讀 CHI-01 v0.1 全部結果，已知 Y3-B 與 C3-A
+各三對，並在本次先行 commit 前心中推敲：保留
+#128 資料，下一版只讓逐邊無向相關分數在定向
+評分中發揮作用，以區分原 $Q$ 平手。這是看過
+FAIL 後提出的方向，並曾初步想過小圖上可如何
+破平手；不宣稱事前獨立的物理理由、盲選或未接觸
+結果。本 commit 只登記接觸與三層 SHA；後一
+commit 才寫前提與理由，不固定新 χ、常數或輸出。
+未讀新文獻，未寫或執行科學數值／符號程式，
+未用 RNG、撒點、producer，未讀 formal raw／sealed／
+seed 資料。下一 EXP-ID 0246。
