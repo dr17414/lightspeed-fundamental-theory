@@ -1537,3 +1537,13 @@ producer／seed 隔離維持；本追加不是 ACT 或 AMEND。
 待 Gemini 文本複核，沒有候選 PASS；後一獨立
 commit 才可報全部結果（含 FAIL）。E0 紙上與
 formal／raw／sealed／producer／seed 隔離不變。
+
+## #132 r2 原句更正界線（2026-12-11；只追加）
+
+Gemini r1 審查確認候選式與全目錄格式均成立，但
+EXP-0248 誤標其拆分核對原句，故暫緩合併。更正
+追加見 EXP-0251–0253：保留錯誤原帳，明文撤回
+其「Gemini 原句」歸屬，逐字登記操作者轉交的
+真正原句；同一 r2 只修 CHI-02 行內數學顯示。
+候選公式與資料不動，仍待 Gemini 對新 exact head
+給文本 GO 及同 head CI，未列正式方向結果。

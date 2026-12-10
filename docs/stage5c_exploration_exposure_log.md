@@ -3497,3 +3497,38 @@ B2 的極值類型；沒有逐項完成或發布枚舉，
 撒點、producer，未讀 formal raw／sealed／seed。
 完整性與 Git 核對只是交付驗證；Gemini
 尚未複核本候選。下一 EXP-ID 0251。
+
+## 114. #132 r1 複核與 EXP-0248 原句更正（2026-12-11；只追加）
+
+**EXP-0251：操作者轉交的 Gemini 本人申報原句；#132 r1 文本複核**
+
+> Gemini（#132 CHI-02 v0.1 候選固定稿 r1 文本複核）：審閱操作者上傳的 `kq_qproc_chi02_candidate_review.patch`（PR #132 head `a35b736e`），並對照 #125 契約、#127 修約、#128 公開輸入、#131 前提理由稿及本人先前申報原句。核對三本帳均只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0247 與本人 #131 完整 patch 原句逐字一致，EXP-0246、EXP-0249、EXP-0250 已補齊 #131 第二步更正、三層 SHA、GitHub 通道兩度攔截經過、CI #380 run `48488670469`、六條遠端分支狀態及事後構想披露。核對新增的候選固定稿（`kq_quantum_process_chi02_candidate_spec_v0_1.md`）：(H.1)–(H.5) 逐邊無向加權公式、單一門檻、同變性與全局翻轉閉合論證、§4 全目錄報告格式及 E0 `ACTIVE-PAPER-ONLY` 邊界均符合契約與修約，未報出正式具名方向結果或 PASS。惟發現一項阻擋合併問題：接觸帳 EXP-0248 標為本人增補申報原句，但內文與本人實際出具之 #131 拆分核對原句不符，且夾入原句未申報之「全部 git index 雜湊」核對字句。判需修訂後再給文本複核 GO（暫緩合併），並另建議順手將候選稿內誤以反引號包裹之行內 LaTeX 改回 `$ ... $`，以及合併後補記先行三帳本地／PR／main 三層對照。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #382。沒有起草文件、資料或新候選，沒有提出門檻或係數意見，沒有執行具名網絡方向枚舉或科學數值／符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0252：更正追加；EXP-0248 誤標 Gemini 原句**
+
+EXP-0248 的引文是 GPT 把另一段拆分核對文字
+誤當成 Gemini 本人申報原句而寫入；其中
+「全部 git index 雜湊與增刪內容皆與原完整 patch
+逐行一致」**不能歸於 Gemini 的本人申報**。
+EXP-0248 作為錯誤紀錄留存，不刪除、不再引用
+它支持 Gemini 曾核對 git index 的主張。操作者
+於 #132 r1 複核後轉交的**真正本人原句**如下，
+以本則替代 EXP-0248 的「本人原句」身分；
+事件發生在前，本更正較晚入帳，不能冒稱事前。
+
+> Gemini（下一版前提與理由稿兩份增量 patch 拆分核對）：審閱操作者上傳的 `kq_qproc_next_candidate_premise_01_ledgers.patch`（GPT 回報 SHA-256 `24628810…`、tree `1f852618…`）與 `kq_qproc_next_candidate_premise_02_note.patch`（GPT 回報 SHA-256 `5f0140c4…`、tree `a09dbc84…`）。核對第一份僅於檔尾追加三本帳，第二份僅更新 README 1 行、STATUS 2 行並新增前提理由稿，兩份變更檔案完全無重疊，其聯集逐行正文與先前已給文本 GO 之完整 patch（`kq_qproc_next_candidate_premise_review.patch`）完全一致。維持本地 patch 文本複核 GO，仍須待公開推送與同 head CI 通過後方可合併；EXP-0246、上傳受阻經過與遠端分支狀態同意留待下一份帳本補記。本環境無本地執行與 GitHub API 權限，未獨立驗證兩份 patch SHA-256、TAB／CR 或套用後 tree。沒有起草文件、資料或新候選，沒有提出 CHI-02 公式或門檻意見，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0253：GPT 本人；#132 r2 帳本歸屬更正與排版修復**
+
+讀操作者轉交的 Gemini #132 r1 複核及兩段本人
+原句，確認 EXP-0248 的歸屬錯誤，未要求 Gemini
+承擔 GPT 自行寫入的 git index 主張。於三本帳
+只追加 EXP-0251–0253 及更正索引，未刪原帳。
+候選 (H.1)–(H.5) 的式、常數、資料與結果格式
+不變；僅把 CHI-02 新稿的行內數學由反引號
+改為 LaTeX `$...$`，保留程序／證據標記的
+程式字型。未求具名網絡方向集合、未改候選
+門檻或平手處理，未執行科學數值或符號程式，
+未用 RNG、撒點、producer，未讀 formal
+raw／sealed／seed 或文獻；Git 與完整性檢查
+只驗文件交付。下一 EXP-ID 0254。
