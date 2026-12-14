@@ -1547,3 +1547,17 @@ EXP-0248 誤標其拆分核對原句，故暫緩合併。更正
 真正原句；同一 r2 只修 CHI-02 行內數學顯示。
 候選公式與資料不動，仍待 Gemini 對新 exact head
 給文本 GO 及同 head CI，未列正式方向結果。
+
+## #132 合併後的 CHI-02 全部結果先行界線（2026-12-15；只追加）
+
+Gemini r2 文本 GO 原句見 EXP-0254；GPT 核公開 exact head
+`f0929e64`、tree `a843eb26`、CI #383 run `48623229919`
+同 head success，三步 rebase 合併 main `f6159e62`；
+各步本地／PR／main 對照及作者先行接觸見 EXP-0255。
+本先行 commit 只追加三帳；下一獨立 commit 方公開
+CHI-02 v0.1 的九筆正式輸入、Z2／X2 負控制、
+全部定向、義務檢查與全版結論（含 FAIL）。
+已在先行前心算預見若干極值，不能冒稱盲測或外部重現。
+#128 資料、#132 (H.1)–(H.5) 及 CHI-01 FAIL 不回寫。
+E0 `ACTIVE-PAPER-ONLY`、formal／raw／sealed／producer／seed
+隔離維持；本追加不授權科學程式或量測。

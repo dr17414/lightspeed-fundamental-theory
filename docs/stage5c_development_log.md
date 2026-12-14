@@ -1753,3 +1753,21 @@ Gemini 審查 CHI-02 公式、同變及報告格式無實質
 只把行內數學反引號改成 `$...$`；公式、
 常數、公開輸入及結果格式不動。新 head 的
 Gemini 複核和 CI 前不合併，不報正式方向結果。
+
+## #132 合併及 CHI-02 全部結果先行登記（2026-12-15；只追加）
+
+Gemini r2 文本 GO 與原句見 EXP-0254。PR #132 公開 head
+`f0929e64`、tree `a843eb26`、CI #383 run `48623229919`
+同 head 首次 success；r2 增量 patch SHA-256
+`f54fd6cd8744615c625e3c17b19f3d3a7a8a75977c331f9e83e8dca11544a7f9`。
+rebase main `d5fc830d` → `ee07110c` → `f6159e62`，各步 tree
+`e40fa9bc` → `ea8c0793` → `a843eb26`，parent 連續、
+range-diff 各步為 `=`。三步本地／PR／main SHA 與
+Gemini §3 排版備註均見 EXP-0255。
+
+本先行 commit 僅追加三本帳。作者在本 commit 前
+已依公開 #128 資料及 #132 固定式用紙上推算預見
+若干結果，包含 Y3-B、C3-A 各剩一對；此接觸
+見 EXP-0255，不是盲選或 PASS。後一獨立 commit
+須先報完整 11 筆及逐項 FAIL，再寫全版結論。
+不修改資料、候選、門檻、同變義務或 E0 權限。

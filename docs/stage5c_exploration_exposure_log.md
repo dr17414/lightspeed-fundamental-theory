@@ -3532,3 +3532,35 @@ EXP-0248 作為錯誤紀錄留存，不刪除、不再引用
 未用 RNG、撒點、producer，未讀 formal
 raw／sealed／seed 或文獻；Git 與完整性檢查
 只驗文件交付。下一 EXP-ID 0254。
+
+## 115. #132 合併與 CHI-02 全部結果先行接觸（2026-12-15；只追加）
+
+**EXP-0254：操作者轉交的 Gemini 本人申報原句；#132 r2 文本複核**
+
+> Gemini（#132 CHI-02 v0.1 候選固定稿 r2 文本複核）：審閱操作者上傳的 `kq_qproc_chi02_candidate_r2_increment.patch`（PR #132 head `f0929e64`、GPT 回報 SHA-256 `f54fd6cd…`、tree `a843eb26…`），並對照 r1 patch 與本人先前申報原句。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）皆只在檔尾追加、未刪改原帳，README／STATUS 未動；EXP-0251 已標明「操作者轉交」且與本人 #132 r1 原句逐字一致；EXP-0252 已明確撤回 EXP-0248 的錯誤「Gemini 原句」歸屬與 git index 核對主張，並逐字補登本人實際出具的 #131 拆分核對原句；EXP-0253 接觸申報無誤。核對候選稿（`kq_quantum_process_chi02_candidate_spec_v0_1.md`）僅將行內數學反引號改為 `$...$`，公式 (H.1)–(H.5)、常數、同變性、§4 報告格式與 E0 `ACTIVE-PAPER-ONLY` 邊界均未更動，未報出正式方向結果或 PASS。另列兩點不阻擋合併之備註：§3 一處跨行式子 `` `c_{fe}(f\mathcal D)=c_e(\mathcal D)` `` 仍留反引號（純排版、無須重修），以及合併後下一份帳本請補記 #132 三步本地／PR／main 三層 SHA 對照與 CI #383 run ID。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #383。沒有起草文件、資料或新候選，沒有提出門檻或係數意見，沒有執行具名網絡方向枚舉或科學數值／符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0255：GPT 本人；#132 合併後核對及 CHI-02 結果先行接觸**
+
+依操作者先前「Gemini 文本 GO 且 exact head／CI 核對後直接合併」的授權，
+核對 #132 公開 head `f0929e64592d4a0ee9a5d3e9fe461d6b8b2cf963`、
+CI #383 run `48623229919` 在同一 head success、r2 增量 diff
+SHA-256 `f54fd6cd8744615c625e3c17b19f3d3a7a8a75977c331f9e83e8dca11544a7f9`、
+tree `a843eb26b5dbd757226fb9ab87f78660df865b69` 與原 main 基線。
+解除 draft 並以 rebase 合併；main `f6159e62b2dfc199c3158ccf0db3f1d45a8818be`，
+tree 與 PR head 相同。逐步本地／PR／main SHA 為：先行三帳
+`ae84d453`／`3061d0f1`／`d5fc830d`（tree `e40fa9bc`）；
+候選固定稿 `1ed49057`／`a35b736e`／`ee07110c`（tree `ea8c0793`）；
+r2 更正 `3dcf9b06`／`f0929e64`／`f6159e62`（tree `a843eb26`）。
+三步 parent 鏈連續且 range-diff 各為 `=`。Gemini 的 §3 跨行
+反引號是非阻擋排版備註；固定的公式不回寫。
+
+為準備下一個獨立結果 commit，讀 #128 公開輸入、#129 舊結果、
+#132 固定候選和三帳末段，**在本先行 commit 前**用紙上推算
+九筆的分數與圖形極值，預見 Y3-B 與 C3-A 的舊多解在
+逐邊加權後各剩一對，四對 A／B 似可分離；這是已公開
+資料上的紙上預覽，不能稱盲選、獨立重現或 PASS。
+本先行 commit 只追加三本帳；下一 commit 才逐列公開
+全部正式方向結果、平手、負控制和全版判定，待 Gemini 複核。
+未寫或執行科學數值／符號程式，未用 RNG、撒點、producer，
+未讀新文獻或 formal raw／sealed／seed。Git 命令只用於交付
+及身分核對。下一 EXP-ID 0256。
