@@ -1771,3 +1771,17 @@ Gemini §3 排版備註均見 EXP-0255。
 見 EXP-0255，不是盲選或 PASS。後一獨立 commit
 須先報完整 11 筆及逐項 FAIL，再寫全版結論。
 不修改資料、候選、門檻、同變義務或 E0 權限。
+
+## CHI-02 v0.1 全部結果稿（2026-12-15；只追加）
+
+先行三帳本地 commit `a0d1368` 之後，新增
+[全部紙上結果](foundations/kq_quantum_process_chi02_full_results_v0_1.md)；
+九筆正式資料的精確 outcome 分布、逐邊權重、26 個
+完整定向（每個 A／B 行分別取同一圖表的欄位）及
+Z2／X2 入口依 #132 §4 的固定次序公開。先列全部
+結果與逐項義務，最後標有限 `E-FINITE-ALL-PASS`
+並列 `EXTERNAL-REPLICATION-PENDING`，不聲稱
+目錄外成功。README／STATUS 只換目前狀態，
+作者接觸與紙上推算見 EXP-0255–0256。
+本稿待 Gemini 文本複核，E0 保持 `ACTIVE-PAPER-ONLY`；
+候選公式與 #128 資料、#130 FAIL 均不回寫。
