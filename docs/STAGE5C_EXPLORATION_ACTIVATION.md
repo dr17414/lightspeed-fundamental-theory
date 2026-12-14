@@ -1561,3 +1561,16 @@ CHI-02 v0.1 的九筆正式輸入、Z2／X2 負控制、
 #128 資料、#132 (H.1)–(H.5) 及 CHI-01 FAIL 不回寫。
 E0 `ACTIVE-PAPER-ONLY`、formal／raw／sealed／producer／seed
 隔離維持；本追加不授權科學程式或量測。
+
+## CHI-02 v0.1 全部紙上結果交付界線（2026-12-15；只追加）
+
+先行三帳本地 commit `a0d1368` 後，另交
+[全部結果](foundations/kq_quantum_process_chi02_full_results_v0_1.md)，
+README／STATUS 僅更新目前狀態，接觸見 EXP-0256。
+九筆正式輸入及 Z2／X2 的入口、全部定向和各項
+判準已先逐列列出，再記有限 `E-FINITE-ALL-PASS`
+與 `EXTERNAL-REPLICATION-PENDING`；待 Gemini
+文本複核，不是獨立資料或物理理論 GO。
+#128 資料、#132 固定式與 #130 FAIL 原樣保留。
+E0 `ACTIVE-PAPER-ONLY`；不授權科學程式探索，
+formal／raw／sealed／producer／seed 隔離維持。

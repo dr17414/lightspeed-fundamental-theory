@@ -3564,3 +3564,29 @@ r2 更正 `3dcf9b06`／`f0929e64`／`f6159e62`（tree `a843eb26`）。
 未寫或執行科學數值／符號程式，未用 RNG、撒點、producer，
 未讀新文獻或 formal raw／sealed／seed。Git 命令只用於交付
 及身分核對。下一 EXP-ID 0256。
+
+**EXP-0256：GPT 本人；CHI-02 v0.1 全部紙上結果交付**
+
+在先行三帳 commit `a0d1368` 後，另行逐式推算並新增
+[CHI-02 全部結果](foundations/kq_quantum_process_chi02_full_results_v0_1.md)；
+同 commit 僅更新 README／STATUS 的目前狀態並於三帳檔尾
+追加交付紀錄。讀 #128 公開輸入、#132 已固定候選、#129／
+#130 舊結果及 #125／#127 邊界；沒有修改它們任何文字。
+已在先行 commit 前紙上預見部分成功型態，見 EXP-0255；
+本步把 W2、P3-A／B、Y3-A／B、C3-A／B、B2-A／B
+九筆的四個完整 outcome 機率、每條邊 `c_e,w_e`、全域
+`c` 和分支列齊；Z2／X2 只做入口負控制而不呼叫候選。
+以紙上精確分數逐列列出各頂點端口符號 `epsilon`、
+加權差 `b`、`Q`、翻轉對、極值與 `chi`；
+結果依序為五張圖各 2、4、8、8、4 個定向。
+計得 Y3-B 只選 `011/100`、C3-A 只選
+`011/100`，其餘有效行也各恰一個翻轉對，
+四對 A／B 的方向類均分離；**先列全部結果與逐項
+檢查，最後**依固定標記寫 `E-FINITE-ALL-PASS`，
+並列 `EXTERNAL-REPLICATION-PENDING`，不把此
+事後探索說成盲測或外部重現。
+只作紙上算式推算及文件／Git 完整性核對，
+未寫或執行科學數值／符號程式，未用 RNG、撒點、
+producer，未讀 formal raw／sealed／seed 或新文獻。
+待 Gemini 文本複核，不合併、不改候選或資料。
+下一 EXP-ID 0257。
