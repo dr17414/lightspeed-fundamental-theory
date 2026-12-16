@@ -3614,3 +3614,7 @@ GPT 在 C5 正式輸入固定之前，已紙上提出並預推導 C5-H 全同質
 **EXP-0260：GPT 本人；C5-H／C5-M 輸入固定與重試接觸**
 
 先前一次 Commit 2 嘗試在工具呼叫的 JavaScript 解析階段遇到 SyntaxError: Unexpected identifier 'E'；未進入 GitHub 寫入呼叫，沒有建立 tree／commit／ref 或已知未引用異常物件。此次改以單獨輸入固定文件和三帳檔尾追加交付。C5-H 全同質對照及 C5-M 單標記邊主測試的圖、端口、算子、接線態、正性、trace、Delta 與無向機率已固定；**不含正式方向結果或 FAIL**。GPT／Gemini 在此之前已接觸並紙上預推導，見 EXP-0258／0259，非盲測。#132 (H.1)–(H.5) 不改；下一獨立 commit 才列各 32 列結果。E0 ACTIVE-PAPER-ONLY，未執行科學數值或符號程式、RNG、producer，未讀 raw／sealed／formal／seed。下一 EXP-ID 0261。
+
+**EXP-0261：GPT 本人；C5-H／C5-M 全部紙上結果交付**
+
+在獨立輸入固定 commit c8d550cc06b9c1d25b1e8ec32bba7e0151e357d0 之後，另行提交兩變體各 32 列定向的精確紙上 Q、chi、翻轉對、極值、義務檢查及最後判定。C5-H 五個翻轉對，C5-M 三個翻轉對，均使已固定 #132 CHI-02 v0.1 違反 (D.1)，記目錄外 E-RULE-FAIL；不修改輸入固定檔、候選或 #133 九筆歷史 PASS。先前 GPT／Gemini 已紙上接觸結果，見 EXP-0258–0259，故非盲測亦非外部獨立重現。僅紙上整理及文件／Git 交付，未執行科學數值／符號程式、RNG、producer，未讀 formal/raw/sealed/seed。E0 ACTIVE-PAPER-ONLY。下一 EXP-ID 0262。

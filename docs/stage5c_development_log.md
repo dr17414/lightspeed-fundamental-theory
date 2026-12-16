@@ -1797,3 +1797,7 @@ EXP-0257、EXP-0259 為操作者轉交 Gemini 本人逐字原句，EXP-0258 記 
 ## C5 輸入固定獨立步（2026-12-17；只追加）
 
 在先行三帳 tree d5c821991513d58d06a3c555d34e7ee261f94516 後，獨立固定 [C5-H／C5-M](foundations/kq_quantum_process_chi02_c5_fixed_inputs_v0_1.md) 的全部無向資料及入口合法性。方向求值、極值與判定不屬本步；後一獨立 commit 方可公開結果。EXP-0260 記本次交付及先前失敗嘗試；不修改 #132 固定候選或 #133 有限目錄結果。
+
+## C5 結果與判定獨立步（2026-12-17；只追加）
+
+接續獨立輸入固定 tree 560f06d0082a1bf20ca494c42313ccf080e7df73，新增 [C5-H／C5-M 完整結果](foundations/kq_quantum_process_chi02_c5_full_results_v0_1.md)，各 32 個方向，先列完整 Q 與 chi、反轉對，再判各自 E-RULE-FAIL。輸入固定稿不修改，#132 公式不修改，#133 九筆 E-FINITE-ALL-PASS 仍保留原作用域。EXP-0261 登記此步。
