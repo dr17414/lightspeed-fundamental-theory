@@ -1785,3 +1785,11 @@ Z2／X2 入口依 #132 §4 的固定次序公開。先列全部
 作者接觸與紙上推算見 EXP-0255–0256。
 本稿待 Gemini 文本複核，E0 保持 `ACTIVE-PAPER-ONLY`；
 候選公式與 #128 資料、#130 FAIL 均不回寫。
+
+## #133 複核及 C5 三步提交界線（2026-12-16；只追加）
+
+#133 兩步三層 SHA（本地／PR／rebase main）：先行三帳 `a0d13683`／`5dc04727`／`a6ba5aa0`（tree `8601537171d4dfa5bc1670752ada3d1ffb497d96`）；全部結果 `ef75d1a0`／`b96ed46bff5f19d0e772f32b8606a4d98a081596`／`25ee7a2a7f7801952de8741495771b2467db53ac`（tree `eb225fd3ceabc0db8ec32985a166eab2d1764386`）。PR CI #385 run `49361292918` 同 PR head success；Main CI run `49689682504` 同 main head success（Gemini EXP-0259 原句中「尚在執行中」為當時觀測，原句不改）。
+
+Gemini 非阻擋備註：結果稿 §4 漏列 #127 §5 的「具體可使候選失敗的下一個輸入」及符號推導／程式一致性節點；EXP-0255 「#129 舊結果」誤記，應為 #129 候選／#130 舊結果；§2.3 未使用符號 `k`；本次補記 #133 三層 SHA 與遠端分支狀態。既有遠端分支（不表示已刪除）：`codex/qproc-chi01`、`codex/qproc-chi01-results`、`codex/qproc-chi02-candidate`、`codex/qproc-chi02-results`、`codex/qproc-data-preparation`、`codex/qproc-next-candidate-rationale`、`codex/qproc-open-exploration`、`codex/qproc-public-inputs`。本工作另建 `codex/qproc-chi02-c5-out-of-catalog`。
+
+EXP-0257、EXP-0259 為操作者轉交 Gemini 本人逐字原句，EXP-0258 記 GPT 事前接觸。C5-H 全同質對照及 C5-M 單標記邊主測試先行紙上預推導，故不稱盲測；依 #127 §4／§5，三帳、輸入固定、正式結果須分屬三個獨立 commit。輸入固定 tree 不得包含正式方向求值或 FAIL。E0 `ACTIVE-PAPER-ONLY` 與原有隔離不變。
