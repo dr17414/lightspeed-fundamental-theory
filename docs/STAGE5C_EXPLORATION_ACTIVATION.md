@@ -1582,3 +1582,7 @@ formal／raw／sealed／producer／seed 隔離維持。
 Gemini 非阻擋備註：結果稿 §4 漏列 #127 §5 的「具體可使候選失敗的下一個輸入」及符號推導／程式一致性節點；EXP-0255 「#129 舊結果」誤記，應為 #129 候選／#130 舊結果；§2.3 未使用符號 `k`；本次補記 #133 三層 SHA 與遠端分支狀態。既有遠端分支（不表示已刪除）：`codex/qproc-chi01`、`codex/qproc-chi01-results`、`codex/qproc-chi02-candidate`、`codex/qproc-chi02-results`、`codex/qproc-data-preparation`、`codex/qproc-next-candidate-rationale`、`codex/qproc-open-exploration`、`codex/qproc-public-inputs`。本工作另建 `codex/qproc-chi02-c5-out-of-catalog`。
 
 Gemini 本人申報逐字轉交見 EXP-0257、EXP-0259；GPT 的先行接觸見 EXP-0258。第一步僅追加三帳；第二步另行固定 C5-H／C5-M 完整輸入且不列正式方向結果；第三步再另行列兩變體各 32 列正式結果及判定。#132 候選與 #133 九筆有限 PASS 均不回寫。E0 `ACTIVE-PAPER-ONLY` 不變。
+
+## C5 目錄外輸入固定交付（2026-12-17；只追加）
+
+先行三帳 commit a78118948cae717b3d1c6a6060d729d90e86d6b4 後，本獨立 commit 固定 [C5-H／C5-M 無向完整輸入](foundations/kq_quantum_process_chi02_c5_fixed_inputs_v0_1.md)。只含圖、端口、算子、態、trace、Delta 與無向 outcome 統計，不含正式方向求值、極值或 FAIL；接觸見 EXP-0260。第三步才另行提交兩變體各 32 列正式結果。E0 ACTIVE-PAPER-ONLY。

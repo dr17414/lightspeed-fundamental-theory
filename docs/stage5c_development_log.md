@@ -1793,3 +1793,7 @@ Z2／X2 入口依 #132 §4 的固定次序公開。先列全部
 Gemini 非阻擋備註：結果稿 §4 漏列 #127 §5 的「具體可使候選失敗的下一個輸入」及符號推導／程式一致性節點；EXP-0255 「#129 舊結果」誤記，應為 #129 候選／#130 舊結果；§2.3 未使用符號 `k`；本次補記 #133 三層 SHA 與遠端分支狀態。既有遠端分支（不表示已刪除）：`codex/qproc-chi01`、`codex/qproc-chi01-results`、`codex/qproc-chi02-candidate`、`codex/qproc-chi02-results`、`codex/qproc-data-preparation`、`codex/qproc-next-candidate-rationale`、`codex/qproc-open-exploration`、`codex/qproc-public-inputs`。本工作另建 `codex/qproc-chi02-c5-out-of-catalog`。
 
 EXP-0257、EXP-0259 為操作者轉交 Gemini 本人逐字原句，EXP-0258 記 GPT 事前接觸。C5-H 全同質對照及 C5-M 單標記邊主測試先行紙上預推導，故不稱盲測；依 #127 §4／§5，三帳、輸入固定、正式結果須分屬三個獨立 commit。輸入固定 tree 不得包含正式方向求值或 FAIL。E0 `ACTIVE-PAPER-ONLY` 與原有隔離不變。
+
+## C5 輸入固定獨立步（2026-12-17；只追加）
+
+在先行三帳 tree d5c821991513d58d06a3c555d34e7ee261f94516 後，獨立固定 [C5-H／C5-M](foundations/kq_quantum_process_chi02_c5_fixed_inputs_v0_1.md) 的全部無向資料及入口合法性。方向求值、極值與判定不屬本步；後一獨立 commit 方可公開結果。EXP-0260 記本次交付及先前失敗嘗試；不修改 #132 固定候選或 #133 有限目錄結果。
