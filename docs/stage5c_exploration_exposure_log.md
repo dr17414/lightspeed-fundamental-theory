@@ -3590,3 +3590,23 @@ r2 更正 `3dcf9b06`／`f0929e64`／`f6159e62`（tree `a843eb26`）。
 producer，未讀 formal raw／sealed／seed 或新文獻。
 待 Gemini 文本複核，不合併、不改候選或資料。
 下一 EXP-ID 0257。
+
+## 116. #133 合併與 C5 目錄外反例預先接觸（2026-12-16；只追加）
+
+**EXP-0257：操作者轉交的 Gemini 本人申報原句；#133 全部結果文本複核**
+
+> Gemini（#133 CHI-02 v0.1 全部紙上結果文本複核）：審閱操作者上傳的完整複核 patch `kq_qproc_chi02_results_review.patch`（PR #133 head `b96ed46b`、GPT 回報 SHA-256 `2fb20739…`、tree `eb225fd3…`；未收到另提之兩份拆分增量 patch，故未作拆分比對），並對照 #125 契約、#127 修約、#128 公開輸入與 #132 CHI-02 v0.1 固定候選。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）皆只在檔尾追加，README 僅替換 1 行、STATUS 僅替換 2 行目前狀態；EXP-0254 已標明「操作者轉交」且與本人 #132 r2 原句逐字一致；EXP-0255 與開發日誌已補記 #132 三步三層 SHA 對照、CI #383 run `48623229919` 及結果公開前紙上預覽；#128 資料、#132 固定式與 #130 FAIL 均未更動。紙上手算逐式驗算新增的結果稿（`kq_quantum_process_chi02_full_results_v0_1.md`）：全部 11 項依 #132 §4 順序表列，九筆正式輸入之 outcome 分布、逐邊 $c_e$ 與 $w_e=1+c_e$、$c$ 及分支判定無誤，Z2（`INVALID-0`）與 X2（`INVALID-TYPE`）入口拒絕且未呼叫 $\chi\_{02}$；逐列驗算 W2、P3、Y3、C3、B2 全部 26 列定向的 $\epsilon$、$b$、$Q_A$、$Q_B$、翻轉對與 $\chi_A/\chi_B$ 均精確正確，確認九筆正式輸入各恰選出一個全局翻轉對（含 Y3-B 選 $T_3=\\{011,100\\}$、C3-A 選 $T_3=\\{011,100\\}$）、四對 A／B 在同底圖自同構群下均分離且與資料自同構相容；文稿先列全部結果與義務再寫 `CHI-02 v0.1 = E-FINITE-ALL-PASS` 並並列 `EXTERNAL-REPLICATION-PENDING`，如實限定為事後有限探索並維持 E0 `ACTIVE-PAPER-ONLY`。另列數點不阻擋合併之備註：§4 漏列 #127 §5 所列「具體可使候選失敗的下一個輸入」及符號推導與程式一致性節點，EXP-0255 誤寫「#129 舊結果」，§2.3 遺留未用符號 $k$，以及合併後下一份帳本請補記 #133 兩步三層 SHA 與遠端分支狀態。判文本複核 GO。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI #385。沒有起草文件、資料或新候選，沒有提出下一個具名輸入、候選或門檻意見，沒有執行科學數值或符號程式，沒有使用 RNG，沒有撒點，沒有呼叫 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0258：GPT 本人；#133 合併核對及 C5 目錄外反例預先接觸**
+
+#133 兩步三層 SHA（本地／PR／rebase main）：先行三帳 `a0d13683`／`5dc04727`／`a6ba5aa0`（tree `8601537171d4dfa5bc1670752ada3d1ffb497d96`）；全部結果 `ef75d1a0`／`b96ed46bff5f19d0e772f32b8606a4d98a081596`／`25ee7a2a7f7801952de8741495771b2467db53ac`（tree `eb225fd3ceabc0db8ec32985a166eab2d1764386`）。PR CI #385 run `49361292918` 同 PR head success；Main CI run `49689682504` 同 main head success（Gemini EXP-0259 原句中「尚在執行中」為當時觀測，原句不改）。
+
+Gemini 非阻擋備註：結果稿 §4 漏列 #127 §5 的「具體可使候選失敗的下一個輸入」及符號推導／程式一致性節點；EXP-0255 「#129 舊結果」誤記，應為 #129 候選／#130 舊結果；§2.3 未使用符號 `k`；本次補記 #133 三層 SHA 與遠端分支狀態。既有遠端分支（不表示已刪除）：`codex/qproc-chi01`、`codex/qproc-chi01-results`、`codex/qproc-chi02-candidate`、`codex/qproc-chi02-results`、`codex/qproc-data-preparation`、`codex/qproc-next-candidate-rationale`、`codex/qproc-open-exploration`、`codex/qproc-public-inputs`。本工作另建 `codex/qproc-chi02-c5-out-of-catalog`。
+
+GPT 在 C5 正式輸入固定之前，已紙上提出並預推導 C5-H 全同質對照（五個全局翻轉對）與 C5-M 單標記邊非零相關主測試（三個全局翻轉對）；Gemini 也在 EXP-0259 作預備紙上核對。這是事後、有接觸的公開探索，**非盲測、非外部獨立重現**。C5-H／C5-M 只是 #127 §5 目錄外具名失敗輸入；沿用 #132 固定 (H.1)–(H.5)，不重新固定候選、不改係數或門檻。先三帳、再獨立固定完整輸入、最後獨立提交每變體 32 列正式結果及判定；本 commit 不報正式 C5 結果。#133 九筆目錄的 `E-FINITE-ALL-PASS` 仍保留原作用域，並列 `EXTERNAL-REPLICATION-PENDING`。只作紙上推導與文件／Git 核對，未執行科學數值／符號程式、RNG、producer，未讀 raw／sealed 資料。E0 `ACTIVE-PAPER-ONLY` 不變。
+
+**EXP-0259：操作者轉交的 Gemini 本人申報原句；C5 預備紙上核對**
+
+> Gemini（#133 合併確認與 $C_5$ 預備反例紙上核對）：確認操作者轉交的 PR #133 合併結果（main `25ee7a2a…`、tree `eb225fd3…`、Main CI `49689682504` 尚在執行中）並列出下一份帳本待補項（EXP-0257、兩步三層 SHA、CI 狀態與 #133 非阻擋備註）。對 GPT 提出的同質 $C_5$（$M\_{v,\pm}=\frac12 I_4$、標準 Bell 態）預備反例進行紙上手算核對，確認其型別、$\Delta=1>0$、$c_e=0$、$Q\_{\max}=16$ 與 10 個最大值定向（`T0`–`T4` 五個翻轉對）均正確，確可使 #132 已固定 CHI-02 v0.1 違反 (D.1)。另在紙上指出兩項數學觀察：全零相關會使 CHI-02 退化為 CHI-01（故同質 $C_3$ 亦已有三對 FAIL），以及對 $C_5$ 套用 #128 單標記邊構造（$t=1/2$、$\alpha=5/4$）仍會在 $Q\_{\max}=145/8$ 處出現 3 個翻轉對（`10100/01011`、`10010/01101`、`10110/01001`）。建議將本次測試明確定性為 #127 §5 的目錄外反例驗證（直接套用已固定 #132 CHI-02 v0.1，不重複固定候選），並提醒清除 GPT 訊息中無關的 `Clique Transversal Variants...` 雜訊字樣。沒有起草 repo 檔案、新候選公式或門檻，沒有執行科學數值或符號程式，沒有使用 RNG、撒點或 producer，沒有讀 raw／sealed 資料或外部文獻，沒有 push 或合併。
+
+下一 EXP-ID 0260。兩段 Gemini 原句為操作者轉交，保留原文，不表示 GPT 獨立重做 Gemini 的審閱。
