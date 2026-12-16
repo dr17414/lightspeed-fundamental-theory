@@ -1586,3 +1586,7 @@ Gemini 本人申報逐字轉交見 EXP-0257、EXP-0259；GPT 的先行接觸見 
 ## C5 目錄外輸入固定交付（2026-12-17；只追加）
 
 先行三帳 commit a78118948cae717b3d1c6a6060d729d90e86d6b4 後，本獨立 commit 固定 [C5-H／C5-M 無向完整輸入](foundations/kq_quantum_process_chi02_c5_fixed_inputs_v0_1.md)。只含圖、端口、算子、態、trace、Delta 與無向 outcome 統計，不含正式方向求值、極值或 FAIL；接觸見 EXP-0260。第三步才另行提交兩變體各 32 列正式結果。E0 ACTIVE-PAPER-ONLY。
+
+## C5 目錄外全部紙上結果獨立交付（2026-12-17；只追加）
+
+輸入固定 commit c8d550cc06b9c1d25b1e8ec32bba7e0151e357d0 後，另 commit 新增 [C5 全部紙上結果](foundations/kq_quantum_process_chi02_c5_full_results_v0_1.md)，每變體完整 32 列，依 #132 固定候選精確列 Q、平手與反轉對；C5-H 與 C5-M 各為 E-RULE-FAIL。原輸入文件與九筆歷史 PASS 不回寫；接觸見 EXP-0261。E0 ACTIVE-PAPER-ONLY。
