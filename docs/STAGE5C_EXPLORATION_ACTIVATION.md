@@ -1602,3 +1602,7 @@ PR CI run `49850077206` success；Main CI run `49967238680` completed/success（
 Gemini 五項非阻擋備註：① 結果稿 §3 `five exact score groups` 應為六組；② 首行 Status 提前標 FAIL；③ 逐列 epsilon／b 以 §1 閉式取代；④ #134 未同步更新 README／STATUS（本收尾 PR 修正目前狀態）；⑤ EXP-0257／0259 六處 LaTeX 多餘跳脫反斜線。原句與歷史紀錄不覆寫。分支 `codex/qproc-chi02-c5-out-of-catalog` 本輪查詢仍存在，另建收尾分支 `codex/qproc-chi02-c5-postmerge-ledger`。
 
 Gemini #134 複核原句見 EXP-0262；此收尾 PR 只補事實紀錄及 README／STATUS 現況，不修改 #132 固定候選、#133 九筆結果或 #134 C5 固定輸入／全部結果。E0 `ACTIVE-PAPER-ONLY` 不變。
+
+## #135 r1 複核阻擋與 r2 現況更正（2026-12-17；只追加）
+
+Gemini r1 複核原句見 EXP-0264。README 第 34 行及 STATUS 第 208 行仍留 #133 過期待複核字樣，故 r1 暫緩合併；r2 直接替換兩個目前狀態段，刪除放在授權條款及歷史版本段落後的重複補記。三本帳只在檔尾追加；#132／#133／#134 文件與結果不改。PR 側 tree 由操作者本地重放確認，main 側 tree 與 git range-diff 尚未由本環境獨立驗證，不能宣稱三步 `=`。E0 `ACTIVE-PAPER-ONLY` 不變。
