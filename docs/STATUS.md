@@ -991,4 +991,3 @@ $$[D_C]_{ij} \neq 0 \implies j \prec i \implies j < i$$
 *v1.6 (2026-08-24) - Track B Stage 3 完成：Eq.(55)/(56)/(85)/(86) quantum positivity 與 continuum spectral density 重現，$\tilde\rho>0$ 解析可見。新增三項本專案導出結果（總權重 $b/a^2-1$、positivity 承重點 $x_0=2.6943$、$\tilde\rho$ 單調性），皆明標非原文陳述。SJ 交叉檢查刻意未實作。*
 *v1.5 (2026-08-24) - Track B Stage 1–2 完成：source-faithful operator、physical branch prescription（Eq.12）、A37 stability（argument principle $N=0$ + 割線 $\mathrm{Im}\,g\ne0$）、深 IR catastrophic cancellation 修復並封住。新增跨文獻解析識別一列（本專案導出，非原文陳述）。*
 *v1.4 (2026-08-24) - 外部審閱回饋修訂：(1) $\gamma_2$ 改記為「三方來源不一致 + 本專案高信度 typo 判定」，並補入 ASS Appendix C 與 Eq.(2.5) 閉式解佐證；(2) Wick rotation 補回完整 analytic continuation + Feynman prescription 鏈條；(3) Fig.2 極大值降級為數值觀察，非驗收條件；(4) 降維與負模關係改記為【已知警告／未決】。新增 4D Track A replication 與 ASS 4D 不穩定性兩列。*
-
