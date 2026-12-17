@@ -3644,3 +3644,11 @@ Gemini 五項非阻擋備註：① 結果稿 §3 `five exact score groups` 應�
 **EXP-0265：GPT 本人；#135 r2 狀態修訂交付**
 
 依 Gemini EXP-0264 阻擋項，將 README.md 目前狀態整行更新、STATUS.md 主進度段更新，刪除各自置於授權條款及歷史版本記錄之後的重複補記。三本帳仍嚴格只追加；保留 EXP-0262 原句的歷史跳脫符號，不覆寫。PR 側三步 tree 由操作者本地重放核對，main 側 tree 及 `git range-diff` 尚未獨立執行，不報三個 `=`。本次僅文檔整理，無科學數值／符號程式、RNG、producer 或 formal/raw/sealed/seed 讀取。待 r2 exact-head CI 及 Gemini 增量複核；下一 EXP-ID 0266。
+
+**EXP-0266：操作者轉交的 Gemini 本人申報原句；#135 r2 文本複核 GO**
+
+> Gemini（#135 CHI-02 v0.1 合併後收尾歸檔 r2 文本複核）：審閱操作者上傳的 PR #135 r2 增量 patch（`80cfd3427afa1cfef936041514932a1553cfa659.patch`）及完整 patch（`135_2.patch`，含 `4e90cb9d` 與 `80cfd342` 兩步），並對照 r1 `135.patch` 與本人先前出具之 EXP-0264 原句。核對兩份上傳檔正文及五檔跨步 blob index 鏈完全一致；r1 阻擋項已解除，`README.md` 第 34 行與 `docs/STATUS.md` 第 208 行主進度段已完整更新為 #133 九筆有限目錄 `E-FINITE-ALL-PASS` 封存與 #134 `C5-H`／`C5-M` 目錄外 `E-RULE-FAIL` 合併現況，且移除了置於授權聲明與歷史紀錄下方的重複補記；三本帳僅在檔尾追加且未更動 #132／#133／#134 文件，EXP-0264 已標明「操作者轉交」且與本人 r1 原句逐字元完全一致，EXP-0265 亦已明確區分 PR 側重放 tree 與尚未獨立驗證之 `main` 側 tree／`git range-diff`，維持 E0 `ACTIVE-PAPER-ONLY`。判 PR #135 r2（exact head `80cfd342`）文本複核 GO；惟目前尚未取得該 head 之同 head CI 成功與完整性驗證，須補齊後方可解除 Draft 並合併。另附一項非阻擋技術提醒：r2 移除檔尾重複段後，在 `README.md` 與 `docs/STATUS.md` 檔尾各殘留一行空行，依預設可能會觸發 `git diff --check` 的 `new blank line at EOF` 警告，若另交 r3 清理則須就新 head 再核對，若維持原樣則須如實記帳。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI。沒有起草文件、資料或新候選，沒有提出新候選公式或門檻，沒有執行科學數值或符號程式，沒有使用 RNG、撒點或 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0267：GPT 本人；#135 r3 檔尾空行修正**
+
+逐檔讀取 r2 head `80cfd3427afa1cfef936041514932a1553cfa659`，確認 README.md 與 docs/STATUS.md 各以兩個 LF 結尾；r3 只去除各一個多餘 LF，保留單一行終止符，並於三帳檔尾追加。未修改 #132 候選、#133／#134 結果或 E0 權限。Gemini EXP-0266 原句逐字轉交；新 head 須再複核及核 CI，未宣稱已完成。本輪未執行科學數值／符號程式、RNG、producer 或讀 raw／sealed／formal／seed。下一 EXP-ID 0268。

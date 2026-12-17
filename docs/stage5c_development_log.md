@@ -1817,3 +1817,7 @@ Gemini 五項非阻擋備註：① 結果稿 §3 `five exact score groups` 應�
 ## #135 r2 狀態段更正（2026-12-17；只追加）
 
 Gemini r1 複核見 EXP-0264；r1 的 README／STATUS 只改標題並在檔尾補記，仍有過期的待 Gemini 複核文字。r2 僅修正這兩處主進度敘述、移除不合位置的重複補記，另於三帳檔尾追加。Gemini 原句不回寫，舊候選、輸入與結果不修改。main 側 tree／git range-diff 未獨立核對。E0 `ACTIVE-PAPER-ONLY` 不變。
+
+## #135 r2 複核與 r3 最小修正（2026-12-18；只追加）
+
+Gemini EXP-0266 對 r2 head `80cfd342` 文本 GO，惟提醒 README／STATUS 各有檔尾多餘空行。r3 將兩檔末尾雙換行縮為單換行，三帳只追加接觸紀錄；此更動不涉及物理、數學、固定候選或歷史結果。新 head 仍需 CI 與 Gemini 增量複核。
