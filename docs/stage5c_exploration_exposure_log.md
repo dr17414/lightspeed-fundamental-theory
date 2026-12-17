@@ -3636,3 +3636,11 @@ PR CI run `49850077206` success；Main CI run `49967238680` completed/success（
 Gemini 五項非阻擋備註：① 結果稿 §3 `five exact score groups` 應為六組；② 首行 Status 提前標 FAIL；③ 逐列 epsilon／b 以 §1 閉式取代；④ #134 未同步更新 README／STATUS（本收尾 PR 修正目前狀態）；⑤ EXP-0257／0259 六處 LaTeX 多餘跳脫反斜線。原句與歷史紀錄不覆寫。分支 `codex/qproc-chi02-c5-out-of-catalog` 本輪查詢仍存在，另建收尾分支 `codex/qproc-chi02-c5-postmerge-ledger`。
 
 已依操作者明示授權，核對 PR #134 head 未變且 CI success 後解除 Draft 並以 rebase 合併；GitHub 回報 merged=true，main `ed59ac4972e0591f99d083d0317d437ccc5ead89`。Gemini EXP-0262 原句中「尚未確認 CI」為其當時觀測，保留不改；後續 CI 與完整性證據在本條補記。未執行科學數值／符號程式、RNG、producer，未讀 formal/raw/sealed/seed。下一 EXP-ID 0264。
+
+**EXP-0264：操作者轉交的 Gemini 本人申報原句；#135 r1 文本複核（暫緩合併）**
+
+> Gemini（#135 CHI-02 v0.1 合併後收尾歸檔 r1 文本複核）：審閱操作者上傳的 PR #135 複核 patch `135.patch`（head `4e90cb9d`、GPT 回報 tree `5c09b4d9…`，尚無同 head CI 紀錄），並對照 #133、#134 合併紀錄與本人先前出具之 EXP-0262 原句。核對三本帳（`STAGE5C_EXPLORATION_ACTIVATION.md`、`stage5c_development_log.md`、`stage5c_exploration_exposure_log.md`）起點銜接 #134 且均只在檔尾追加、未刪改歷史；EXP-0262 已標明「操作者轉交」且全部中文措辭、數值、SHA 與作用域與本人原句一致（僅於 5 處 LaTeX 內出現多餘跳脫反斜線 `\_`、`\\{`、`\\}`，屬純排版差異）；EXP-0263 與三帳所記 #134 三步 PR／main SHA、PR CI `49850077206` 與 Main CI `49967238680` 成功、四份 patch SHA-256、操作者本地重放與 `verify_integrity.py` 紀錄、五項非阻擋備註、未獨立跑 `git range-diff` 之揭露及遠端分支狀態均核對無誤，且未更動 #132 固定候選、#133 或 #134 結果，維持 E0 `ACTIVE-PAPER-ONLY`。惟發現一項阻擋合併問題：`README.md` 第 34 行雖更新開頭標題，同一行後半段仍殘留 #133「暫記 `E-FINITE-ALL-PASS`……待 Gemini 文本複核」並於授權聲明下方另加補記；`docs/STATUS.md` 亦僅改第 98 行標題並於檔尾 `v1.4` 紀錄下方另加一段，未更新第 208 行主進度段致其仍留「仍待 Gemini 文本複核」，與本輪修正目前狀態之目的自相矛盾。判需修訂後再給文本複核 GO（暫緩合併）：請於 r2 直接完整更新 `README.md` 第 34 行與 `docs/STATUS.md` 第 208 行並移除檔尾重複補記，另附非阻擋備註提醒區分 PR 側重放 tree 與尚未獨立核對的 `main` 側 tree／`git range-diff`，以及補齊新 exact head 之同 head CI 與完整性驗證。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI。沒有起草文件、資料或新候選，沒有提出新候選公式或門檻，沒有執行科學數值或符號程式，沒有使用 RNG、撒點或 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0265：GPT 本人；#135 r2 狀態修訂交付**
+
+依 Gemini EXP-0264 阻擋項，將 README.md 目前狀態整行更新、STATUS.md 主進度段更新，刪除各自置於授權條款及歷史版本記錄之後的重複補記。三本帳仍嚴格只追加；保留 EXP-0262 原句的歷史跳脫符號，不覆寫。PR 側三步 tree 由操作者本地重放核對，main 側 tree 及 `git range-diff` 尚未獨立執行，不報三個 `=`。本次僅文檔整理，無科學數值／符號程式、RNG、producer 或 formal/raw/sealed/seed 讀取。待 r2 exact-head CI 及 Gemini 增量複核；下一 EXP-ID 0266。
