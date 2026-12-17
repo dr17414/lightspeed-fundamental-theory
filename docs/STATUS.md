@@ -95,7 +95,7 @@ reviewer實際比對的是上傳研究稿／接觸帳與公開版本，不擴張
 
 下方 #75–78 的 pending／未生效文字是各次歷史狀態，現行權限引用上述生效 SHA／E0。
 
-**目前狀態：CHI-01 v0.1 已封存；CHI-02 全部紙上結果待 Gemini 複核（2026-12-15）：**
+**目前狀態：CHI-01 v0.1 已封存；CHI-02 九筆有限目錄全過已封存，C5 目錄外反例已合併（2026-12-17）：**
 
 #106經Claude exact-head GO（head `a38542f097da629c63ef531717a95c1e0ea23f9f`）；
 GPT直接核對CI #323（run `42009322713`）同head首次因既有`/proc`程序消失競態失敗，
@@ -991,3 +991,8 @@ $$[D_C]_{ij} \neq 0 \implies j \prec i \implies j < i$$
 *v1.6 (2026-08-24) - Track B Stage 3 完成：Eq.(55)/(56)/(85)/(86) quantum positivity 與 continuum spectral density 重現，$\tilde\rho>0$ 解析可見。新增三項本專案導出結果（總權重 $b/a^2-1$、positivity 承重點 $x_0=2.6943$、$\tilde\rho$ 單調性），皆明標非原文陳述。SJ 交叉檢查刻意未實作。*
 *v1.5 (2026-08-24) - Track B Stage 1–2 完成：source-faithful operator、physical branch prescription（Eq.12）、A37 stability（argument principle $N=0$ + 割線 $\mathrm{Im}\,g\ne0$）、深 IR catastrophic cancellation 修復並封住。新增跨文獻解析識別一列（本專案導出，非原文陳述）。*
 *v1.4 (2026-08-24) - 外部審閱回饋修訂：(1) $\gamma_2$ 改記為「三方來源不一致 + 本專案高信度 typo 判定」，並補入 ASS Appendix C 與 Eq.(2.5) 閉式解佐證；(2) Wick rotation 補回完整 analytic continuation + Feynman prescription 鏈條；(3) Fig.2 極大值降級為數值觀察，非驗收條件；(4) 降維與負模關係改記為【已知警告／未決】。新增 4D Track A replication 與 ASS 4D 不穩定性兩列。*
+
+
+## CHI-02 v0.1 #133／#134 合併後狀態（2026-12-17）
+
+[#133 九筆有限目錄全部結果](foundations/kq_quantum_process_chi02_full_results_v0_1.md) 的 `E-FINITE-ALL-PASS` 依其有限作用域封存，並列 `EXTERNAL-REPLICATION-PENDING`。[#134 目錄外 C5-H／C5-M 結果](foundations/kq_quantum_process_chi02_c5_full_results_v0_1.md) 在已固定 #132 候選下，各選出五個與三個全局翻轉對，均違反 (D.1)，故各記 `E-RULE-FAIL`；PR #134 rebase main `ed59ac4972e0591f99d083d0317d437ccc5ead89`，Main CI run `49967238680` success。此反例不推得全路線 no-go、因果訊號或時空湧現；E0 `ACTIVE-PAPER-ONLY` 不變。

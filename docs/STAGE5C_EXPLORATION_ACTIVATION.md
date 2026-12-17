@@ -1590,3 +1590,15 @@ Gemini 本人申報逐字轉交見 EXP-0257、EXP-0259；GPT 的先行接觸見 
 ## C5 目錄外全部紙上結果獨立交付（2026-12-17；只追加）
 
 輸入固定 commit c8d550cc06b9c1d25b1e8ec32bba7e0151e357d0 後，另 commit 新增 [C5 全部紙上結果](foundations/kq_quantum_process_chi02_c5_full_results_v0_1.md)，每變體完整 32 列，依 #132 固定候選精確列 Q、平手與反轉對；C5-H 與 C5-M 各為 E-RULE-FAIL。原輸入文件與九筆歷史 PASS 不回寫；接觸見 EXP-0261。E0 ACTIVE-PAPER-ONLY。
+
+## #134 合併後 CHI-02 目錄外反例歸檔（2026-12-17；只追加）
+
+PR／rebase main 三步 SHA：先行三帳 `a78118948cae717b3d1c6a6060d729d90e86d6b4` → `cf755e35f17f67fd5ed7c135ba35f40553412703`（tree `d5c821991513d58d06a3c555d34e7ee261f94516`）；輸入固定 `c8d550cc06b9c1d25b1e8ec32bba7e0151e357d0` → `73d1b7b122fdf1793f6f9d799610404e085971fe`（tree `560f06d0082a1bf20ca494c42313ccf080e7df73`）；全部結果 `0b63b320a1a3bf38335f86e3dfecf7e1e2194e05` → `ed59ac4972e0591f99d083d0317d437ccc5ead89`（tree `4737d89dbebcae393341cc136e3c0e9429e31860`）。三步 tree 為操作者本地重放核對結果；本環境無 GitHub 網路存取，未獨立執行 git range-diff，故不宣稱已得三個 `=`。
+
+PR CI run `49850077206` success；Main CI run `49967238680` completed/success（本輪 GitHub API 查詢）。操作者申報從 #133 main 基線重放三份 patch，三步 tree 均吻合，`git diff --cached --check` exit 0，`python3 verify_integrity.py` exit 0，訊息 `integrity check passed: no control bytes, valid UTF-8, all .py parse`；本環境未獨立執行其本機 Git 命令。
+
+`1.patch` SHA-256 `708d7761c0982566c86f14630a465bae62b89ee22886ff45e37007d4de0712cf`；`2.patch` `21ecd794d0396822f947ead828ba566761a731ce79fae4444d6a5349fd804a0f`；`3.patch` `d571fc9aa325821597c8639e6ddb32985b9e8d91be31b9e7d5e3cf2a5b08ab1a`；`134.patch` `64ed6ae02e79b25030e42457c2a8852e3e37104c792ca3d248aab84e5099a613`。本輪在本地容器重新計算四份上傳檔 SHA-256，且四檔均無 TAB／CR。
+
+Gemini 五項非阻擋備註：① 結果稿 §3 `five exact score groups` 應為六組；② 首行 Status 提前標 FAIL；③ 逐列 epsilon／b 以 §1 閉式取代；④ #134 未同步更新 README／STATUS（本收尾 PR 修正目前狀態）；⑤ EXP-0257／0259 六處 LaTeX 多餘跳脫反斜線。原句與歷史紀錄不覆寫。分支 `codex/qproc-chi02-c5-out-of-catalog` 本輪查詢仍存在，另建收尾分支 `codex/qproc-chi02-c5-postmerge-ledger`。
+
+Gemini #134 複核原句見 EXP-0262；此收尾 PR 只補事實紀錄及 README／STATUS 現況，不修改 #132 固定候選、#133 九筆結果或 #134 C5 固定輸入／全部結果。E0 `ACTIVE-PAPER-ONLY` 不變。

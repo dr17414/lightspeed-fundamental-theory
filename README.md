@@ -31,7 +31,7 @@
 
 - **T2＋T3限定解析已確認**：[T2總量審計](docs/foundations/t2_class_sum_audit_v0_1.md)與[T3 sector能力審計](docs/foundations/t3_sector_capability_audit_v0_1.md)經 #90 exact-head GO、CI #285成功後原樣合併main `a5f584a6`（tree `bc579c93`）。T2確認measure換算與條件式相消／改善式；T3確認§6各自有作用域的no-go及「需外加」判定，不構成全面spinor不可能定理。物理詮釋仍探索，具體class／F_N／分母界、一般intrinsic spinor與動力學仍OPEN；契約不改，C2暫停；該輪未構造K。
 
-- **目前狀態：CHI-02 v0.1 全部紙上結果待複核（2026-12-15）**：[#132 候選固定稿](docs/foundations/kq_quantum_process_chi02_candidate_spec_v0_1.md)經 Gemini 文本 GO 與 CI #383 同 head 成功後以三步 rebase 合併 main `f6159e62`／tree `a843eb26`；[全部結果稿](docs/foundations/kq_quantum_process_chi02_full_results_v0_1.md)沿用 #128 公開資料及固定式，九筆有限資料各恰一個翻轉對、四對 A／B 分離，暫記 `E-FINITE-ALL-PASS` 並列 `EXTERNAL-REPLICATION-PENDING`，待 Gemini 文本複核。CHI-01 的 `E-RULE-FAIL` 保留，E0 仍 `ACTIVE-PAPER-ONLY`，formal／raw／sealed／producer／seed 隔離不變。
+- **目前狀態：CHI-02 v0.1 九筆有限目錄已封存、C5 目錄外反例已合併（2026-12-17）**：[#132 候選固定稿](docs/foundations/kq_quantum_process_chi02_candidate_spec_v0_1.md)經 Gemini 文本 GO 與 CI #383 同 head 成功後以三步 rebase 合併 main `f6159e62`／tree `a843eb26`；[全部結果稿](docs/foundations/kq_quantum_process_chi02_full_results_v0_1.md)沿用 #128 公開資料及固定式，九筆有限資料各恰一個翻轉對、四對 A／B 分離，暫記 `E-FINITE-ALL-PASS` 並列 `EXTERNAL-REPLICATION-PENDING`，待 Gemini 文本複核。CHI-01 的 `E-RULE-FAIL` 保留，E0 仍 `ACTIVE-PAPER-ONLY`，formal／raw／sealed／producer／seed 隔離不變。
 
 ### 尚未完成：
 - **Emergent Dirac operator** (湧現自旋/手徵 Dirac 算子)
@@ -76,3 +76,5 @@
 - **文字與文件內容**：採用 [CC-BY-4.0](LICENSE-DOCS) 授權。
 - **程式碼與演算法**：採用 [MIT License](LICENSE-CODE) 授權。
 *(注意：此授權聲明不構成法律建議，正式採用前請自行確認條款符合需求。)*
+
+- **#133／#134 CHI-02 狀態補記**：[#133 九筆全部結果](docs/foundations/kq_quantum_process_chi02_full_results_v0_1.md) 經 Gemini 文本 GO 與同 head CI 成功後合併，歷史有限目錄為 `E-FINITE-ALL-PASS`；[#134 C5-H／C5-M 目錄外全部結果](docs/foundations/kq_quantum_process_chi02_c5_full_results_v0_1.md) 以獨立三步 rebase 合併 main `ed59ac49`，兩變體均 `E-RULE-FAIL`（各 5、3 個全局翻轉對）。此反例不回寫有限目錄結果；`EXTERNAL-REPLICATION-PENDING`、E0 `ACTIVE-PAPER-ONLY` 不變。
