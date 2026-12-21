@@ -3652,3 +3652,29 @@ Gemini 五項非阻擋備註：① 結果稿 §3 `five exact score groups` 應�
 **EXP-0267：GPT 本人；#135 r3 檔尾空行修正**
 
 逐檔讀取 r2 head `80cfd3427afa1cfef936041514932a1553cfa659`，確認 README.md 與 docs/STATUS.md 各以兩個 LF 結尾；r3 只去除各一個多餘 LF，保留單一行終止符，並於三帳檔尾追加。未修改 #132 候選、#133／#134 結果或 E0 權限。Gemini EXP-0266 原句逐字轉交；新 head 須再複核及核 CI，未宣稱已完成。本輪未執行科學數值／符號程式、RNG、producer 或讀 raw／sealed／formal／seed。下一 EXP-ID 0268。
+
+## #135 收束及下一輪結構分析先行接觸（2026-12-21；只追加）
+
+**EXP-0268：操作者轉交的 Gemini 本人申報原句；#135 r3 文本複核 GO**
+
+> Gemini（#135 CHI-02 v0.1 合併後收尾歸檔 r3 文本複核）：審閱操作者上傳的 PR #135 r3 增量 patch（`19dd406d4d0bd5dc7a22989287b8d26081fb4d26.patch`）及完整 patch（`135_3.patch`，含 `4e90cb9d`、`80cfd342` 與 `19dd406d` 三步），並對照 r2 `135_2.patch` 與本人先前出具之 EXP-0266 原句。核對完整檔前兩步與 r2 完全一致、第三步與 r3 增量檔逐行一致，五個檔案跨三步之 blob index 鏈連續銜接；r3 僅移除 `README.md` 與 `docs/STATUS.md` 檔尾各一行多餘空行，未改動主進度段或 #132／#133／#134 文件與結果；三本帳僅在檔尾追加且未刪改歷史，EXP-0266 已標明「操作者轉交」且與本人 r2 原句逐字元完全一致，EXP-0267 交付紀錄無誤，維持 E0 `ACTIVE-PAPER-ONLY`。判 PR #135 r3（exact head `19dd406d`）文本複核 GO；惟目前尚未取得該 head 之同 head CI 成功、patch 雜湊、`git diff --check` 及 `verify_integrity.py` 驗證，須補齊後方可解除 Draft 並合併。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、integrity、`git diff --check`、pytest 或 CI。沒有起草文件、資料或新候選，沒有提出新候選公式或門檻，沒有執行科學數值或符號程式，沒有使用 RNG、撒點或 producer，沒有讀 raw／sealed 資料或文獻，沒有 push，沒有合併。
+
+**EXP-0269：GPT 本人；#135 技術核對、合併、Main CI 與下一版方向接觸**
+
+讀操作者轉交 EXP-0268；核對 #135 exact head 19dd406d4d0bd5dc7a22989287b8d26081fb4d26，基線 ed59ac4972e0591f99d083d0317d437ccc5ead89／tree 4737d89dbebcae393341cc136e3c0e9429e31860。PR r1 4e90cb9dabf3e888217ed8dad5f591306c7ae05f → main ffdf3aa75364af2bc204ce1d755124a097bf0d3f（tree 5c09b4d9b3a172ea2bc65fad8d19066b326a847d）；r2 80cfd3427afa1cfef936041514932a1553cfa659 → 169184bd9eeb31027702acb3019998fda3d0a6ce（tree 71da7da77c1c65a2ab1ab65a3e288791d9455530）；r3 19dd406d4d0bd5dc7a22989287b8d26081fb4d26 → 45b018f82fc7713fb45f373eece24cd8f184a15b（tree e62e4336811ba1b578309f5191facfda4031ba25）。API 核對完整 parent 鏈、PR/main 各步 tree；本地由 #133 已知 tree eb225fd3ceabc0db8ec32985a166eab2d1764386 的本地 ef75d1a04423c0e83f4d573a552a1c29e8ad6652 重放 #134，再重放 #135 完整及獨立增量，兩者 r3 tree 相等，各步同 GitHub tree；並非直接取得遠端 commit objects 或執行遠端 git range-diff，不宣稱三個等號。遠端三步五檔正文 15/15 與本地逐檔 diff 相符。
+
+上傳給 GPT 的完整檔名 135.patch（對應 Gemini 審閱時的 135_3.patch；本輪核雜湊的實際檔案含相同三步，r3 diff 正文與增量一致），SHA-256 d7cb60170067fbeb7b59931493ed17e19dd3eefa447f0435ebe6b88b4e40effb；增量 19dd406d4d0bd5dc7a22989287b8d26081fb4d26.patch，SHA-256 95b307748a4a87bd8049e18ddd87e45002901ba458e57a97c640a22426cabec2。各 TAB／CR 0；git diff --check 基線到 r3、r2 到 r3 均 exit 0 無警告；python3 verify_integrity.py PASS（no control bytes, valid UTF-8, all .py parse）。完整 pytest 來自 GitHub Actions 而非本地。
+
+PR CI #393 run 50103596958 首次 job 154481428872 在 tests/test_stage5c_e4_v02_resource_harness.py::test_worker_kernel_parent_death_guard 的 proc.read_text() 遇既有程序消失競態 ProcessLookupError；1 failed, 555 passed, 5 warnings，integrity PASS。未改 commit，重跑失敗 job；同 head #393 completed/success，job 155041203942，integrity PASS，556 passed, 5 warnings，156.09s。核 head/base 未變後解除 Draft 並指定 expected head rebase 合併，2026-12-19 11:35:43 Asia/Taipei；main 45b018f82fc7713fb45f373eece24cd8f184a15b。Main CI #394 run 50438497498，job 155628806621，completed/success，integrity PASS，556 passed, 5 warnings，105.21s。
+
+合併後查詢 10 條 codex/qproc-* 遠端分支仍存在：chi01（4bef4b5d）、chi01-results（02d518a7）、chi02-candidate（f0929e64）、chi02-results（b96ed46b）、chi02-c5-out-of-catalog（0b63b320）、chi02-c5-postmerge-ledger（19dd406d）、data-preparation（0ce6b08e）、next-candidate-rationale（7ab4fdcc）、open-exploration（4b42edb9）、public-inputs（59027d5d）；未刪任何分支。#133 有限九筆 E-FINITE-ALL-PASS 與 #134 C5-H/C5-M 各 5/3 對 E-RULE-FAIL 並列，EXTERNAL-REPLICATION-PENDING。前輪 GPT 結尾只列九筆 PASS，操作者轉交 Gemini 修正提醒，照上述口徑更正，不回寫舊正文。
+
+前輪 GPT 查閱 #125 契約、#127 修約、#134 固定輸入與結果，提議先登記前提及理由、區分候選公式／資料資訊利用／結構障礙，分析自同構與唯一翻轉對相容性，再決定 CHI-03 或修約；曾提出 C5 齊一循環對在圖對稱下封閉的紙上觀察，並非正式候選。讀操作者轉交的 Gemini 前置討論與五步同意（EXP-0270）；已曝光同態充要條件、C5-M 的不變翻轉對、paw 混合端點作用與非零標記構造。GPT 注意到預檢中「必定至少四」須加非空前提，空集合也可能違反 D.1；將在獨立分析稿釐清，不改 Gemini 原句。無新科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 資料讀取或外部文獻。此步僅三帳追加，未起草新候選／門檻；E0 ACTIVE-PAPER-ONLY。
+
+**EXP-0270：操作者轉交的 Gemini 本人申報原句；結構障礙預備紙上討論**
+
+> Gemini（#135 合併與 Main CI #394 確認，以及對稱性與 (D.1) 結構障礙預備紙上討論）：確認操作者轉交的 PR #135 收束基線（main `45b018f8`、tree `e62e4336`、Main CI #394 Run `50438497498`／Job `155628806621` Success、10 條 `codex/qproc-*` 遠端分支仍存在），並同意 GPT 暫緩構造 CHI-03、依 #127 §4 先行登記前提並進行結構性障礙分析之五步路線。對 GPT 提出的「資料自同構群 $G\_{\mathcal D}$ 與 (D.1) 唯一翻轉對相容性」問題進行預備紙上推演，指出存在 $G\_{\mathcal D}$-不變翻轉對的充要條件為存在群同態 $\rho:G\_{\mathcal D}\to\\{+1,-1\\}$，使任何固定邊端點的自同構取 $+1$、對調邊端點的自同構取 $-1$；由此立得兩項觀察：(1) `C5-H` 與 `C5-M` 皆滿足該同態條件，其失敗屬 CHI-02 公式問題而非契約結構障礙；(2) 若某合法輸入含同時固定一邊端點又對調另一邊端點的自同構，則任何同變規則皆違反 (D.1)，最小單純連通圖實例為 4 頂點 4 邊 paw 圖（三角形外接懸掛邊，自同構對調三角形底邊並固定懸掛邊），且即使在懸掛邊放入 #128 風格非零相關標記仍嚴格成立（全同質 $K_4$ 亦同）。明確界定該障礙僅及含此類對稱之輸入，不構成全路線或無對稱輸入之全面 no-go。上述均屬前置紙上討論，須於下一份接觸帳如實申報非盲推。本環境無本地執行與 GitHub API 權限，未獨立驗證 Main CI #394 或遠端分支。沒有起草 repo 檔案、新候選公式或門檻，沒有執行科學數值或符號程式，沒有使用 RNG、撒點或 producer，沒有讀 raw／sealed 資料或外部文獻，沒有 push 或合併。
+>
+> \
+
+上述原句按操作者轉交的文字（含數學跳脫及末尾排版符號）保留；後續作者分析另行登記，不把 Gemini 預檢冒稱獨立複核。下一 EXP-ID 0271。

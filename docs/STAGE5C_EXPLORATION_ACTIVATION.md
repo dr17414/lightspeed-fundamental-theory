@@ -1610,3 +1610,9 @@ Gemini r1 複核原句見 EXP-0264。README 第 34 行及 STATUS 第 208 行仍�
 ## #135 r3 檔尾空行清理（2026-12-18；只追加）
 
 Gemini r2 文本 GO 原句見 EXP-0266，指出 README 與 STATUS 的重複段移除後各殘留一個額外檔尾空行。r3 只移除該兩檔多餘末尾換行，並於三帳檔尾追加交付紀錄；不修改主進度文字、#132／#133／#134 文件、候選或結果。待新 exact head CI 與增量複核，E0 `ACTIVE-PAPER-ONLY` 不變。
+
+## #135 合併後收束與下一輪紙上分析接觸（2026-12-21；只追加）
+
+#135 r3 exact head 19dd406d4d0bd5dc7a22989287b8d26081fb4d26 經 Gemini 文本 GO（EXP-0268）、同 head CI #393 Success 與 GPT 完整性核對後解除 Draft 並 rebase 合併；main 45b018f82fc7713fb45f373eece24cd8f184a15b，tree e62e4336811ba1b578309f5191facfda4031ba25。Main CI #394 Success；三步全 SHA／tree、patch 雜湊、第一次競態失敗與重跑及分支現況詳 EXP-0269。#133 九筆有限目錄 E-FINITE-ALL-PASS，#134 C5-H／C5-M 各 5／3 個全局翻轉對，E-RULE-FAIL；共同 EXTERNAL-REPLICATION-PENDING，不得只列 PASS。
+
+GPT 於前輪提出暫緩 CHI-03，區分候選公式、輸入資訊利用與契約結構障礙；操作者轉交 Gemini 前置群論推演（EXP-0270），包含同態相容條件、C5 可相容與 paw 標記邊反例構想。已接觸，非盲推。本先行步僅追加三帳；下一獨立 commit 登記前提與理由，再交紙上結構分析。E0 ACTIVE-PAPER-ONLY；不改 #125 義務、#132–#134 固定稿、不設新候選或門檻，不開新科學執行權限。
