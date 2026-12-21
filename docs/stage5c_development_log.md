@@ -1833,3 +1833,15 @@ Gemini EXP-0266 對 r2 head `80cfd342` 文本 GO，惟提醒 README／STATUS 各
 GPT 以 #133 已知相同 tree 的本地 commit ef75d1a04423c0e83f4d573a552a1c29e8ad6652 依序重放 #134/#135；#134 基線 tree 4737d89dbebcae393341cc136e3c0e9429e31860，#135 三步 tree 與 GitHub PR/main 相符；不是取得遠端 commit objects 後的 git range-diff，不宣稱三步等號。完整及增量各自重放至 r3 tree 相同；TAB／CR 均 0，git diff --check 基線到 r3 及 r2 到 r3 均 exit 0，python3 verify_integrity.py PASS。雜湊、兩輪 CI 及分支見 EXP-0269；完整 pytest 來自 GitHub Actions，非本地執行。2026-12-19 11:35:43 Asia/Taipei 合併；main CI #394 已成功。Gemini r3 原句 EXP-0268。
 
 保留 #133 九筆 E-FINITE-ALL-PASS 與 #134 兩個 C5 目錄外 E-RULE-FAIL（各 5、3 對）兩作用域，加 EXTERNAL-REPLICATION-PENDING。依 #127 §4，GPT 已提出先作同變與 (D.1) 結構障礙分析，Gemini 前置推演已由操作者轉交（EXP-0270）；不稱盲推。三帳先行，後續分開登記理由及分析；先辨相容性，再決定是否設計 CHI-03 或另案修約。既有 10 條 codex/qproc-* 遠端分支未刪。E0 ACTIVE-PAPER-ONLY。
+
+## #136 三步證明收束及下一探索方向（2026-12-21；只追加）
+
+| 步驟 | 本地重放 SHA | PR SHA | main SHA | 共通 tree |
+| --- | --- | --- | --- | --- |
+| 1 | a9d8b6bc5b0d290ddfff2d656934b5fc1dc28f52 | 5c7e70b14e712c53b93806fbd4b2357cd2328985 | 13ef39e578563efad53708e9b80dc2e27a95d03e | e1253c3b1a93909a3b5fe43c6391276bd43ae07d |
+| 2 | 17e85b12c64d39f766602f80f07cf715fa8b040a | c073a39fa9c79ac102e35090cf7583e82a2c3981 | 09e5d3b5fb05bcf4bf88cbba0fd9f0f15bd41967 | 8da31b0373cda099512cebd3c20c133fdca1e4be |
+| 3 | 1ab4b620e183ffb7185dd990b4674e2ad7fb010b | 46ce5049e0581312777ffe569d969563e829cd29 | dfcc66aa84c4096ff1a4a024a92236fd53673de5 | b656b3b85eb82f211adfd18409eaf1a911c89018 |
+
+前提稿與紙上證明各別公開，Gemini 實質數學與文本 GO，CI #395 first attempt 成功後於 2026-12-21 14:47:41 Asia/Taipei rebase 合併；main CI #396 Success。EXP-0273 原句、EXP-0274 雜湊、三步驗證及分支記錄。Step 2/3 僅追加接觸帳，於此補記啟動界線與開發日誌，不回寫舊稿；Step 1 標題漏 118. 與證明稿 s tZ 排版微瑕依複核為非阻擋，不修改歷史。S.1、S.2 與 PAW-M 的合法性／最小性為限定紙上結果；C5-H／M 仍是 CHI-02 公式多解失敗而非不存在不變對。九筆有限 PASS 與 C5 FAIL 並列，EXTERNAL-REPLICATION-PENDING。
+
+操作者選擇方向 2（放寬唯一性，研究部分相對方向與多解）；先另立修約，不能把 #136 視為 (D.1) 已修約。後續僅草案，不製作 CHI-03、輸入數據、候選公式或正式求值；E0 ACTIVE-PAPER-ONLY。

@@ -1616,3 +1616,9 @@ Gemini r2 文本 GO 原句見 EXP-0266，指出 README 與 STATUS 的重複段�
 #135 r3 exact head 19dd406d4d0bd5dc7a22989287b8d26081fb4d26 經 Gemini 文本 GO（EXP-0268）、同 head CI #393 Success 與 GPT 完整性核對後解除 Draft 並 rebase 合併；main 45b018f82fc7713fb45f373eece24cd8f184a15b，tree e62e4336811ba1b578309f5191facfda4031ba25。Main CI #394 Success；三步全 SHA／tree、patch 雜湊、第一次競態失敗與重跑及分支現況詳 EXP-0269。#133 九筆有限目錄 E-FINITE-ALL-PASS，#134 C5-H／C5-M 各 5／3 個全局翻轉對，E-RULE-FAIL；共同 EXTERNAL-REPLICATION-PENDING，不得只列 PASS。
 
 GPT 於前輪提出暫緩 CHI-03，區分候選公式、輸入資訊利用與契約結構障礙；操作者轉交 Gemini 前置群論推演（EXP-0270），包含同態相容條件、C5 可相容與 paw 標記邊反例構想。已接觸，非盲推。本先行步僅追加三帳；下一獨立 commit 登記前提與理由，再交紙上結構分析。E0 ACTIVE-PAPER-ONLY；不改 #125 義務、#132–#134 固定稿、不設新候選或門檻，不開新科學執行權限。
+
+## #136 對稱性限定障礙收束與操作者下一方向（2026-12-21；只追加）
+
+#136 三步：PR 5c7e70b1／c073a39f／46ce5049 → rebase main 13ef39e5／09e5d3b5／dfcc66aa，tree e1253c3b／8da31b03／b656b3b8 不變；先行前提與理由登記及紙上結構證明分步交付，實質數學與文本 GO 見 EXP-0273，技術與分支核對 EXP-0274。PR CI #395 與 main CI #396 Success。S.1 為單筆不變翻轉對存在充要條件；S.2 與合法非零相關 PAW-M（非空邊單純連通圖頂點優先最小 (4,4)）反證全體合法 #125 輸入普遍滿足同變與 (D.1)，不是全路線 no-go。#133 九筆有限 PASS 與 #134 C5 雙例 RULE-FAIL 原作用域不變，共同 EXTERNAL-REPLICATION-PENDING。
+
+操作者於 #136 合併後選擇第二條方向（部分方向確定、多解或方向等價類）；EXP-0274 申報。先行三帳只追加，後一獨立 commit 才交新問題判準修約草案及現況更新；不得因操作者方向選擇自動改動現行 #125 (D.1) 或 #127 義務。既有固定文件、結果與 E0 ACTIVE-PAPER-ONLY 不變；新修約待實質複核與操作者決定，尚無 CHI-03、正式資料或求值。
