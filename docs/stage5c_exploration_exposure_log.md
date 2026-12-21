@@ -3678,3 +3678,7 @@ PR CI #393 run 50103596958 首次 job 154481428872 在 tests/test_stage5c_e4_v02
 > \
 
 上述原句按操作者轉交的文字（含數學跳脫及末尾排版符號）保留；後續作者分析另行登記，不把 Gemini 預檢冒稱獨立複核。下一 EXP-ID 0271。
+
+**EXP-0271：GPT 本人；下一版前提與理由登記**
+
+先行三帳公開 commit 5c7e70b14e712c53b93806fbd4b2357cd2328985／tree e1253c3b1a93909a3b5fe43c6391276bd43ae07d 後，新增 [前提與理由登記](foundations/kq_quantum_process_symmetry_obstruction_rationale_v0_1.md)。依 #125/#127、#134 兩個固定 C5 及已曝光的 EXP-0269/0270，區分公式／輸入資訊利用／契約結構障礙，固定問題、可反駁條件與停止線；沒有在此步交付正式充要證明、paw 完整輸入、新候選或門檻。不稱盲推，不修改 #125 或 #132–#134；E0 ACTIVE-PAPER-ONLY。無科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻接觸。下一 EXP-ID 0272。
