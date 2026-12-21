@@ -3682,3 +3682,7 @@ PR CI #393 run 50103596958 首次 job 154481428872 在 tests/test_stage5c_e4_v02
 **EXP-0271：GPT 本人；下一版前提與理由登記**
 
 先行三帳公開 commit 5c7e70b14e712c53b93806fbd4b2357cd2328985／tree e1253c3b1a93909a3b5fe43c6391276bd43ae07d 後，新增 [前提與理由登記](foundations/kq_quantum_process_symmetry_obstruction_rationale_v0_1.md)。依 #125/#127、#134 兩個固定 C5 及已曝光的 EXP-0269/0270，區分公式／輸入資訊利用／契約結構障礙，固定問題、可反駁條件與停止線；沒有在此步交付正式充要證明、paw 完整輸入、新候選或門檻。不稱盲推，不修改 #125 或 #132–#134；E0 ACTIVE-PAPER-ONLY。無科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻接觸。下一 EXP-ID 0272。
+
+**EXP-0272：GPT 本人；紙上相容性命題與 PAW-M 限定障礙分析**
+
+在公開前提登記 commit c073a39fa9c79ac102e35090cf7583e82a2c3981／tree 8da31b0373cda099512cebd3c20c133fdca1e4be 後新增 [結構分析稿](foundations/kq_quantum_process_symmetry_obstruction_paper_v0_1.md)。依已曝光 EXP-0269／0270 的群論構想與 #125/#127、#134 固定輸入和結果，GPT 紙上證必要／充分條件，核 C5-H/C5-M 不變對與 C5-M 原三對反射，完整給出非零標記 paw（PAW-M）的 incidence、正算子、Bell 態、trace、Delta、無向機率與自同構，以及非空邊單純連通圖頂點優先最小性。原觀察「至少四方向」限定非空；明確空集合亦 FAIL。這不是新候選、正式目錄或對 paw 的 CHI 求值，亦非盲推、外部重現或全路線 no-go。無新的科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻；E0 ACTIVE-PAPER-ONLY。待 Gemini 對 exact head 實質複核及 GPT 技術驗證；下一 EXP-ID 0273。
