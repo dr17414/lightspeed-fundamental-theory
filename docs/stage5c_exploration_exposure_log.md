@@ -3708,3 +3708,7 @@ PR CI #393 run 50103596958 首次 job 154481428872 在 tests/test_stage5c_e4_v02
 CI #395 run 50728160478／job 156535658793，exact head 46ce5049e0581312777ffe569d969563e829cd29，first attempt success，integrity PASS，556 passed, 5 warnings，80.65s；核 head/base 未變後解除 Draft，指定 exact head rebase 合併，2026-12-21 14:47:41 Asia/Taipei，main dfcc66aa84c4096ff1a4a024a92236fd53673de5。Main CI #396 run 50745808299／job 156591211460 completed/success，integrity PASS，556 passed, 5 warnings，103.16s。合併後查詢既有 10 條 codex/qproc-* 及新增 codex/qproc-symmetry-obstruction（46ce5049e0581312777ffe569d969563e829cd29）共 11 條仍在，未刪除。第一次以 URL 查詢含編碼斜線的單一分支被 connector 拒絕（400），改以分支清單核對，非分支缺失。
 
 Step 2/3 未同步追加啟動界線、開發日誌及 README/STATUS，本輪收尾補記；原 Step 1 標題漏 118.、§4.1 s tZ 少空白，兩點皆非阻擋，保留歷史不回寫（本標題以 119. 承接實質上為第 118 節的上一節）。前輪 GPT 提議三條後續路線：限定相容作用域、放寬唯一性、增加物理輸入結構；傾向第二條。本輪操作者明確回覆「好的。請以2為下階段方向」。新目標為研究非唯一／部分相對定向及資料相關的逐步確定，不視為具體修約條文獲批；先收束帳本，再交獨立修約草案，待 Gemini 複核和操作者決定。未執行科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻，未提出 CHI-03 或正式求值。E0 ACTIVE-PAPER-ONLY。下一 EXP-ID 0275。
+
+**EXP-0275：GPT 本人；方向 2 修約草案**
+
+先行三帳本地 commit 81e8720ee66e66fe035a4a090a5c7f6ccffc467b 後，依 #125/#127、#136 已複核證明與操作者方向 2，撰寫 [部分相對定向修約草案](foundations/kq_quantum_process_partial_orientation_amendment_v0_1.md)，更新 README／STATUS 主進度並追加三帳。提出 P.1 容許集、P.2 相對關係摘要、區分全未決／部分限制／唯一及有限履約標記與保留義務；不稱物理時間或方向已湧現，未製作 CHI-03 或正式新資料、候選門檻、方向結果。先行公開 blob 嘗試被權限審查拒絕，因方向決定不等於此輪全部帳本及草案公開提交的明示授權；停止遠端寫入，僅本地工作，將另請操作者確認公開提交。非盲推，未執行科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻；E0 ACTIVE-PAPER-ONLY。下一 EXP-ID 0276。

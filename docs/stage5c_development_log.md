@@ -1845,3 +1845,7 @@ GPT 以 #133 已知相同 tree 的本地 commit ef75d1a04423c0e83f4d573a552a1c29
 前提稿與紙上證明各別公開，Gemini 實質數學與文本 GO，CI #395 first attempt 成功後於 2026-12-21 14:47:41 Asia/Taipei rebase 合併；main CI #396 Success。EXP-0273 原句、EXP-0274 雜湊、三步驗證及分支記錄。Step 2/3 僅追加接觸帳，於此補記啟動界線與開發日誌，不回寫舊稿；Step 1 標題漏 118. 與證明稿 s tZ 排版微瑕依複核為非阻擋，不修改歷史。S.1、S.2 與 PAW-M 的合法性／最小性為限定紙上結果；C5-H／M 仍是 CHI-02 公式多解失敗而非不存在不變對。九筆有限 PASS 與 C5 FAIL 並列，EXTERNAL-REPLICATION-PENDING。
 
 操作者選擇方向 2（放寬唯一性，研究部分相對方向與多解）；先另立修約，不能把 #136 視為 (D.1) 已修約。後續僅草案，不製作 CHI-03、輸入數據、候選公式或正式求值；E0 ACTIVE-PAPER-ONLY。
+
+## 部分相對定向修約草案交付（2026-12-21；只追加）
+
+依操作者方向 2 與先行三帳，另交 [部分相對定向草案](foundations/kq_quantum_process_partial_orientation_amendment_v0_1.md)。以容許集合及相對關係報告取代普遍唯一目標之提案，明確不將全方向集合視為證據，四對 A/B 仍需集合分離，保留原資料及 Z2/X2；C5 與 PAW-M 為已曝光壓力案例，不在此求值。尚待複核/決定，舊契約義務與 E0 不變；EXP-0275。
