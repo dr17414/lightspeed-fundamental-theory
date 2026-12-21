@@ -1821,3 +1821,15 @@ Gemini r1 複核見 EXP-0264；r1 的 README／STATUS 只改標題並在檔尾�
 ## #135 r2 複核與 r3 最小修正（2026-12-18；只追加）
 
 Gemini EXP-0266 對 r2 head `80cfd342` 文本 GO，惟提醒 README／STATUS 各有檔尾多餘空行。r3 將兩檔末尾雙換行縮為單換行，三帳只追加接觸紀錄；此更動不涉及物理、數學、固定候選或歷史結果。新 head 仍需 CI 與 Gemini 增量複核。
+
+## #135 三步 rebase 與收束；下一版結構分析前置登記（2026-12-21；只追加）
+
+| 步驟 | PR commit | main commit | 共通 tree |
+| --- | --- | --- | --- |
+| r1 | 4e90cb9dabf3e888217ed8dad5f591306c7ae05f | ffdf3aa75364af2bc204ce1d755124a097bf0d3f | 5c09b4d9b3a172ea2bc65fad8d19066b326a847d |
+| r2 | 80cfd3427afa1cfef936041514932a1553cfa659 | 169184bd9eeb31027702acb3019998fda3d0a6ce | 71da7da77c1c65a2ab1ab65a3e288791d9455530 |
+| r3 | 19dd406d4d0bd5dc7a22989287b8d26081fb4d26 | 45b018f82fc7713fb45f373eece24cd8f184a15b | e62e4336811ba1b578309f5191facfda4031ba25 |
+
+GPT 以 #133 已知相同 tree 的本地 commit ef75d1a04423c0e83f4d573a552a1c29e8ad6652 依序重放 #134/#135；#134 基線 tree 4737d89dbebcae393341cc136e3c0e9429e31860，#135 三步 tree 與 GitHub PR/main 相符；不是取得遠端 commit objects 後的 git range-diff，不宣稱三步等號。完整及增量各自重放至 r3 tree 相同；TAB／CR 均 0，git diff --check 基線到 r3 及 r2 到 r3 均 exit 0，python3 verify_integrity.py PASS。雜湊、兩輪 CI 及分支見 EXP-0269；完整 pytest 來自 GitHub Actions，非本地執行。2026-12-19 11:35:43 Asia/Taipei 合併；main CI #394 已成功。Gemini r3 原句 EXP-0268。
+
+保留 #133 九筆 E-FINITE-ALL-PASS 與 #134 兩個 C5 目錄外 E-RULE-FAIL（各 5、3 對）兩作用域，加 EXTERNAL-REPLICATION-PENDING。依 #127 §4，GPT 已提出先作同變與 (D.1) 結構障礙分析，Gemini 前置推演已由操作者轉交（EXP-0270）；不稱盲推。三帳先行，後續分開登記理由及分析；先辨相容性，再決定是否設計 CHI-03 或另案修約。既有 10 條 codex/qproc-* 遠端分支未刪。E0 ACTIVE-PAPER-ONLY。
