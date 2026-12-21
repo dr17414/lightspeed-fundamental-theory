@@ -1622,3 +1622,7 @@ GPT 於前輪提出暫緩 CHI-03，區分候選公式、輸入資訊利用與契
 #136 三步：PR 5c7e70b1／c073a39f／46ce5049 → rebase main 13ef39e5／09e5d3b5／dfcc66aa，tree e1253c3b／8da31b03／b656b3b8 不變；先行前提與理由登記及紙上結構證明分步交付，實質數學與文本 GO 見 EXP-0273，技術與分支核對 EXP-0274。PR CI #395 與 main CI #396 Success。S.1 為單筆不變翻轉對存在充要條件；S.2 與合法非零相關 PAW-M（非空邊單純連通圖頂點優先最小 (4,4)）反證全體合法 #125 輸入普遍滿足同變與 (D.1)，不是全路線 no-go。#133 九筆有限 PASS 與 #134 C5 雙例 RULE-FAIL 原作用域不變，共同 EXTERNAL-REPLICATION-PENDING。
 
 操作者於 #136 合併後選擇第二條方向（部分方向確定、多解或方向等價類）；EXP-0274 申報。先行三帳只追加，後一獨立 commit 才交新問題判準修約草案及現況更新；不得因操作者方向選擇自動改動現行 #125 (D.1) 或 #127 義務。既有固定文件、結果與 E0 ACTIVE-PAPER-ONLY 不變；新修約待實質複核與操作者決定，尚無 CHI-03、正式資料或求值。
+
+## 部分相對定向提案交付界線（2026-12-21；只追加）
+
+先行三帳本地 81e8720e 後另交 [修約草案](foundations/kq_quantum_process_partial_orientation_amendment_v0_1.md) 與 README／STATUS 主進度補記。提案為 P.1 非空、全局反轉封閉、同變容許集，P.2 相對方向摘要及未決／部分／唯一區分，保留完整集合、四對資料依賴與固定負控制；未生效，未提出 CHI-03／求值。EXP-0275；E0 ACTIVE-PAPER-ONLY。
