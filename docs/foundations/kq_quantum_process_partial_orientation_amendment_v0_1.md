@@ -1,6 +1,6 @@
 # X-KQ-QPROC-DIR — 部分相對定向與多解探索修約草案 v0.1
 
-狀態：**提案；尚未生效，待 Gemini 實質複核及操作者決定。** 2026-12-21 Asia/Taipei。
+狀態：**v0.1 已由操作者正式批准並生效。** 2026-12-22 Asia/Taipei；Gemini 本地實質預審 GO（EXP-0276）、公開 exact head `75d97f2b` 同 tree／diff 與 CI #397 Success，#137 rebase 合併 main `8d8878d5`（tree `5677336b`），Main CI #398 Success；批准與核對詳 EXP-0277。原草案標題、基線及 §1–5 文字原樣保留，其中批准、複核及合併條件均已滿足，依 §5 僅治理後續另版探索。
 基線 main dfcc66aa84c4096ff1a4a024a92236fd53673de5／tree b656b3b85eb82f211adfd18409eaf1a911c89018。先行三帳本地 commit 81e8720ee66e66fe035a4a090a5c7f6ccffc467b／tree d9ef2c84c7fca7e9b7a4affa60b5129722e0f779；EXP-0273–0274。操作者選擇方向 2；此方向決定不等於接受下列具體修約條文。
 
 ## 1. 動機與提案作用域

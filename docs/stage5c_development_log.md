@@ -1849,3 +1849,18 @@ GPT 以 #133 已知相同 tree 的本地 commit ef75d1a04423c0e83f4d573a552a1c29
 ## 部分相對定向修約草案交付（2026-12-21；只追加）
 
 依操作者方向 2 與先行三帳，另交 [部分相對定向草案](foundations/kq_quantum_process_partial_orientation_amendment_v0_1.md)。以容許集合及相對關係報告取代普遍唯一目標之提案，明確不將全方向集合視為證據，四對 A/B 仍需集合分離，保留原資料及 Z2/X2；C5 與 PAW-M 為已曝光壓力案例，不在此求值。尚待複核/決定，舊契約義務與 E0 不變；EXP-0275。
+
+## #137 部分相對定向修約生效及合併收尾（2026-12-22；只追加）
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | rebase main SHA | 共通 tree |
+| --- | --- | --- | --- | --- |
+| 1 | 81e8720ee66e66fe035a4a090a5c7f6ccffc467b | f7d5a26ff086480be89ab5e21f2e7229151fde5f | ee97e0472fe36d000b6ffeb16ee6604604f2251d | d9ef2c84c7fca7e9b7a4affa60b5129722e0f779 |
+| 2 | c984b54855a822da637dd5999b7c17863f9d7b76 | 75d97f2b05b8b0279d2c44561613d5c18f5f897f | 8d8878d5f2d7547c09ca44681b77581026109448 | 5677336b38f75affecab4cbc7a81cad33a35d311 |
+
+操作者先授權公開 Draft，未授權生效或合併；同 head CI 完成後，操作者另明確回覆：「我正式批准部分相對定向修約 v0.1 生效，並授權解除 PR #137 Draft，以 Rebase 合併及完成後續歸檔。」GPT 重核基線 dfcc66aa84c4096ff1a4a024a92236fd53673de5、head 與 CI 未變，解除 Draft，指定 exact head rebase 合併（2026-12-22 23:10:27 Asia/Taipei）。新修約依 §5 只治理以後部分相對定向另版探索；#125/#127 與 #132–#136 歷史檔、舊結果皆保留。
+
+PR CI #397 run 50846161826／job 156930856202，exact head 75d97f2b05b8b0279d2c44561613d5c18f5f897f，first attempt success；integrity PASS，556 passed, 5 warnings，79.70s。合併後 Main CI #398 run 51091885339／job 157763786775，exact head 8d8878d5f2d7547c09ca44681b77581026109448，completed/success；integrity PASS，556 passed, 5 warnings，94.02s（本輪 GitHub API 及 job logs 確認，完整 pytest 非本地執行）。
+
+四份預審檔 SHA-256：partial_orientation_01_ledgers.patch 03cd7ea689bd913162bead16d5d13fc9256be9924e5402efb3a349cc10456aca；partial_orientation_02_amendment.patch 40c29c4f4717cff495bb274631392b467c0cd981488b779612b6d6bb75246f48；partial_orientation_review.patch e782d537040a2ecc26dda92612eca744dab09090dae250eeb325eb34c91cbaf0；kq_quantum_process_partial_orientation_amendment_v0_1.md d476d6326ea613c2d46a859a98575509ebcedc8e15a91638866496c21e3621aa。 前輪 GPT 於本地重放核四檔 TAB／CR 均 0、分步與完整 diff 及獨立草案一致，git diff --check exit 0、verify_integrity.py PASS；逐檔公開 diff 3＋6 一致，逐步 tree 與 parent 已核，不宣稱遠端 git range-diff。合併後查詢既有 11 條及新增 codex/qproc-partial-orientation-amendment 共 12 條 codex/qproc-* 遠端分支仍存在；未刪除：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-partial-orientation-amendment、codex/qproc-public-inputs、codex/qproc-symmetry-obstruction。
+
+P.1 非空、反轉封閉及同變的完整容許集；P.2 保留完整 A 並逐對報相對方向與分塊。合法未決不等於方向證據，有限規格履約不等於產生非平凡相對分塊；m=2 時 P-PARTIAL 自然為空。#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）仍分域並列，#136 PAW-M 結構障礙保留；EXTERNAL-REPLICATION-PENDING。未構造 CHI-03、資料族、門檻或正式求值，未放寬其他不變性或入口；E0 ACTIVE-PAPER-ONLY。 Gemini 原句 EXP-0276 及 GPT EXP-0277；本次收尾只追加三帳、同步 README／STATUS 及修約狀態行，不改 §1–5 已複核條文。

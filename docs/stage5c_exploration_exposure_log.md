@@ -3712,3 +3712,28 @@ Step 2/3 未同步追加啟動界線、開發日誌及 README/STATUS，本輪收
 **EXP-0275：GPT 本人；方向 2 修約草案**
 
 先行三帳本地 commit 81e8720ee66e66fe035a4a090a5c7f6ccffc467b 後，依 #125/#127、#136 已複核證明與操作者方向 2，撰寫 [部分相對定向修約草案](foundations/kq_quantum_process_partial_orientation_amendment_v0_1.md)，更新 README／STATUS 主進度並追加三帳。提出 P.1 容許集、P.2 相對關係摘要、區分全未決／部分限制／唯一及有限履約標記與保留義務；不稱物理時間或方向已湧現，未製作 CHI-03 或正式新資料、候選門檻、方向結果。先行公開 blob 嘗試被權限審查拒絕，因方向決定不等於此輪全部帳本及草案公開提交的明示授權；停止遠端寫入，僅本地工作，將另請操作者確認公開提交。非盲推，未執行科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻；E0 ACTIVE-PAPER-ONLY。下一 EXP-ID 0276。
+
+## 120. #137 部分相對定向修約批准生效與收束（2026-12-22；只追加）
+
+**EXP-0276：操作者轉交的 Gemini 本人申報原句（#137 本地預審）**
+
+> Gemini（#136 收束帳本與方向 2 部分相對定向修約草案 v0.1 本地預審實質複核）：審閱操作者上傳的四份本地檔案——完整 patch（`partial_orientation_review.patch`）、兩份分步 patch（`partial_orientation_01_ledgers.patch`、`partial_orientation_02_amendment.patch`，郵件標頭為本地 SHA `81e8720e`、`c984b548`）及獨立修約草案（`kq_quantum_process_partial_orientation_amendment_v0_1.md`），並對照 #125 契約、#127 修約、#136 證明稿及本人先前出具之 EXP-0273 原句。核對四份檔案逐行正文完全一致，五個既有檔案之起始 blob 無縫銜接 #136 基線 `dfcc66aa`：Commit 1 嚴格僅追加三本帳（`+40/-0` 行），補齊 #136 三步本地／PR／main SHA 與共通 tree、四份 patch SHA-256、CI #395／Main CI #396、11 條遠端分支及非阻擋備註，並將操作者選擇方向 2 與具體條文獲批明確切割；EXP-0273 已標明「操作者轉交」，全部中文措辭、數值與作用域與本人 #136 原句一致（僅含 5 處轉貼 LaTeX 跳脫符號且已於 EXP-0274 註明）；Commit 2 新增修約草案、追加三帳（EXP-0275 如實記遠端寫入暫停）並單行更新 README／STATUS 標示修約待複核，未改動 #125／#127 或 #132–#136 歷史檔，無多餘檔尾空行，維持 E0 `ACTIVE-PAPER-ONLY`。逐節實質複核修約草案：確認 §1 作用域（$m\ge 1$、允許平行邊、不縮域排除 `PAW-M`）與無物理時間聲明清楚；確認 §2 (P.1) 與分類表（$\vert{}X\vert{}=2^{m-1}$、新增 `P-TRIVIAL-ONE-EDGE` 處理 $m=1$）數學正確（附註 $m=2$ 時 `P-PARTIAL` 自然為空）；紙上驗算 §3 (P.2) 相對方向摘要 $L\_{ef}(S)$ 具全局反轉不變性與座標參考獨立性，單元素關係具等價分塊性質且單一大分塊等價於 $\vert{}A\vert{}=1$，並確認高階約束可使 `P-PARTIAL` 無非平凡二邊分塊故保留完整 $A$ 完全必要；另核對 `PAW-M` 在 $g=(uv)$ 下雖無法 `P-UNIQUE` 但存在合法同變之 `P-PARTIAL`（含三邊鎖定分塊可能），確認 §4 壓力例條文非空談；確認 §4 四對 A／B 以同底圖圖／端口同構比較完整集合 $A_A,A_B$ 數學良定義、擋住全未決退化且保留 Z2／X2 與不重標舊結果；確認 §5 精確替換表與停止線清楚。另附兩項非阻擋提醒：(1) 現行 `P-FINITE-CATALOG-COMPLIANT` 在邏輯上仍容許半未決或無非平凡 P.2 分塊之規則通過，未來須將規格履約與實質相對分塊分層判讀；(2) 目前草案與 README／STATUS 標示「尚未生效、待決定」，若操作者後續批准合併生效，應規劃相應生效紀錄與狀態同步。判本次本地兩步正文實質複核無阻擋項（本地正文預審 GO），建議操作者授權推送建立 Draft PR；惟目前尚無公開 PR exact head、patch SHA-256 與同 head CI Success，須推送後核對同 tree、補齊 CI 與完整性驗證並經操作者明確批准後方可合併。本環境無本地執行與 GitHub API 權限，未獨立驗證 patch SHA-256、TAB／CR、tree、`git diff --check`、`verify_integrity.py`、pytest 或 CI。沒有起草 repo 檔案、新候選公式、門檻或資料族，沒有執行科學數值或符號程式，沒有使用 RNG、撒點或 producer，沒有讀 raw／sealed 資料或外部文獻，沒有 push 或合併。
+
+**EXP-0277：GPT 本人；#137 公開技術核對、合併、生效及收尾**
+
+操作者轉交 EXP-0276；保持原中文及轉貼 LaTeX 跳脫（含 \\_、\\vert{}），不冒稱 Gemini 獨立驗證公開技術或外部重現。兩項非阻擋提醒均保留：有限規格履約有半未決／無非平凡 P.2 分塊之低門檻效應，及批准後生效狀態須同步。m=2 時 P-PARTIAL 空；PAW-M 的部分集可能性是已曝光紙上討論，不稱盲推或新候選成果。
+
+操作者先授權公開 Draft，未授權生效或合併；同 head CI 完成後，操作者另明確回覆：「我正式批准部分相對定向修約 v0.1 生效，並授權解除 PR #137 Draft，以 Rebase 合併及完成後續歸檔。」GPT 重核基線 dfcc66aa84c4096ff1a4a024a92236fd53673de5、head 與 CI 未變，解除 Draft，指定 exact head rebase 合併（2026-12-22 23:10:27 Asia/Taipei）。新修約依 §5 只治理以後部分相對定向另版探索；#125/#127 與 #132–#136 歷史檔、舊結果皆保留。
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | rebase main SHA | 共通 tree |
+| --- | --- | --- | --- | --- |
+| 1 | 81e8720ee66e66fe035a4a090a5c7f6ccffc467b | f7d5a26ff086480be89ab5e21f2e7229151fde5f | ee97e0472fe36d000b6ffeb16ee6604604f2251d | d9ef2c84c7fca7e9b7a4affa60b5129722e0f779 |
+| 2 | c984b54855a822da637dd5999b7c17863f9d7b76 | 75d97f2b05b8b0279d2c44561613d5c18f5f897f | 8d8878d5f2d7547c09ca44681b77581026109448 | 5677336b38f75affecab4cbc7a81cad33a35d311 |
+
+前輪 GPT 本地重放兩步 commit 821d16a389d469b43bdd9bb7ca4cbd113fb0ae6a／156047ba83a1ec565b69cc6dce2b215cf55e8731（郵件標頭為原本地預審 SHA），兩步 tree 同公開 PR；公開兩步 parent 及 3＋6 個逐檔 diff 正文完全一致；合併後向 GitHub API 核兩步 parent 及 tree 均同。非遠端 git range-diff，不宣稱取得其等號。四份預審檔 SHA-256：partial_orientation_01_ledgers.patch 03cd7ea689bd913162bead16d5d13fc9256be9924e5402efb3a349cc10456aca；partial_orientation_02_amendment.patch 40c29c4f4717cff495bb274631392b467c0cd981488b779612b6d6bb75246f48；partial_orientation_review.patch e782d537040a2ecc26dda92612eca744dab09090dae250eeb325eb34c91cbaf0；kq_quantum_process_partial_orientation_amendment_v0_1.md d476d6326ea613c2d46a859a98575509ebcedc8e15a91638866496c21e3621aa。 前輪本地四檔 TAB／CR 都為 0、完整與分步 diff 一致及獨立草案逐字一致，git diff --check exit 0、verify_integrity.py PASS。
+
+PR CI #397 run 50846161826／job 156930856202，exact head 75d97f2b05b8b0279d2c44561613d5c18f5f897f，first attempt success；integrity PASS，556 passed, 5 warnings，79.70s。合併後 Main CI #398 run 51091885339／job 157763786775，exact head 8d8878d5f2d7547c09ca44681b77581026109448，completed/success；integrity PASS，556 passed, 5 warnings，94.02s（本輪 GitHub API 及 job logs 確認，完整 pytest 非本地執行）。
+
+合併後查詢既有 11 條及新增 codex/qproc-partial-orientation-amendment 共 12 條 codex/qproc-* 遠端分支仍存在；未刪除：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-partial-orientation-amendment、codex/qproc-public-inputs、codex/qproc-symmetry-obstruction。
+
+P.1 非空、反轉封閉及同變的完整容許集；P.2 保留完整 A 並逐對報相對方向與分塊。合法未決不等於方向證據，有限規格履約不等於產生非平凡相對分塊；m=2 時 P-PARTIAL 自然為空。#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）仍分域並列，#136 PAW-M 結構障礙保留；EXTERNAL-REPLICATION-PENDING。未構造 CHI-03、資料族、門檻或正式求值，未放寬其他不變性或入口；E0 ACTIVE-PAPER-ONLY。 本輪只作技術元資料核對、讀六個指定公開 Markdown 檔、帳本與狀態歸檔；未執行科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed，未讀外部文獻；非盲推。未擴張操作者授權為未來新候選或科學執行。下一 EXP-ID 0278。
