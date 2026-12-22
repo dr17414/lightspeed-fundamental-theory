@@ -1626,3 +1626,16 @@ GPT 於前輪提出暫緩 CHI-03，區分候選公式、輸入資訊利用與契
 ## 部分相對定向提案交付界線（2026-12-21；只追加）
 
 先行三帳本地 81e8720e 後另交 [修約草案](foundations/kq_quantum_process_partial_orientation_amendment_v0_1.md) 與 README／STATUS 主進度補記。提案為 P.1 非空、全局反轉封閉、同變容許集，P.2 相對方向摘要及未決／部分／唯一區分，保留完整集合、四對資料依賴與固定負控制；未生效，未提出 CHI-03／求值。EXP-0275；E0 ACTIVE-PAPER-ONLY。
+
+## #137 部分相對定向修約 v0.1 正式生效（2026-12-22；只追加）
+
+操作者先授權公開 Draft，未授權生效或合併；同 head CI 完成後，操作者另明確回覆：「我正式批准部分相對定向修約 v0.1 生效，並授權解除 PR #137 Draft，以 Rebase 合併及完成後續歸檔。」GPT 重核基線 dfcc66aa84c4096ff1a4a024a92236fd53673de5、head 與 CI 未變，解除 Draft，指定 exact head rebase 合併（2026-12-22 23:10:27 Asia/Taipei）。新修約依 §5 只治理以後部分相對定向另版探索；#125/#127 與 #132–#136 歷史檔、舊結果皆保留。
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | rebase main SHA | 共通 tree |
+| --- | --- | --- | --- | --- |
+| 1 | 81e8720ee66e66fe035a4a090a5c7f6ccffc467b | f7d5a26ff086480be89ab5e21f2e7229151fde5f | ee97e0472fe36d000b6ffeb16ee6604604f2251d | d9ef2c84c7fca7e9b7a4affa60b5129722e0f779 |
+| 2 | c984b54855a822da637dd5999b7c17863f9d7b76 | 75d97f2b05b8b0279d2c44561613d5c18f5f897f | 8d8878d5f2d7547c09ca44681b77581026109448 | 5677336b38f75affecab4cbc7a81cad33a35d311 |
+
+PR CI #397 run 50846161826／job 156930856202，exact head 75d97f2b05b8b0279d2c44561613d5c18f5f897f，first attempt success；integrity PASS，556 passed, 5 warnings，79.70s。合併後 Main CI #398 run 51091885339／job 157763786775，exact head 8d8878d5f2d7547c09ca44681b77581026109448，completed/success；integrity PASS，556 passed, 5 warnings，94.02s（本輪 GitHub API 及 job logs 確認，完整 pytest 非本地執行）。 Gemini 本地預審 GO 及限制見 EXP-0276，公開同 tree／diff、四份檔雜湊、批准與分支見 EXP-0277。
+
+P.1 非空、反轉封閉及同變的完整容許集；P.2 保留完整 A 並逐對報相對方向與分塊。合法未決不等於方向證據，有限規格履約不等於產生非平凡相對分塊；m=2 時 P-PARTIAL 自然為空。#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）仍分域並列，#136 PAW-M 結構障礙保留；EXTERNAL-REPLICATION-PENDING。未構造 CHI-03、資料族、門檻或正式求值，未放寬其他不變性或入口；E0 ACTIVE-PAPER-ONLY。
