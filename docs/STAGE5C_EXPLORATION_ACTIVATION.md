@@ -1639,3 +1639,9 @@ GPT 於前輪提出暫緩 CHI-03，區分候選公式、輸入資訊利用與契
 PR CI #397 run 50846161826／job 156930856202，exact head 75d97f2b05b8b0279d2c44561613d5c18f5f897f，first attempt success；integrity PASS，556 passed, 5 warnings，79.70s。合併後 Main CI #398 run 51091885339／job 157763786775，exact head 8d8878d5f2d7547c09ca44681b77581026109448，completed/success；integrity PASS，556 passed, 5 warnings，94.02s（本輪 GitHub API 及 job logs 確認，完整 pytest 非本地執行）。 Gemini 本地預審 GO 及限制見 EXP-0276，公開同 tree／diff、四份檔雜湊、批准與分支見 EXP-0277。
 
 P.1 非空、反轉封閉及同變的完整容許集；P.2 保留完整 A 並逐對報相對方向與分塊。合法未決不等於方向證據，有限規格履約不等於產生非平凡相對分塊；m=2 時 P-PARTIAL 自然為空。#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）仍分域並列，#136 PAW-M 結構障礙保留；EXTERNAL-REPLICATION-PENDING。未構造 CHI-03、資料族、門檻或正式求值，未放寬其他不變性或入口；E0 ACTIVE-PAPER-ONLY。
+
+## #138 生效歸檔收束與 P.2 下一輪前置接觸（2026-12-22；只追加）
+
+PR #138 公開 exact head 682f3ef6cf67c2cbb7f7e838854f8915dd291d48 → rebase main 0ff3daf151d9ebf7020cff2b4a3fe02b7d87a121；共通 tree f023b4fa5a01d36d9f9e192c259514a82d3095d2。parent 8d8878d5f2d7547c09ca44681b77581026109448（#137 main）。2026-12-22 23:39:37 Asia/Taipei 合併。 Gemini 文本 GO 原句 EXP-0278，技術核對、兩次主線 CI 與分支記錄 EXP-0279。PR CI #399 Success；Main CI #400 首次既有程序競態失敗、同 head 重跑 Success；未改 commit。
+
+GPT 前輪提出依生效修約先登記相對方向資訊形成，三層分開：完整翻轉類排除、非平凡 P.2 相對確定分塊、唯一全局翻轉類。操作者轉交 Gemini 文本 GO 與下一步研究建議（EXP-0278），新增待檢查問題：完整資料自同構群下何種邊對可能同屬鎖定分塊、何種必然未決；不推演判準。接觸已曝光，非盲推，亦不等同操作者批准新候選或新增科學執行權限。 本步只追加三帳，下一獨立 commit 才登記前提與理由；正式推演、輸入與候選均尚未啟動。E0 ACTIVE-PAPER-ONLY；#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）維持原作用域，#136 PAW-M 限定障礙保留；EXTERNAL-REPLICATION-PENDING。修約 v0.1 已生效，不回寫 #125/#127、#132–#138 固定正文／結果，不製作 CHI-03、正式新資料、門檻或科學求值。
