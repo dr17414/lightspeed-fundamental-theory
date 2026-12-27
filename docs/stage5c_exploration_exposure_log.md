@@ -3782,3 +3782,7 @@ GPT 前輪提出依生效修約先登記相對方向資訊形成，三層分開�
 PR CI #401 Run 51255654778／Job 158325317557，exact head 85608f6d，first attempt Success，integrity PASS、556 passed, 5 warnings in 104.51s；Main CI #402 Run 51283282100／Job 158415928843，exact head b59a3672，first attempt Success，integrity PASS、556 passed, 5 warnings in 158.56s。前輪核 GitHub API／logs，未在本地跑完整 repo integrity／pytest，無重跑。14 條分支完整名見同一步開發日誌（新增 codex/qproc-relative-orientation-information-rationale）；本輪再查仍列 14 條，未刪除。
 
 本輪重新取得 #139 main 六個相關 Markdown 檔並驗 Git blob，局部本地基線，不冒稱完整重建；只交三帳前綴追加，補 #139 Step 2 交付，README／STATUS 不動。操作者轉交 Gemini 本輪不預推導之獨立分工，GPT 依 #139 §3–4 先完成此帳再開紙上分析；已曝光 EXP-0270、0276、0278 仍保留，非盲推。維持 E0 ACTIVE-PAPER-ONLY、EXTERNAL-REPLICATION-PENDING 及各舊結果作用域；未提出 CHI-03、候選、資料族或門檻，未執行科學數值／符號程式、RNG、撒點、producer，未讀 formal/raw/sealed/seed 或外部文獻；未 push 或合併。下一 EXP-ID 0284。
+
+**EXP-0284：GPT 本人；P.2 對稱上限獨立紙上分析交付**
+
+在先行三帳本地 520528a7c9c1f4cb75b711940952bb054759ce9b 提交後，依 #139 §§3–4 新增 kq_quantum_process_p2_symmetry_upper_bound_paper_v0_1.md，另只追加本接觸帳。紙上推導帶符號群作用式 (1)–(2) 及 U.1 共同閉包判準（必要性、充分性、同一完整乘積見證）；U.2 單對可行／必未決及指定符號，U.3 群不變分割與塊穩定子同態充要條件，與 S.1／S.2 對照。核非空邊、單邊、兩邊與端口識別平行邊，既有 C5-H／C5-M 及 PAW-M；於 PAW-M 用兩個完整相容集見證各自可行、不可共同鎖定及互不可比極大分割，保留已知 EXP-0276 曝光之三邊塊及必未決觀察，不稱盲推。上述是單筆結構可行性，不是自然選取規則、候選結果或新驗收門檻。未回改固定前提、契約、舊文件及結果；README／STATUS、啟動界線與開發日誌的本步交付同步留待合併後收尾。E0 ACTIVE-PAPER-ONLY、EXTERNAL-REPLICATION-PENDING。沒有 CHI-03、新資料族、門檻、科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻；未 push 或合併，僅技術 Git／文本核對。下一 EXP-ID 0285。
