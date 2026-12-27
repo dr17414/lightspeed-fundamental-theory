@@ -1645,3 +1645,11 @@ P.1 非空、反轉封閉及同變的完整容許集；P.2 保留完整 A 並逐
 PR #138 公開 exact head 682f3ef6cf67c2cbb7f7e838854f8915dd291d48 → rebase main 0ff3daf151d9ebf7020cff2b4a3fe02b7d87a121；共通 tree f023b4fa5a01d36d9f9e192c259514a82d3095d2。parent 8d8878d5f2d7547c09ca44681b77581026109448（#137 main）。2026-12-22 23:39:37 Asia/Taipei 合併。 Gemini 文本 GO 原句 EXP-0278，技術核對、兩次主線 CI 與分支記錄 EXP-0279。PR CI #399 Success；Main CI #400 首次既有程序競態失敗、同 head 重跑 Success；未改 commit。
 
 GPT 前輪提出依生效修約先登記相對方向資訊形成，三層分開：完整翻轉類排除、非平凡 P.2 相對確定分塊、唯一全局翻轉類。操作者轉交 Gemini 文本 GO 與下一步研究建議（EXP-0278），新增待檢查問題：完整資料自同構群下何種邊對可能同屬鎖定分塊、何種必然未決；不推演判準。接觸已曝光，非盲推，亦不等同操作者批准新候選或新增科學執行權限。 本步只追加三帳，下一獨立 commit 才登記前提與理由；正式推演、輸入與候選均尚未啟動。E0 ACTIVE-PAPER-ONLY；#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）維持原作用域，#136 PAW-M 限定障礙保留；EXTERNAL-REPLICATION-PENDING。修約 v0.1 已生效，不回寫 #125/#127、#132–#138 固定正文／結果，不製作 CHI-03、正式新資料、門檻或科學求值。
+
+## #139 前提登記收束與 P.2 紙上分析先行界線（2026-12-25；只追加）
+
+PR #139 於 2026-12-23 16:09:17 Asia/Taipei 以 Rebase 合併，main b59a367210a9e922a06d02176699a70a75e64b1e／tree f910e21c4a4fc7d500fab87fc2d7a4c9c564e017。PR CI #401（51255654778／158325317557）與 Main CI #402（51283282100／158415928843）皆首次 Success，integrity PASS、556 passed、5 warnings。兩步身分、四份檔雜湊、14 條遠端分支與局部重建驗證邊界詳開發日誌及 EXP-0283。
+
+補記 #139 第二步交付 [相對方向資訊形成與 P.2 對稱上限前提登記 v0.1](foundations/kq_quantum_process_relative_orientation_information_rationale_v0_1.md)（本地 b6c5ce18、公開 85608f6d、main b59a3672，共通 tree 如上）；前提已固定，定向排除／非平凡相對分塊／唯一翻轉類分開，不新增驗收門檻。Gemini 預審原句 EXP-0281、本輪確認及分工原句 EXP-0282。操作者轉交的本輪確認不含預做判準或分塊推演；GPT 將先行三帳提交後才獨立紙上分析，既有 EXP-0270、0276、0278 接觸仍須揭露，非盲推。
+
+本步只追加三帳，不動 README／STATUS、前提稿及任何固定研究正文。第二步限定已生效 #137 修約及 #139 前提登記之 P.2 單對、共同相容、分塊上限與診斷的紙上證明及既有見證；不推出 CHI-03、新資料族、門檻或新契約，不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻，不推送遠端。E0 ACTIVE-PAPER-ONLY；#133 九筆有限 PASS、#134 C5-H／C5-M 目錄外 RULE-FAIL（5／3 對）、#136 PAW-M 限定障礙仍各依原作用域，EXTERNAL-REPLICATION-PENDING。

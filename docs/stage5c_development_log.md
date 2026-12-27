@@ -1874,3 +1874,22 @@ PR CI #399 run 51093171671／job 157768271206，first attempt success，integrit
 複核檔 partial_orientation_postmerge_review.patch SHA-256 243da9d4e34265cbd3c512c8205d03c0346bb0100fddf8b4f9c1585d50e076fc；郵件標頭 4fab8e7d0b9ccfa60f3fe41f8a2a2c64c2184753（六個相關 Markdown 檔本地重建，From: GPT <gpt@example.invalid>，非完整 repo commit）；本輪再次驗 SHA-256、UTF-8、TAB／CR 0 與本地 diff --check exit 0，前輪公開六檔 diff 及 blob 一致、240 leaf entries 中只有六檔變更。非遠端 git range-diff，不稱本地完整 integrity 或 pytest；完整 repo 由同 head CI 驗證。 分支 codex/qproc-partial-orientation-postmerge-ledger 保留；本輪合併後確認既有 13 條 codex/qproc-* 遠端分支未刪（EXP-0279）。
 
 GPT 前輪提出依生效修約先登記相對方向資訊形成，三層分開：完整翻轉類排除、非平凡 P.2 相對確定分塊、唯一全局翻轉類。操作者轉交 Gemini 文本 GO 與下一步研究建議（EXP-0278），新增待檢查問題：完整資料自同構群下何種邊對可能同屬鎖定分塊、何種必然未決；不推演判準。接觸已曝光，非盲推，亦不等同操作者批准新候選或新增科學執行權限。 下一輪先另立前提理由稿而非直接構造新公式。E0 ACTIVE-PAPER-ONLY；#133 九筆有限 E-FINITE-ALL-PASS 與 #134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）維持原作用域，#136 PAW-M 限定障礙保留；EXTERNAL-REPLICATION-PENDING。修約 v0.1 已生效，不回寫 #125/#127、#132–#138 固定正文／結果，不製作 CHI-03、正式新資料、門檻或科學求值。
+
+## #139 相對方向資訊形成前提登記收束與獨立紙上分析分工（2026-12-25；只追加）
+
+操作者先授權推送兩步本地預審 commit 並建立 Draft、不直接合併；公開同 head CI 與 tree／diff 核對後另答「我同意授權」，GPT 指定 exact head 解除 Draft、Rebase 合併。#139 於 2026-12-23 16:09:17 Asia/Taipei 合併，基線 parent 0ff3daf151d9ebf7020cff2b4a3fe02b7d87a121。兩步三層 SHA 與共通完整 repo tree：
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | rebase main SHA | 共通 tree |
+| --- | --- | --- | --- | --- |
+| 1 | 54b58a30b5d4bb56dfaa299199bd548c0f093e9c | b2f863300172d0fb45c48f251603541c5d2f26e4 | 7e4f536be33dfd0669fd8d156aa26561bbaf151a | d56ee04f5f3aec507db82b5c1fed37a9866729ae |
+| 2 | b6c5ce1838ffbc34e2fa135bf17cd20a95fbf0d9 | 85608f6d27652fc8b655aff7e5cebb0b8f9a8561 | b59a367210a9e922a06d02176699a70a75e64b1e | f910e21c4a4fc7d500fab87fc2d7a4c9c564e017 |
+
+四份預審檔 SHA-256：relative_orientation_01_ledgers.patch 9f267ffa1367f763e1893bf4243ddcc8059d64424c4982599d378b3473c5601d；relative_orientation_02_rationale.patch a962a83039229dc1157b547733699bf39998d64d04b68f0288dbdc9f4873e9b0；relative_orientation_review.patch 2a6acf261071bbafafac0a45222cc9dc643ac197ebde438f85f229298e5efb41；kq_quantum_process_relative_orientation_information_rationale_v0_1.md 135e6d3e7dd34651f25e31740e027f3132ecaad3e57d34211c932959c5f9d1b1。
+
+前輪 GPT 從 Library 回收四檔，核 TAB／CR 皆 0、完整及分步 diff 與獨立稿一致、git diff --check exit 0。六檔局部基線分別重放完整與分步 patch；重放 SHA db2619901e2f9a73f5f7dda0aad99d45a369c90e、0512640340e3685179f456f5b5e70eb41778e38c，非原本地 SHA。以公開完整 tree 元資料與新 blob 重算預期 tree，與公開兩步及 rebase main 逐步共通；逐一核 5 個分步 diff、parent 及所有 leaf entries（240→240→241；首步 3 檔、後步 2 檔）。非完整 repo 本地 checkout、非遠端 git range-diff；未在本地跑完整 repo integrity／pytest。
+
+PR CI #401 Run 51255654778／Job 158325317557，exact head 85608f6d27652fc8b655aff7e5cebb0b8f9a8561，first attempt Success，integrity PASS、556 passed, 5 warnings in 104.51s。Main CI #402 Run 51283282100／Job 158415928843，exact head b59a367210a9e922a06d02176699a70a75e64b1e，first attempt Success，integrity PASS（no control bytes, valid UTF-8, all .py parse）、556 passed, 5 warnings in 158.56s；完整 repo 結果來自前輪 GPT 核 GitHub Actions API／logs。兩次皆未重跑。
+
+合併後 14 條 codex/qproc-* 遠端分支均保留，2026-12-25 再查分支搜尋仍列：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-partial-orientation-amendment、codex/qproc-partial-orientation-postmerge-ledger、codex/qproc-public-inputs、codex/qproc-relative-orientation-information-rationale（新增第 14 條）、codex/qproc-symmetry-obstruction；未刪除。
+
+補記 #139 Step 2 [前提登記稿 v0.1](foundations/kq_quantum_process_relative_orientation_information_rationale_v0_1.md) 已合併固定（EXP-0280），維持三層證據、不改契約、不設候選與門檻。Gemini 本地預審 EXP-0281、本輪確認與獨立複核分工 EXP-0282；非阻擋備註：第二步只追加接觸帳，本步補啟動界線與開發交付，README／STATUS 本步不動。本輪前置接觸不含新判準，先提交三帳才獨立推導；此前 EXP-0270、0276、0278 已曝光觀察不抹去，不稱盲推。E0 ACTIVE-PAPER-ONLY；不改舊文、舊結果、#137 修約及 #139 固定前提；不作 CHI-03、新資料族、門檻或科學數值／符號執行，不讀 formal/raw/sealed/seed 或外部文獻，不 push／合併。
