@@ -1653,3 +1653,11 @@ PR #139 於 2026-12-23 16:09:17 Asia/Taipei 以 Rebase 合併，main b59a367210a
 補記 #139 第二步交付 [相對方向資訊形成與 P.2 對稱上限前提登記 v0.1](foundations/kq_quantum_process_relative_orientation_information_rationale_v0_1.md)（本地 b6c5ce18、公開 85608f6d、main b59a3672，共通 tree 如上）；前提已固定，定向排除／非平凡相對分塊／唯一翻轉類分開，不新增驗收門檻。Gemini 預審原句 EXP-0281、本輪確認及分工原句 EXP-0282。操作者轉交的本輪確認不含預做判準或分塊推演；GPT 將先行三帳提交後才獨立紙上分析，既有 EXP-0270、0276、0278 接觸仍須揭露，非盲推。
 
 本步只追加三帳，不動 README／STATUS、前提稿及任何固定研究正文。第二步限定已生效 #137 修約及 #139 前提登記之 P.2 單對、共同相容、分塊上限與診斷的紙上證明及既有見證；不推出 CHI-03、新資料族、門檻或新契約，不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻，不推送遠端。E0 ACTIVE-PAPER-ONLY；#133 九筆有限 PASS、#134 C5-H／C5-M 目錄外 RULE-FAIL（5／3 對）、#136 PAW-M 限定障礙仍各依原作用域，EXTERNAL-REPLICATION-PENDING。
+
+## #140 P.2 對稱上限收束及下一版候選設計前提界線（2026-12-28；只追加）
+
+[#139 相對方向資訊前提登記](foundations/kq_quantum_process_relative_orientation_information_rationale_v0_1.md) 已固定；[#140 P.2 對稱上限紙上分析 v0.1](foundations/kq_quantum_process_p2_symmetry_upper_bound_paper_v0_1.md) 經 EXP-0285 Gemini 實質數學與文本預審 GO、公開兩步 diff／完整 tree 一致、PR CI #403（Run 52147780754／Job 161251382304，首次 Success）與操作者另行合併授權後 rebase 合併。2026-12-28 11:02:16 Asia/Taipei，main c4f60cfc6143e430671925d5cf36e6c393eb0137／tree b97c08de9caca002ad685688c296850fc018e07d；Main CI #404（Run 52213829288／Job 161463691203，首次 Success）。兩次 integrity PASS，556 passed、5 warnings；三層 SHA、兩個共通 tree、四檔 SHA-256、十五條保留分支及限制詳開發日誌與 EXP-0287。
+
+補 #140 Step 2 交付（EXP-0284）：U.1 帶符號群軌道閉包共同實現、U.2 單邊對可鎖定／必未決、U.3 精確分割及塊穩定子同態充要判準；PAW-M 有互不可比極大可行分割且無最大元，不能合併所有各自可鎖定關係。限定單筆群相容性，不是自然選擇法或跨資料同變候選。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 正式生效修約、#139 已固定前提與 #140 充要判準並列，皆不構成全路線 no-go 或物理箭頭；EXTERNAL-REPLICATION-PENDING。
+
+操作者本輪「後續就照你的建議。」轉交 Gemini 合併確認及下一階段分工（EXP-0286），同意先收尾再起草相對方向資訊候選設計前提，不等於批准新候選或科學執行。第一個本地 commit 限三帳檔尾追加及 README／STATUS 目前進度同步；第二個獨立 commit 才交前提稿與接觸記錄。兩步先本地送審，公開推送另待操作者確認；不回寫 #125／#127／#132–#140 固定稿及歷史結果。E0 ACTIVE-PAPER-ONLY；不提出 CHI-03、公式、資料族、新門檻或求值；不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。

@@ -1893,3 +1893,24 @@ PR CI #401 Run 51255654778／Job 158325317557，exact head 85608f6d27652fc8b655a
 合併後 14 條 codex/qproc-* 遠端分支均保留，2026-12-25 再查分支搜尋仍列：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-partial-orientation-amendment、codex/qproc-partial-orientation-postmerge-ledger、codex/qproc-public-inputs、codex/qproc-relative-orientation-information-rationale（新增第 14 條）、codex/qproc-symmetry-obstruction；未刪除。
 
 補記 #139 Step 2 [前提登記稿 v0.1](foundations/kq_quantum_process_relative_orientation_information_rationale_v0_1.md) 已合併固定（EXP-0280），維持三層證據、不改契約、不設候選與門檻。Gemini 本地預審 EXP-0281、本輪確認與獨立複核分工 EXP-0282；非阻擋備註：第二步只追加接觸帳，本步補啟動界線與開發交付，README／STATUS 本步不動。本輪前置接觸不含新判準，先提交三帳才獨立推導；此前 EXP-0270、0276、0278 已曝光觀察不抹去，不稱盲推。E0 ACTIVE-PAPER-ONLY；不改舊文、舊結果、#137 修約及 #139 固定前提；不作 CHI-03、新資料族、門檻或科學數值／符號執行，不讀 formal/raw/sealed/seed 或外部文獻，不 push／合併。
+
+## #140 P.2 對稱上限收束及候選設計前提分工（2026-12-28；只追加）
+
+操作者先答「我授權你執行。」授權原樣公開兩步並建立 Draft（非合併），其後 PR CI #403 Success、公開 diff／完整 tree 核對及 Gemini GO 後另答「我同意授權」，GPT 重核 exact head、main 基線及 CI，解除 Draft 並指定 exact head Rebase 合併（2026-12-28 11:02:16 Asia/Taipei）。#140 parent b59a367210a9e922a06d02176699a70a75e64b1e。三層 SHA／完整 repo 共通 tree 如下：
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | Rebase main SHA | 共通完整 repo tree |
+| --- | --- | --- | --- | --- |
+| 1 | 520528a7c9c1f4cb75b711940952bb054759ce9b | e7a1e7d5b38ea28c947cde33f4a0bc59cbbc60f2 | 6d12ba5b54ea9b9d6b87e262838945aabf604123 | 17918193206085e5a66c396c7eb88e20c12b0142 |
+| 2 | c22d327759030bef856138006c65d6acc9100037 | 291acbfa1d65d80892105b2c0cb9f71c80138c43 | c4f60cfc6143e430671925d5cf36e6c393eb0137 | b97c08de9caca002ad685688c296850fc018e07d |
+
+四份預審檔 SHA-256：p2_symmetry_01_ledgers.patch 3aa8ed44fc0fb50266fe0a50183f03bbf975e712e8555369ba48d085616194ea；p2_symmetry_02_paper.patch 0efa1a805bb1f3eba06f25f2254400c380cd932b8b4b92c157e80bf3d338fa45；p2_symmetry_review.patch c24d641f07c69ec47918745087b69d30bd72f53d262a7467ba5eb2ab9f956b94；kq_quantum_process_p2_symmetry_upper_bound_paper_v0_1.md 414c7b5d4373bd99bdce2ba9cfa512fb86ada3fb240fcfb8d26b585f890f0fe4。
+
+前輪 GPT 從 Library 重新取得四檔驗 SHA-256、UTF-8、TAB／CR 0、完整與分步 diff 一致、獨立稿逐位元組相同及 git diff --check exit 0，六檔局部 Git 重放 SHA 9f2de4a77398e55107220ef386bb11fbd67c7289、46cc4781fa8b7ab27b4e783a2ef3e49f8acb8d40，局部 trees 13d3c38698987560033ac0c31e5768b2a0da7eb1、72665882f25a0c171a9f05b2ba41d54def402d9e 同預審局部 tree；基礎完整 tree 由公開 Git 元資料重算，兩步完整 tree 預期值、公開值及 rebase 值一致。公開逐檔 diff 3＋2、parent 鏈及全部 leaf entries（241→241→242）一致；非完整本地 checkout，未執行遠端 git range-diff。
+
+PR CI #403 Run 52147780754／Job 161251382304，exact head 291acbfa1d65d80892105b2c0cb9f71c80138c43，first attempt Success，integrity PASS、556 passed, 5 warnings in 92.12s。Main CI #404 Run 52213829288／Job 161463691203，exact head c4f60cfc6143e430671925d5cf36e6c393eb0137，first attempt Success，integrity PASS（no control bytes, valid UTF-8, all .py parse）、556 passed, 5 warnings in 117.29s。兩次皆未重跑，為 GitHub Actions 完整 repo 測試；前輪核 API／job logs，本輪重核 runs／jobs 成功及 exact head，非本地完整 integrity／pytest。
+
+合併後及本輪再查的 15 條 codex/qproc-* 遠端分支完整名稱（無刪除）：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-p2-symmetry-upper-bound（第 15 條新增）、codex/qproc-partial-orientation-amendment、codex/qproc-partial-orientation-postmerge-ledger、codex/qproc-public-inputs、codex/qproc-relative-orientation-information-rationale、codex/qproc-symmetry-obstruction。
+
+Gemini 預審原句 EXP-0285；合併確認與下一輪分工原句 EXP-0286。三項非阻擋備註：① #140 分析稿 §1 第 9 行「必要求得」宜為「所要求的」，原文及數學不改；② EXP-0283 提及 EXP-0281 兩處底線跳脫，第一處是 Gemini 原句引用 EXP-0278 時已有，只有第二處為本次轉貼新增；保留原申報與跳脫，不回寫；③ 本步補 #140 Step 2（EXP-0284）之啟動界線／開發日誌與 README／STATUS 進度。#140 [P.2 對稱上限稿](foundations/kq_quantum_process_p2_symmetry_upper_bound_paper_v0_1.md) 已固定 U.1–U.3、PAW-M 兩極大可行分塊無最大元，非候選。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 正式生效修約及 #139 固定前提均獨立並列；EXTERNAL-REPLICATION-PENDING，E0 ACTIVE-PAPER-ONLY。
+
+操作者本輪「後續就照你的建議。」同意先收尾再作候選設計前提登記；Gemini 明示本輪不預做候選、評分函數、門檻或鎖定機制，提出四項審查邊界。先收尾 commit：三帳只追加，README／STATUS 僅更新目前狀態；第二步另立前提稿及接觸條目。不是盲推，既有曝光不抹去；尚未授權新候選或科學程式，不執行數值／符號科學程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻，不 push／合併。
