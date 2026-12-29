@@ -1661,3 +1661,11 @@ PR #139 於 2026-12-23 16:09:17 Asia/Taipei 以 Rebase 合併，main b59a367210a
 補 #140 Step 2 交付（EXP-0284）：U.1 帶符號群軌道閉包共同實現、U.2 單邊對可鎖定／必未決、U.3 精確分割及塊穩定子同態充要判準；PAW-M 有互不可比極大可行分割且無最大元，不能合併所有各自可鎖定關係。限定單筆群相容性，不是自然選擇法或跨資料同變候選。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 正式生效修約、#139 已固定前提與 #140 充要判準並列，皆不構成全路線 no-go 或物理箭頭；EXTERNAL-REPLICATION-PENDING。
 
 操作者本輪「後續就照你的建議。」轉交 Gemini 合併確認及下一階段分工（EXP-0286），同意先收尾再起草相對方向資訊候選設計前提，不等於批准新候選或科學執行。第一個本地 commit 限三帳檔尾追加及 README／STATUS 目前進度同步；第二個獨立 commit 才交前提稿與接觸記錄。兩步先本地送審，公開推送另待操作者確認；不回寫 #125／#127／#132–#140 固定稿及歷史結果。E0 ACTIVE-PAPER-ONLY；不提出 CHI-03、公式、資料族、新門檻或求值；不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。
+
+## #141 候選設計前提收束及第一步公開輸入固定界線（2026-12-29；只追加）
+
+[#141 相對方向資訊候選設計前提登記 v0.1](foundations/kq_quantum_process_relative_orientation_candidate_design_premise_v0_1.md) 經 Gemini EXP-0289 實質方法論與文本預審 GO、公開兩步同 diff／完整 tree 與 PR CI #405（Run 52466401437／Job 162307345462，first attempt Success），Gemini 確認 GO 沿用 exact head、操作者另行合併授權後 Rebase 合併。2026-12-29 15:17:37 Asia/Taipei，main f67fa14fd0c9551075b70695f43918b96bd13d52／tree e47e2bead20a79632396f478f4b3a96fd2fd00df，Main CI #406（Run 52471504832／Job 162324041482，first attempt Success）；兩次 integrity PASS、556 passed、5 warnings。三層完整 SHA／共通 tree、四檔 SHA-256、16 條保留分支與驗證邊界詳開發日誌、EXP-0291。
+
+補記 #141 Step 2（EXP-0288）已固定：第一類待研究資訊僅原規一化完整無向 outcome 聯合分布與 incidence、端口配對、合法型別／維度，區分完整資料對稱與表示對稱；定向排除、非平凡相對分塊、P-UNIQUE 分層，尊重 U.1–U.3 與 PAW-M 非唯一極大分割，不設新門檻、不把數學定向等於物理時間。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 正式生效修約、#139 前提、#140 上限判準及 #141 設計前提並列；EXTERNAL-REPLICATION-PENDING。
+
+操作者本輪「同步授權進入候選輪第一步「公開輸入固定」」，先收尾再另獨立 commit 固定完整 9＋3＋2 筆輸入、原值、聯合分布、A／B 非等價及表示對稱診斷；只授權 #127 §4、#137 §§4–5 與 #141 §5 的第一步紙上工作。Gemini 確認原句 EXP-0290，本輪不預做候選設計。不可夾帶新候選、評分函數、門檻、鎖定機制或正式方向求值；候選固定、結果及任何科學程式另待決定。先本地送審，公開推送另待操作者確認。E0 ACTIVE-PAPER-ONLY，不變更舊研究正文、契約或 formal 權限，不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。
