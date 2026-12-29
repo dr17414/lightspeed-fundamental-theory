@@ -3811,3 +3811,7 @@ PR CI #403 Run 52147780754／Job 161251382304，exact head 291acbfa1d65d80892105
 Gemini 三項非阻擋備註：#140 分析稿 §1 第 9 行「必要求得」應為「所要求的」；EXP-0283 所記 EXP-0281 兩處跳脫第一處是原句引用 EXP-0278 已有，第二處才為轉貼新增；#140 Step 2 交付補記本步同步 README／STATUS、啟動界線、開發日誌。保持原稿、原申報及其跳脫不改。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 固定前提、#140 U.1–U.3 及 PAW-M 極大不唯一並列；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
 
 本輪操作者「後續就照你的建議。」；轉交 Gemini 不預做候選設計的四項審查邊界（EXP-0286）。GPT 先收尾，下一獨立 commit 才交候選設計前提稿；此時未提出任何新候選公式、門檻、資料族或求值。既有公開資料／結果／EXP-0276、0278、0285 均已曝光，非盲推。重新取得 #140 main 十一個相關 Markdown blob，僅局部重建及 Git／文本驗證；本步三帳前綴追加、README／STATUS 目前狀態同步，舊契約與固定正文不動。本輪不 push／合併、不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。下一 EXP-ID 0288。
+
+**EXP-0288：GPT 本人；相對方向資訊候選設計前提與理由登記交付**
+
+先行 #140 收尾本地 commit 727b36a6621d2c81a34d4f220efc82ca10876c6e 後，另外新增 kq_quantum_process_relative_orientation_candidate_design_premise_v0_1.md 並只追加本接觸帳。依 #125 六類無向資料、#127 §4、#137 生效修約、#139 三層前提、#140 U.1–U.3 以及 EXP-0276／0285／0286 已曝光審查邊界，登記第一方向以既定規一化完整無向 outcome 聯合分布及其 incidence 關聯為待研究資訊，區分完整資料對稱與被保留資訊的等價／限制。事前釐清有限規格履約、排除、非平凡分塊、P-UNIQUE 的不同證據；禁止把 PAW-M 的可行極大分割、任意 tie-breaker 或最大鎖定數當自然方向資訊；明列後續三步完整公開與四對 A/B、負控制、三個壓力例義務、非單調及物理停止線。未提出公式、評分、門檻、鎖定機制、資料族或求值，不是新候選固定步，不新增驗收標記。Gemini 本輪未預做此設計，既有結果與前置方向仍已曝光，非盲推。待前提複核及另行批准後才可進入輸入固定；README／STATUS 及三帳的 #140 收尾已在前步完成，本步只給新前提與本接觸新增。E0 ACTIVE-PAPER-ONLY、EXTERNAL-REPLICATION-PENDING；不回改舊稿、不執行科學數值／符號程式、RNG、撒點、producer、不讀 formal/raw/sealed/seed 或外部文獻、未 push 或合併。下一 EXP-ID 0289。
