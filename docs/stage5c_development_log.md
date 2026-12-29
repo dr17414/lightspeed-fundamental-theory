@@ -1914,3 +1914,24 @@ PR CI #403 Run 52147780754／Job 161251382304，exact head 291acbfa1d65d80892105
 Gemini 預審原句 EXP-0285；合併確認與下一輪分工原句 EXP-0286。三項非阻擋備註：① #140 分析稿 §1 第 9 行「必要求得」宜為「所要求的」，原文及數學不改；② EXP-0283 提及 EXP-0281 兩處底線跳脫，第一處是 Gemini 原句引用 EXP-0278 時已有，只有第二處為本次轉貼新增；保留原申報與跳脫，不回寫；③ 本步補 #140 Step 2（EXP-0284）之啟動界線／開發日誌與 README／STATUS 進度。#140 [P.2 對稱上限稿](foundations/kq_quantum_process_p2_symmetry_upper_bound_paper_v0_1.md) 已固定 U.1–U.3、PAW-M 兩極大可行分塊無最大元，非候選。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 正式生效修約及 #139 固定前提均獨立並列；EXTERNAL-REPLICATION-PENDING，E0 ACTIVE-PAPER-ONLY。
 
 操作者本輪「後續就照你的建議。」同意先收尾再作候選設計前提登記；Gemini 明示本輪不預做候選、評分函數、門檻或鎖定機制，提出四項審查邊界。先收尾 commit：三帳只追加，README／STATUS 僅更新目前狀態；第二步另立前提稿及接觸條目。不是盲推，既有曝光不抹去；尚未授權新候選或科學程式，不執行數值／符號科學程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻，不 push／合併。
+
+## #141 候選設計前提收束及候選輪第一步分工（2026-12-29；只追加）
+
+操作者先後兩次「我同意授權」，第一階段原樣建立 Draft、第二階段 PR CI #405 Success、Gemini EXP-0289 GO 沿用公開 exact head 與 diff／tree 結果核對後解除 Draft、Rebase 合併。#141 於 2026-12-29 15:17:37 Asia/Taipei 合併，parent c4f60cfc6143e430671925d5cf36e6c393eb0137。兩步三層 SHA／共通完整 repo tree：
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | Rebase main SHA | 共通完整 repo tree |
+| --- | --- | --- | --- | --- |
+| 1 | 727b36a6621d2c81a34d4f220efc82ca10876c6e | 8d2e1bb31169b965053a953e6b5e577dacd67be1 | 473b76b67f910131710c17f317596d25a40b1615 | 27314679cce430f6b78796e96850ea0ec0d04e06 |
+| 2 | 7180a6f6dc6b8fb4e83978dc143f973acbcbf18b | 99c3d4da37e31e733cd3cbd2d5dbd9cb5a97a68d | f67fa14fd0c9551075b70695f43918b96bd13d52 | e47e2bead20a79632396f478f4b3a96fd2fd00df |
+
+四份預審檔 SHA-256：p2_candidate_01_postmerge_archive.patch c181f6348cda454ef986b6f40aa9839cd0c7bbb2b979e3e050324fc192f7cc66；p2_candidate_02_design_premise.patch e8620db098cc5ae21d4811a7d07ef8f1e5477d9f627eae570b09660b1664bc04；p2_candidate_review.patch 619f16c6c8ccdf7c2845bf859408b87daa498b83c9167c00d8c7c6c8ec0931ca；kq_quantum_process_relative_orientation_candidate_design_premise_v0_1.md f124a21fa61bf271d05230f47403daf0443927899180f9cfacb5f617623b0fdf。
+
+前輪 11 個相關 Markdown 局部重建基線 36092591a80f014f937b124b337cb05980fc1322／局部 tree d081281ad44a39a96fde02aa2d5f7affc199e3d3；兩步局部 tree e95f35c5a01d60f1c338449ea5e5e94e95d249b4、4308c9f448bd2f61a1a1eb5ecc15b7775d19e9ba。四檔 TAB／CR 為 0、git diff --check exit 0、分步／完整重放同兩個局部 tree、獨立稿逐位元組相同。原件推送前及本輪重驗 SHA-256 一致。GitHub 完整 tree 元資料重算預期 tree，公開兩步 5＋2 逐檔 diff、全部 leaf entries（242→242→243）及 Rebase 後父鏈／共通 tree 核對一致；非遠端 git range-diff 或完整本地 checkout，未於本地執行完整 repo integrity／pytest。
+
+PR CI #405 Run 52466401437／Job 162307345462，exact head 99c3d4da37e31e733cd3cbd2d5dbd9cb5a97a68d，首次 Success（integrity PASS、556 passed, 5 warnings in 119.68s）；Main CI #406 Run 52471504832／Job 162324041482，exact head f67fa14fd0c9551075b70695f43918b96bd13d52，首次 Success（integrity PASS、556 passed, 5 warnings in 83.49s）。兩次未重跑；完整 repo 結果來自前輪 GitHub Actions API／logs，本輪重新核 run 結果與 exact head。
+
+合併後與本輪再查 16 條 codex/qproc-* 遠端分支全數保留：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-p2-symmetry-upper-bound、codex/qproc-partial-orientation-amendment、codex/qproc-partial-orientation-postmerge-ledger、codex/qproc-public-inputs、codex/qproc-relative-orientation-candidate-design-premise（新增第 16 條）、codex/qproc-relative-orientation-information-rationale、codex/qproc-symmetry-obstruction。
+
+Gemini EXP-0289 原句、EXP-0290 合併確認原句以操作者轉交身分收錄；公開同 head GO 沿用，未獨立核技術。保留轉貼跳脫與末尾符號，原稿不回寫。#141 Step 2（EXP-0288）已固定 [候選設計前提](foundations/kq_quantum_process_relative_orientation_candidate_design_premise_v0_1.md)；本步補 README／STATUS、啟動界線及開發日誌同步。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層前提、#140 U.1–U.3 與 PAW-M 極大分割非唯一、#141 候選設計前提各依原作用域；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
+
+操作者另行明示「同步授權進入候選輪第一步「公開輸入固定」」。第一 commit 收尾三帳及狀態檔，第二獨立 commit 才固定原九筆＋三個已曝光壓力例＋兩負控制完整輸入與原規一化聯合分布、入口及表示對稱診斷，非盲推。保持待 Gemini 核對，公開提交另待批准，不夾帶候選公式、評分、門檻、鎖定機制、方向求值或新資料族。候選固定／全部結果未授權；不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻，不 push／合併。
