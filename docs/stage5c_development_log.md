@@ -1935,3 +1935,26 @@ PR CI #405 Run 52466401437／Job 162307345462，exact head 99c3d4da37e31e733cd3c
 Gemini EXP-0289 原句、EXP-0290 合併確認原句以操作者轉交身分收錄；公開同 head GO 沿用，未獨立核技術。保留轉貼跳脫與末尾符號，原稿不回寫。#141 Step 2（EXP-0288）已固定 [候選設計前提](foundations/kq_quantum_process_relative_orientation_candidate_design_premise_v0_1.md)；本步補 README／STATUS、啟動界線及開發日誌同步。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層前提、#140 U.1–U.3 與 PAW-M 極大分割非唯一、#141 候選設計前提各依原作用域；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
 
 操作者另行明示「同步授權進入候選輪第一步「公開輸入固定」」。第一 commit 收尾三帳及狀態檔，第二獨立 commit 才固定原九筆＋三個已曝光壓力例＋兩負控制完整輸入與原規一化聯合分布、入口及表示對稱診斷，非盲推。保持待 Gemini 核對，公開提交另待批准，不夾帶候選公式、評分、門檻、鎖定機制、方向求值或新資料族。候選固定／全部結果未授權；不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻，不 push／合併。
+
+## #142 公開輸入固定收束及候選輪第二步分工（2026-12-30；只追加）
+
+操作者於 Gemini EXP-0293 本地預審 GO 後批准原樣建立 Draft #142，公開核兩步同 diff／tree、PR CI #407 成功後另行「我同意授權」解除 Draft 並指定 exact head Rebase 合併。2026-12-30 17:14:39 Asia/Taipei 合併，起始 parent f67fa14fd0c9551075b70695f43918b96bd13d52；兩步父鏈及共通完整 repo tree 由 GitHub Git commit API 核實。
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | Rebase main SHA | 共通完整 repo tree |
+| --- | --- | --- | --- | --- |
+| 1 | eacaca819f5cefa36d273e614ac9ba47644f2ced | 1e0a2586b14c6519654f70bb4ef5884413f036e7 | a29e26e7e53e72b4fc82279306da2dfee20bc9df | 36d0e8a0c1ba52ced8136311ab80ba6bd7c16c64 |
+| 2 | 3d34ccf910f8d56d30ad4057825273c5319f3ec5 | 93d9ab01045090ff0bba4558f5aac5a81be0a6c0 | 2afa6305997e6c6c2747851f0fc47a2737fadeeb | d14eebcc1e2f127de17aa22ac9dd72e4168fd9b2 |
+
+四份預審檔 SHA-256：relative_orientation_inputs_01_postmerge_archive.patch 4fb034538d58cadea0cce10f0a9e15938bdfd13f2d13d95ca195dec5463aea14；relative_orientation_inputs_02_fixed_inputs.patch d6b2289a2fdd6299b3ad4aecdae784d255ff1674b0b4767daeac88d88aebfc60；relative_orientation_inputs_review.patch 9bb0bee434dcd85a1f1326d3bd99197a7e2369fd8a3c6ecbf02b12fe61ebdeaa；kq_quantum_process_relative_orientation_fixed_inputs_v0_1.md 8ffb085d6c0bc847239335d77d8c32cf8de9c0d3f6e2cfe1f6cd88e70a2e488b。
+
+前輪本地 17 個相關 Markdown 局部重建基線 149c87c6c8e4b8bc1effeaa91dfca336de09aa92／局部 tree 47d3c5546e8691bb83ea125e73729d2549f9cb85，兩步局部 tree c1fda22c5bd5d159c5271dcaee0455db61fa3f77、dba5763da63534adadeafc54b2ea85d9487f5339。公開前重新取回四份 Library 原件重驗完整 SHA-256，基於 12 檔 #141 局部基線重放（step1 ef03e3614b3202e21bb830e93fc86d15fc3ccde1／局部 tree 99884b8eb112d550e77fc1c5cd9ffaf0f55d969a；step2 38cf23868840235b0d261a8096f9c8690d2f707f／局部 tree c53836b740653f7a3ed058dd7c88509173134f3c），TAB／CR 均 0，git diff --check 0 警告，分步／完整 diff hunk 與獨立稿一致；完整 tree 元資料重算及 GitHub Git object API 核兩步實際完整 tree（244 leaves 終點）、7 個逐步檔案 diff 一致。未執行遠端 git range-diff 或完整本地 checkout；四檔本輪雜湊援引前輪重驗，不冒稱本輪重新取回雜湊。
+
+PR CI #407 Run 52573232574／Job 162670531337，exact head 93d9ab01045090ff0bba4558f5aac5a81be0a6c0，attempt 1 Success、integrity PASS、556 passed, 5 warnings in 157.77s；Main CI #408 Run 52719103771／Job 163160086395，exact head 2afa6305997e6c6c2747851f0fc47a2737fadeeb，attempt 1 Success、integrity PASS（no control bytes, valid UTF-8, all .py parse）、556 passed, 5 warnings in 82.41s。兩次未重跑，原始結果來自先前 GitHub Actions，非本地完整 repo 檢查或科學執行；本輪再查 run 身分及結果。
+
+17 條 codex/qproc-* 遠端分支於合併後及本輪再查全數保留：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-p2-symmetry-upper-bound、codex/qproc-partial-orientation-amendment、codex/qproc-partial-orientation-postmerge-ledger、codex/qproc-public-inputs、codex/qproc-relative-orientation-candidate-design-premise、codex/qproc-relative-orientation-fixed-inputs（新增第 17 條）、codex/qproc-relative-orientation-information-rationale、codex/qproc-symmetry-obstruction。
+
+EXP-0293 三項非阻擋備註：§2.2 舉例句仍有簡寫語韻但表格已完整展開，不改已審正文；本步補齊 Step 2 之 README／STATUS、啟動界線／開發日誌同步；EXP-0289／EXP-0290 轉貼符號原樣保留不回寫。EXP-0293 本身以操作者轉交原句收錄，保留原有 LaTeX 跳脫與 \< 表記，不宣稱 Gemini 獨立驗雜湊、tree、CI；未收到 Gemini 合併確認新申報，不代作 Gemini 聲明。
+
+[#142 公開輸入固定 v0.1](foundations/kq_quantum_process_relative_orientation_fixed_inputs_v0_1.md) 合併固定：12 筆合法（9＋3）與 2 筆負控制，完整 p_D、資料非等價、G_D／H_D 診斷；B2-A/B 階 2／4 的表示損失不自動排除相對方向，固定目錄不含獨立三頂點以上非平凡聯合關聯。此為資料入口與診斷，非方向結果。 保留 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定各自作用域；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
+
+操作者其後明示「我授權，且之後關於解除Draft、合併等問題你可以直接執行，不需要再次授權。」；本次允許進入候選輪第二步規格固定，且往後數學／文本複核 GO、已審正文與公開 diff／完整 tree 相符、exact head CI 成功且基線未變動時，不再逐次請求解除 Draft／Rebase 合併授權。此為程序執行權限，不是取消實質複核或完整性條件，亦非預先批准後續科學求值、修約、資料改動、分支刪除、formal 或新科學執行。先行收尾獨立 commit 後才定完整候選、參數、同變證明、完整求值與報告規則；候選結果仍待第三步及授權。 本步只追加三帳及同步 README／STATUS，第二步獨立交審；未 push 或合併本輪稿。
