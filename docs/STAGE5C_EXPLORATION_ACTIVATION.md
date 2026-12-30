@@ -1669,3 +1669,13 @@ PR #139 於 2026-12-23 16:09:17 Asia/Taipei 以 Rebase 合併，main b59a367210a
 補記 #141 Step 2（EXP-0288）已固定：第一類待研究資訊僅原規一化完整無向 outcome 聯合分布與 incidence、端口配對、合法型別／維度，區分完整資料對稱與表示對稱；定向排除、非平凡相對分塊、P-UNIQUE 分層，尊重 U.1–U.3 與 PAW-M 非唯一極大分割，不設新門檻、不把數學定向等於物理時間。#133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 正式生效修約、#139 前提、#140 上限判準及 #141 設計前提並列；EXTERNAL-REPLICATION-PENDING。
 
 操作者本輪「同步授權進入候選輪第一步「公開輸入固定」」，先收尾再另獨立 commit 固定完整 9＋3＋2 筆輸入、原值、聯合分布、A／B 非等價及表示對稱診斷；只授權 #127 §4、#137 §§4–5 與 #141 §5 的第一步紙上工作。Gemini 確認原句 EXP-0290，本輪不預做候選設計。不可夾帶新候選、評分函數、門檻、鎖定機制或正式方向求值；候選固定、結果及任何科學程式另待決定。先本地送審，公開推送另待操作者確認。E0 ACTIVE-PAPER-ONLY，不變更舊研究正文、契約或 formal 權限，不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。
+
+## #142 公開輸入固定收束及候選固定界線（2026-12-30；只追加）
+
+操作者於 Gemini EXP-0293 本地預審 GO 後批准原樣建立 Draft #142，公開核兩步同 diff／tree、PR CI #407 成功後另行「我同意授權」解除 Draft 並指定 exact head Rebase 合併。2026-12-30 17:14:39 Asia/Taipei 合併，起始 parent f67fa14fd0c9551075b70695f43918b96bd13d52；兩步父鏈及共通完整 repo tree 由 GitHub Git commit API 核實。 [#142 公開輸入固定 v0.1](foundations/kq_quantum_process_relative_orientation_fixed_inputs_v0_1.md) 合併固定：12 筆合法（9＋3）與 2 筆負控制，完整 p_D、資料非等價、G_D／H_D 診斷；B2-A/B 階 2／4 的表示損失不自動排除相對方向，固定目錄不含獨立三頂點以上非平凡聯合關聯。此為資料入口與診斷，非方向結果。
+
+PR CI #407 Run 52573232574／Job 162670531337，exact head 93d9ab01045090ff0bba4558f5aac5a81be0a6c0，attempt 1 Success、integrity PASS、556 passed, 5 warnings in 157.77s；Main CI #408 Run 52719103771／Job 163160086395，exact head 2afa6305997e6c6c2747851f0fc47a2737fadeeb，attempt 1 Success、integrity PASS（no control bytes, valid UTF-8, all .py parse）、556 passed, 5 warnings in 82.41s。兩次未重跑，原始結果來自先前 GitHub Actions，非本地完整 repo 檢查或科學執行；本輪再查 run 身分及結果。
+
+保留 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定各自作用域；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
+
+操作者其後明示「我授權，且之後關於解除Draft、合併等問題你可以直接執行，不需要再次授權。」；本次允許進入候選輪第二步規格固定，且往後數學／文本複核 GO、已審正文與公開 diff／完整 tree 相符、exact head CI 成功且基線未變動時，不再逐次請求解除 Draft／Rebase 合併授權。此為程序執行權限，不是取消實質複核或完整性條件，亦非預先批准後續科學求值、修約、資料改動、分支刪除、formal 或新科學執行。先行收尾獨立 commit 後才定完整候選、參數、同變證明、完整求值與報告規則；候選結果仍待第三步及授權。 不作目錄正式方向求值，不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。
