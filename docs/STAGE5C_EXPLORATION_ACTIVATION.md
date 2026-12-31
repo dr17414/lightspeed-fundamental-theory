@@ -1679,3 +1679,13 @@ PR CI #407 Run 52573232574／Job 162670531337，exact head 93d9ab01045090ff0bba4
 保留 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定各自作用域；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
 
 操作者其後明示「我授權，且之後關於解除Draft、合併等問題你可以直接執行，不需要再次授權。」；本次允許進入候選輪第二步規格固定，且往後數學／文本複核 GO、已審正文與公開 diff／完整 tree 相符、exact head CI 成功且基線未變動時，不再逐次請求解除 Draft／Rebase 合併授權。此為程序執行權限，不是取消實質複核或完整性條件，亦非預先批准後續科學求值、修約、資料改動、分支刪除、formal 或新科學執行。先行收尾獨立 commit 後才定完整候選、參數、同變證明、完整求值與報告規則；候選結果仍待第三步及授權。 不作目錄正式方向求值，不執行科學數值／符號程式、RNG、撒點、producer，不讀 formal/raw/sealed/seed 或外部文獻。
+
+## #143 CHI-03 v0.1 候選固定收束及第三步紙上求值界線（2026-12-31；只追加）
+
+Gemini EXP-0296 本地逐式實質數學與文本複核 GO 由操作者轉交；依 EXP-0294 持續授權，四檔 SHA-256、TAB／CR 0／0、git diff --check PASS、公開兩步七個逐檔 diff 與完整 repo tree 核對一致，並確認 original main 2afa6305997e6c6c2747851f0fc47a2737fadeeb 未變，公開 exact head 47c05266386b4738ed6c1d9346719f0c203d33bf 的 CI 通過後解除 Draft，於 2026-12-30 20:34:57 Asia/Taipei 以 Rebase 合併 #143。合併後兩步七個逐檔 diff 與預審亦一致；main f7c79a207dd3f8d179818e31b0c3d89d531d6054／完整 tree e2a27634e586ab17430881db89304ac29ceaa3b4，第一步 parent 為原 main，第二步 parent 為第一步。
+
+PR CI #409 Run 52750462065／Job 163265826125，head 47c05266386b4738ed6c1d9346719f0c203d33bf，attempt 1 Success，integrity PASS（no control bytes, valid UTF-8, all .py parse），pytest 556 passed, 5 warnings in 157.09s；Main CI #410 Run 52751069099／Job 163267882401，head f7c79a207dd3f8d179818e31b0c3d89d531d6054，attempt 1 Success，integrity PASS（同上），pytest 556 passed, 5 warnings in 78.54s。
+
+#143 CHI-03 v0.1「雙側預測資訊餘量」規格已固定：第一類表示、0-1 最佳猜測誤差、弱側餘量正部、等權總和、精確全域最大值全留、P.1 與跨資料同變；不是方向求值 GO。並列 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定，均依原作用域；EXTERNAL-REPLICATION-PENDING，E0 ACTIVE-PAPER-ONLY。
+
+操作者在 #143 合併與 Main CI #410 成功後，就 GPT 明確建議的第三步 CHI-03 v0.1 全部紙上求值與完整報告回覆「你執行吧」（2026-12-31 Asia/Taipei）。授權僅及先行歸檔與依 #143 固定公式、#142 固定輸入的紙上精確分數與完整枚舉／報告；不含新候選、值、門檻、資料族、科學數值或符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻。先行歸檔 commit 不寫方向結果。候選及輸入已曝光，非盲推；本輪的紙上推演與實質報告在獨立後續 commit，完整保留 FAIL／未決；持續合併授權仍須實質複核 GO、同 diff／tree、同 head CI 與基線未變。
