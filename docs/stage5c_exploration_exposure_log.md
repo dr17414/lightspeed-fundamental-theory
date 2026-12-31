@@ -3908,3 +3908,7 @@ EXP-0296 兩項非阻擋備註：本步補齊 #143 Step 2 的 README／STATUS、
 #143 CHI-03 v0.1「雙側預測資訊餘量」規格已固定：第一類表示、0-1 最佳猜測誤差、弱側餘量正部、等權總和、精確全域最大值全留、P.1 與跨資料同變；不是方向求值 GO。並列 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定，均依原作用域；EXTERNAL-REPLICATION-PENDING，E0 ACTIVE-PAPER-ONLY。
 
 操作者在 #143 合併與 Main CI #410 成功後，就 GPT 明確建議的第三步 CHI-03 v0.1 全部紙上求值與完整報告回覆「你執行吧」（2026-12-31 Asia/Taipei）。授權僅及先行歸檔與依 #143 固定公式、#142 固定輸入的紙上精確分數與完整枚舉／報告；不含新候選、值、門檻、資料族、科學數值或符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻。先行歸檔 commit 不寫方向結果。候選及輸入已曝光，非盲推；本輪的紙上推演與實質報告在獨立後續 commit，完整保留 FAIL／未決；持續合併授權仍須實質複核 GO、同 diff／tree、同 head CI 與基線未變。
+
+**EXP-0298：GPT 本人；候選輪第三步 CHI-03 v0.1 全部紙上求值及完整報告交付。**
+
+先行 #143 收尾 commit 7cbce4dbd05680a2f27f0d09851a6f25064cae62 後，依操作者「你執行吧」及已合併 #142/#143 固定輸入與 CHI-03 v0.1 規格，獨立新增 kq_quantum_process_chi03_full_results_v0_1.md 並僅追加本接觸帳。以固定 p 逐格紙上邊際與 0-1 最佳猜測、雙側餘量及全域最大值精確比較，明列 12 筆合法資料 130 個方向（含全局反轉及全部排除）、65 翻轉類；128 個方向／64 類容許，B2-B 唯一 P-UNIQUE（01/10，Q*=1/8，兩邊異向、排除 00/11），W2 P-TRIVIAL-ONE-EDGE，其餘十筆 P-UNRESOLVED；P1／保留不變性與實際 P.2、U.1–U.3 的 G/H 分別檢查，三層證據僅 B2-B。四對同底圖全允許圖／端口同構完整集合比較：P3、Y3、C3 FAIL，B2 PASS；兩負控制按原入口拒絕；C5-H/M、PAW-M 各未決。整版 E-RULE-FAIL（非 P-FINITE-CATALOG-COMPLIANT），不重標舊 CHI-02 結果，不推物理時間或全路線 no-go。已知曝光，非盲推；#143 時已揭露質性風險，未在固定稿試算，第三步才具名紙上求值。無科學數值／符號程式、RNG、撒點、producer、formal/raw/sealed/seed、外部文獻；只有 Git／文本技術驗證；無新候選、門檻、資料族或改值。待 Gemini 實質複核及公開技術關卡；E0 ACTIVE-PAPER-ONLY；EXTERNAL-REPLICATION-PENDING。
