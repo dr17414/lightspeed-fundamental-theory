@@ -1958,3 +1958,26 @@ EXP-0293 三項非阻擋備註：§2.2 舉例句仍有簡寫語韻但表格已�
 [#142 公開輸入固定 v0.1](foundations/kq_quantum_process_relative_orientation_fixed_inputs_v0_1.md) 合併固定：12 筆合法（9＋3）與 2 筆負控制，完整 p_D、資料非等價、G_D／H_D 診斷；B2-A/B 階 2／4 的表示損失不自動排除相對方向，固定目錄不含獨立三頂點以上非平凡聯合關聯。此為資料入口與診斷，非方向結果。 保留 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定各自作用域；EXTERNAL-REPLICATION-PENDING、E0 ACTIVE-PAPER-ONLY。
 
 操作者其後明示「我授權，且之後關於解除Draft、合併等問題你可以直接執行，不需要再次授權。」；本次允許進入候選輪第二步規格固定，且往後數學／文本複核 GO、已審正文與公開 diff／完整 tree 相符、exact head CI 成功且基線未變動時，不再逐次請求解除 Draft／Rebase 合併授權。此為程序執行權限，不是取消實質複核或完整性條件，亦非預先批准後續科學求值、修約、資料改動、分支刪除、formal 或新科學執行。先行收尾獨立 commit 後才定完整候選、參數、同變證明、完整求值與報告規則；候選結果仍待第三步及授權。 本步只追加三帳及同步 README／STATUS，第二步獨立交審；未 push 或合併本輪稿。
+
+## #143 CHI-03 v0.1 候選固定收束及第三步紙上求值界線（2026-12-31；只追加）
+
+Gemini EXP-0296 本地逐式實質數學與文本複核 GO 由操作者轉交；依 EXP-0294 持續授權，四檔 SHA-256、TAB／CR 0／0、git diff --check PASS、公開兩步七個逐檔 diff 與完整 repo tree 核對一致，並確認 original main 2afa6305997e6c6c2747851f0fc47a2737fadeeb 未變，公開 exact head 47c05266386b4738ed6c1d9346719f0c203d33bf 的 CI 通過後解除 Draft，於 2026-12-30 20:34:57 Asia/Taipei 以 Rebase 合併 #143。合併後兩步七個逐檔 diff 與預審亦一致；main f7c79a207dd3f8d179818e31b0c3d89d531d6054／完整 tree e2a27634e586ab17430881db89304ac29ceaa3b4，第一步 parent 為原 main，第二步 parent 為第一步。
+
+| 步驟 | 本地預審 SHA | 公開 PR SHA | Rebase main SHA | 共通完整 repo tree |
+| --- | --- | --- | --- | --- |
+| 1 | d0f4de29eda28fb9b304acfc27591b1bc7be9ab6 | ec7389b3931ad10a546332bcb30ddf1194095cce | 65bddcea17f8e9cde30c46177bbf82005051085c | ade460180c3d67371cf1b2ce0313150596b69ab4 |
+| 2 | cbdf7ec5c95ca0fd639bed83a81e72a6b7380281 | 47c05266386b4738ed6c1d9346719f0c203d33bf | f7c79a207dd3f8d179818e31b0c3d89d531d6054 | e2a27634e586ab17430881db89304ac29ceaa3b4 |
+
+四份預審檔 SHA-256（#143 公開前重驗相符）：chi03_01_postmerge_archive.patch 830ff4aa4e528d0361365c821aea75e9479a62c108a980c1035ecb8397e5075f；chi03_02_candidate_spec.patch 1056236264c01854cc7d22c16e567b77444d4670732f7a53d04eeb2baa57ef19；chi03_review.patch 34d0cb3fd453acbb690fa026898ee66b50d7ab4dcb4739e368b1beafd176988c；kq_quantum_process_chi03_candidate_spec_v0_1.md 9acbce17ed531bcd30dd309673f19e9d64b39848233451026dc71fdb6da8c23a。
+
+#143 前輪本地 13 個 Markdown 局部重建基線 3f533f86515d1d4edb1f0e512d20d344b69c7aa0／局部 tree c53836b740653f7a3ed058dd7c88509173134f3c；兩步局部 tree 7f391f86998f3e77d17bd2f5da9cb98863e72263、d03ecfbc5ac85491794f4fe06d3994a09650fcfa；分步及完整 patch 正文一致、各自 git am 重放及獨立稿一致、三帳前綴、無 TAB／CR、git diff --check 通過。公開以 GitHub Git data 用原完整 tree 重建兩步，逐檔 diff 比對及 Git commit 元資料父鏈／tree 核對，不是遠端 git range-diff 或完整本地 checkout；完整 integrity／pytest 來自 GitHub Actions。今日工作區只存較早之 #141 局部重建，從 #143 main 取回七個相關檔案，另核既存六個研究稿，13 個 Markdown blob 全與完整 repo tree 元資料一致，另立局部基線 c196c7b9eea3dcadd732ba9c9be0b895259a28a7／局部 tree d03ecfbc5ac85491794f4fe06d3994a09650fcfa。今重查 main 與 #143 合併紀錄及兩 CI run exact SHA／attempt，未聲稱本機重跑完整 repo 或獨立科學重現。
+
+PR CI #409 Run 52750462065／Job 163265826125，head 47c05266386b4738ed6c1d9346719f0c203d33bf，attempt 1 Success，integrity PASS（no control bytes, valid UTF-8, all .py parse），pytest 556 passed, 5 warnings in 157.09s；Main CI #410 Run 52751069099／Job 163267882401，head f7c79a207dd3f8d179818e31b0c3d89d531d6054，attempt 1 Success，integrity PASS（同上），pytest 556 passed, 5 warnings in 78.54s。
+
+18 條 codex/qproc-* 遠端分支於 #143 合併後及本輪再查全數保留：codex/qproc-chi01-results、codex/qproc-chi01、codex/qproc-chi02-c5-out-of-catalog、codex/qproc-chi02-c5-postmerge-ledger、codex/qproc-chi02-candidate、codex/qproc-chi02-results、codex/qproc-chi03-candidate、codex/qproc-data-preparation、codex/qproc-next-candidate-rationale、codex/qproc-open-exploration、codex/qproc-p2-symmetry-upper-bound、codex/qproc-partial-orientation-amendment、codex/qproc-partial-orientation-postmerge-ledger、codex/qproc-public-inputs、codex/qproc-relative-orientation-candidate-design-premise、codex/qproc-relative-orientation-fixed-inputs、codex/qproc-relative-orientation-information-rationale、codex/qproc-symmetry-obstruction。
+
+EXP-0296 兩項非阻擋備註：本步補齊 #143 Step 2 的 README／STATUS、啟動界線／開發日誌同步；EXP-0293 轉貼符號原樣不回寫，§4.2 p'(π(y))=p(y) 為頂點搬運與讀數雙射複合簡記，緊鄰下式已明寫，原稿不改。EXP-0296 以操作者轉交原句收錄，保留來文 LaTeX 跳脫符號與末尾轉貼記號，不替 Gemini 作未收到的合併確認。
+
+#143 CHI-03 v0.1「雙側預測資訊餘量」規格已固定：第一類表示、0-1 最佳猜測誤差、弱側餘量正部、等權總和、精確全域最大值全留、P.1 與跨資料同變；不是方向求值 GO。並列 #133 九筆有限 E-FINITE-ALL-PASS、#134 C5-H／C5-M 目錄外 E-RULE-FAIL（5／3 對）、#136 PAW-M 普遍唯一性限定障礙、#137 生效修約、#139 三層證據前提、#140 U.1–U.3 與極大分割不唯一、#141 候選設計前提及 #142 完整公開輸入固定，均依原作用域；EXTERNAL-REPLICATION-PENDING，E0 ACTIVE-PAPER-ONLY。
+
+操作者在 #143 合併與 Main CI #410 成功後，就 GPT 明確建議的第三步 CHI-03 v0.1 全部紙上求值與完整報告回覆「你執行吧」（2026-12-31 Asia/Taipei）。授權僅及先行歸檔與依 #143 固定公式、#142 固定輸入的紙上精確分數與完整枚舉／報告；不含新候選、值、門檻、資料族、科學數值或符號程式、RNG、撒點、producer、formal/raw/sealed/seed 或外部文獻。先行歸檔 commit 不寫方向結果。候選及輸入已曝光，非盲推；本輪的紙上推演與實質報告在獨立後續 commit，完整保留 FAIL／未決；持續合併授權仍須實質複核 GO、同 diff／tree、同 head CI 與基線未變。
